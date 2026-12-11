@@ -1788,8 +1788,8 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
 }
 
 /* ---- 목록 아래 펼치기/접기 ---- */
-.list-more { margin-top: 12px; display: grid; gap: 6px; justify-items: center; }
-.list-more-note { font-size: 11.5px; font-weight: 700; color: var(--muted); text-align: center; }
+.list-more { margin-top: 12px; display: grid; justify-items: center; }
+.list-more[hidden] { display: none; }
 
 @media (min-width: 560px) {
   .cat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }

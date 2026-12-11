@@ -87,7 +87,7 @@
    "shareBtn", "newFilter", "newFilterCount", "dateFilterNote", "dateFilterText", "dateFilterClear",
    "installBanner", "installBtn", "installClose", "iosGuide", "channels", "channelList",
    "hotdealBanner", "hotdealTitle",
-   "listSummary", "catGrid", "listMore", "listMoreNote",
+   "listSummary", "catGrid", "listMore",
    "listToggleTop", "listToggleTopLabel", "listToggleBottom", "listToggleBottomLabel"].forEach(function (id) {
     el[id] = document.getElementById(id);
   });
@@ -1042,14 +1042,6 @@
       });
     if (el.listSummary) el.listSummary.hidden = !preview;
     if (el.listMore) el.listMore.hidden = total === 0;
-    if (el.listMoreNote) {
-      var note = preview && total > PREVIEW_LIMIT;
-      el.listMoreNote.hidden = !note;
-      if (note) {
-        el.listMoreNote.textContent = "전체 " + numKR(total) + "건 중 마감 임박 " +
-          numKR(Math.min(PREVIEW_LIMIT, total)) + "건만 보는 중";
-      }
-    }
   }
 
   function renderList() {
