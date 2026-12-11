@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#c2410c">
+<title>백수 생존 쌀먹 레이더 — 기프티콘 설문·앱테크</title>
+<meta name="description" content="2026년 12월 11일 기준, 마감 전인 기프티콘 설문·퀴즈·인스타그램 댓글 이벤트 1,314건과 가입 리워드 2개, 오늘의 골드박스 6개를 한 화면에. 확인된 당첨 인원·원본 링크·추천인 코드·QR까지.">
+<link rel="canonical" href="https://baeksu-radar.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="백수 생존 쌀먹 레이더">
+<meta property="og:title" content="백수 생존 쌀먹 레이더 — 기프티콘 설문·앱테크">
+<meta property="og:description" content="마감 전 기프티콘 설문·퀴즈·앱테크 이벤트 1,314건을 한 화면에. 카드마다 원본 링크와 피클 프롬프트 복사.">
+<meta property="og:url" content="https://baeksu-radar.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23c2410c'/><text y='72' x='50' font-size='58' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='bold'>₩</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#list">목록으로 바로가기</a>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <a class="brand" href="#top" aria-label="백수 생존 쌀먹 레이더">
+      <span class="brand-mark" aria-hidden="true">₩</span>
+      <span class="brand-name">백수 생존 쌀먹 레이더</span>
+    </a>
+    <nav class="head-nav" aria-label="바로가기">
+      <a href="#affiliate">앱테크</a>
+      <a href="#list">이벤트</a>
+      <a href="#my">내 기록</a>
+      <a href="#notice">기준</a>
+    </nav>
+    <p class="head-pill" id="todayLabel">12.11 금</p>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-label="오늘의 요약">
+    <span class="hero-mark" aria-hidden="true">₩</span>
+    <div class="container hero-inner">
+      <div class="hero-pills">
+        <p class="hero-pill"><span>🎁 마감 전만 골랐어요</span></p>
+        <p class="hero-pill"><span>⏰ 이번 주 마감 <b id="heroWeek">0</b>건</span></p>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-kicker">지금 응모 가능한 <b id="countAll">0</b>건, 확인된 당첨 인원</span>
+        <span class="hero-num" id="heroWinners">0</span><span class="hero-unit">명</span>
+      </h1>
+      <p class="hero-sub">
+        <span id="heroWinnerNote">집계 중</span>
+        <span><span id="heroDate">2026-12-11</span> 확인 기준 · 추첨</span>
+      </p>
+    </div>
+  </section>
+
+  <div class="container quick-wrap">
+    <div class="quick">
+      <button type="button" class="quick-item" data-quick="week">
+        <span class="quick-ico ico-amber" aria-hidden="true">⏰</span>
+        <span class="quick-label">이번 주 마감</span>
+        <span class="quick-sub"><b id="countSub">0</b>건</span>
+      </button>
+      <button type="button" class="quick-item" data-quick="coffee">
+        <span class="quick-ico ico-orange" aria-hidden="true">☕</span>
+        <span class="quick-label">커피·음료</span>
+        <span class="quick-sub"><b id="countCoffee">0</b>건</span>
+      </button>
+      <button type="button" class="quick-item" data-quick="affiliate">
+        <span class="quick-ico ico-honey" aria-hidden="true">💸</span>
+        <span class="quick-label">앱테크</span>
+        <span class="quick-sub"><b id="countInvite">0</b>개</span>
+      </button>
+      <button type="button" class="quick-item" data-quick="my">
+        <span class="quick-ico ico-sky" aria-hidden="true">✅</span>
+        <span class="quick-label">내 기록</span>
+        <span class="quick-sub"><b id="countDone">0</b>건</span>
+      </button>
+    </div>
+  </div>
+
+  <section id="affiliate" class="container section" aria-labelledby="affiliateTitle">
+    <div class="section-head">
+      <div class="section-copy">
+        <h2 id="affiliateTitle">💸 지금 가입만 해도 받는 보너스</h2>
+        <p>가입하면 리워드를 주는 제휴 — 코드·링크만 넣으면 끝</p>
+      </div>
+    </div>
+    <div id="inviteList" class="invite-list"></div>
+    <p class="section-note">확인 <b id="inviteChecked">2026-12-11</b> · 금액은 앱 안내가 기준인 <b>참고 금액</b>입니다. 카드의 초대 링크로 가입하면 운영자에게도 리워드가 갑니다(대가성 표시). 지금은 실제 초대 코드·링크가 있는 <b>틱톡·틱톡 라이트</b> 두 장만 보여 드립니다.</p>
+  </section>
+
+  <section id="goldbox" class="container section goldbox-section" aria-labelledby="goldboxTitle" hidden>
+    <div class="section-head">
+      <div class="section-copy">
+        <h2 id="goldboxTitle">🛒 오늘의 골드박스</h2>
+        <p>쿠팡 오늘의 특가 상품</p>
+      </div>
+      <p class="goldbox-stamp" id="goldboxStamp">오늘 기준</p>
+    </div>
+    <div id="goldboxList" class="goldbox-list"></div>
+    <p class="goldbox-notice" id="goldboxNotice">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
+  </section>
+
+  <section id="list" class="container section" aria-labelledby="listTitle">
+    <div class="section-head">
+      <div class="section-copy">
+        <h2 id="listTitle">🎁 마감 전 이벤트</h2>
+        <p>마감 임박순 — 원문 링크와 피클 프롬프트까지</p>
+      </div>
+    </div>
+
+    <div class="tools" id="tools">
+      <div class="tools-row">
+        <button type="button" class="tools-toggle" id="toolsToggle" aria-expanded="false" aria-controls="toolsPanel">
+          <span class="tools-ico" aria-hidden="true">⚙</span>
+          <span class="tools-label">필터</span>
+          <b class="tools-state" id="toolsState">전체</b>
+          <span class="tools-chev" aria-hidden="true">⌄</span>
+        </button>
+        <div class="sorttabs" role="group" aria-label="정렬">
+          <button type="button" class="sorttab is-on" data-sort="deadline" aria-pressed="true">마감 임박</button>
+          <button type="button" class="sorttab" data-sort="winners" aria-pressed="false">당첨 많은</button>
+          <button type="button" class="sorttab" data-sort="time" aria-pressed="false">짧은 소요</button>
+        </div>
+      </div>
+      <div class="tools-panel" id="toolsPanel" hidden>
+        <div class="filterbar">
+          <div class="segment" role="group" aria-label="마감 구간">
+            <button type="button" class="seg is-on" data-closing="all" aria-pressed="true">전체</button>
+            <button type="button" class="seg" data-closing="week" aria-pressed="false">오늘·이번 주 마감</button>
+          </div>
+          <div class="chip-block">
+            <p class="chip-label">참여 유형</p>
+            <div class="chips" id="typeChips" role="group" aria-label="참여 유형"></div>
+          </div>
+          <div class="chip-block">
+            <p class="chip-label">경품</p>
+            <div class="chips" id="prizeChips" role="group" aria-label="경품"></div>
+          </div>
+          <div class="chip-block">
+            <p class="chip-label">참여 조건</p>
+            <div class="chips" id="loginChips" role="group" aria-label="참여 조건"></div>
+          </div>
+        </div>
+
+        <div class="searchbox">
+          <span class="searchbox-ico" aria-hidden="true">🔎</span>
+          <label class="sr-only" for="eventSearch">이벤트 검색</label>
+          <input type="search" id="eventSearch" placeholder="이벤트 제목·기관·경품 검색" autocomplete="off">
+          <button type="button" class="searchbox-clear" id="eventSearchClear" hidden>지우기</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-bar">
+      <p id="listCount" class="list-count">0건</p>
+      <p id="myFilterNote" class="filter-note" hidden>
+        <span id="myFilterText">내 기록만 보는 중</span>
+        <button type="button" id="myFilterClear">해제</button>
+      </p>
+    </div>
+    <div id="eventList" class="event-list"></div>
+    <p id="emptyState" class="empty" hidden>조건에 맞는 이벤트가 없습니다. 필터를 풀어 보세요.</p>
+  </section>
+
+  <section id="my" class="container section" aria-labelledby="myTitle">
+    <div class="section-head">
+      <div class="section-copy">
+        <h2 id="myTitle">👤 내 기록</h2>
+        <p>찜·참여완료·루틴은 이 기기 브라우저에만 저장됩니다</p>
+      </div>
+    </div>
+    <div class="card my-card">
+      <div class="my-stats">
+        <button type="button" class="my-stat" data-flag="saved" aria-pressed="false">
+          <span class="my-label">찜</span>
+          <b class="my-value" id="progressSaved">0건</b>
+        </button>
+        <button type="button" class="my-stat" data-flag="done" aria-pressed="false">
+          <span class="my-label">참여완료</span>
+          <b class="my-value" id="progressDone">0건</b>
+        </button>
+      </div>
+      <div class="my-progress">
+        <div class="bar"><i id="myBar"></i></div>
+        <p id="myCaption">0건 중 0건 완료</p>
+      </div>
+    </div>
+
+    <div class="card routine-card">
+      <div class="routine-head">
+        <div>
+          <p class="routine-title">🪴 내 루틴</p>
+          <p class="routine-sub">담은 앱을 오늘 하나씩 체크하세요</p>
+        </div>
+        <p class="routine-progress" id="routineProgress">0개 중 0개 완료</p>
+      </div>
+      <div class="bar routine-bar"><i id="routineBar"></i></div>
+      <ul id="routineList" class="routine-list"></ul>
+      <p id="routineEmpty" class="routine-empty">보너스 상세에서 <b>내 루틴에 추가</b>를 누르면 여기에 쌓입니다.</p>
+    </div>
+  </section>
+
+  <section id="notice" class="container section" aria-labelledby="noticeTitle">
+    <div class="section-head">
+      <div class="section-copy">
+        <h2 id="noticeTitle">확인 기준</h2>
+        <p>숫자와 링크는 이 기준으로만 적습니다</p>
+      </div>
+    </div>
+    <div class="notice-card">
+      <p class="notice-lead" id="noticeText">데이터를 불러오는 중입니다.</p>
+      <ul>
+        <li>카드의 <b>참여완료</b>·<b>찜</b>·<b>내 루틴</b>·<b>좋아요</b>는 이 기기 브라우저에만 저장됩니다. 서버 집계가 아닙니다.</li>
+        <li>가입 보너스의 <b>소요 시간·난이도</b>는 수령 조건(설치·본인인증·계좌·거래)을 기준으로 정리한 참고값입니다.</li>
+        <li><b>집계 기준</b> 배지가 붙은 카드는 집계 사이트(프리티켓·이벤트 나라·쌀먹냥) 목록에서 확인한 정보입니다. 원문을 직접 확인한 카드에는 배지가 없습니다.</li>
+        <li>경품과 마감은 주최 측 사정으로 바뀔 수 있습니다. 응모 전 원본 페이지에서 다시 확인하세요.</li>
+        <li>접수·추첨·경품 발송은 각 주최 기관이 합니다. 이 사이트는 링크만 모읍니다.</li>
+        <li>설문 입력은 대장님 정보로 진행되며, ‘피클 프롬프트 복사’는 복사만 합니다. 제출은 직접 확인 후에 하세요.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="container section coupang-section" aria-labelledby="coupangHead">
+    <div class="coupang">
+      <p class="coupang-kicker">쿠팡 파트너스</p>
+      <p class="coupang-title" id="coupangHead">생활용품 최저가</p>
+      <p class="coupang-sub" id="coupangSub">같은 가격, 같은 배송</p>
+      <a id="coupangLink" class="coupang-cta" href="#" target="_blank" rel="noopener sponsored">쿠팡 가기 →</a>
+      <p class="disclosure" id="coupangDisclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <p class="foot-brand"><span class="brand-mark brand-mark-sm" aria-hidden="true">₩</span> 백수 생존 쌀먹 레이더 <span class="foot-dim">— 세상의 마감 전 이벤트만</span></p>
+    <p class="foot-text">이 페이지의 쿠팡 링크와 추천인 카드에는 대가성·제휴 관계가 있습니다. 응모·추첨·경품 발송은 각 주최 기관이 하고, 이 사이트는 원본 링크와 확인일만 정리합니다.</p>
+
+    <div class="foot-install">
+      <div class="foot-install-copy">
+        <p class="foot-install-title">📲 폰에서 바로 열기</p>
+        <p class="foot-install-sub">PC에서 QR을 스캔하면 이 페이지가 폰에 열립니다.</p>
+        <p class="foot-install-url" id="footUrl">baeksu-radar.github.io</p>
+      </div>
+      <div class="foot-qr" id="footQr" role="img" aria-label="이 사이트로 이동하는 QR코드"></div>
+    </div>
+
+    <p class="foot-links">
+      <a href="#affiliate">앱테크</a>
+      <a href="#list">이벤트</a>
+      <a href="#my">내 기록</a>
+      <a href="#notice">확인 기준</a>
+    </p>
+    <p class="foot-copy">© 2026 백수 생존 쌀먹 레이더 · 데이터 기준 <span id="footDate">2026-12-11</span></p>
+  </div>
+</footer>
+
+<nav class="tabbar" aria-label="빠른 이동">
+  <a href="#top"><span class="tabbar-ico" aria-hidden="true">🏠</span>홈</a>
+  <a href="#affiliate"><span class="tabbar-ico" aria-hidden="true">💸</span>앱테크</a>
+  <a href="#list"><span class="tabbar-ico" aria-hidden="true">🎁</span>이벤트</a>
+  <a href="#my"><span class="tabbar-ico" aria-hidden="true">✅</span>내 기록</a>
+  <a href="#notice"><span class="tabbar-ico" aria-hidden="true">📋</span>기준</a>
+</nav>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-backdrop" data-close-sheet></div>
+  <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-describedby="sheetKicker">
+    <div class="sheet-bar">
+      <div class="sheet-bar-copy">
+        <p class="sheet-kicker" id="sheetKicker">가입 보너스</p>
+        <h2 class="sheet-title" id="sheetTitle">상세</h2>
+      </div>
+      <button type="button" class="sheet-close" data-close-sheet aria-label="닫기">✕</button>
+    </div>
+    <div class="sheet-body" id="sheetBody"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<noscript><p class="nojs">이 페이지는 이벤트 목록을 JSON에서 불러옵니다. 자바스크립트를 켜 주세요.</p></noscript>
+
+<script src="vendor/qrcode.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

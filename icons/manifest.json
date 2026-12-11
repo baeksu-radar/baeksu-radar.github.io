@@ -1,0 +1,106 @@
+{
+ "tiktok": {
+  "file": "icons/tiktok.png",
+  "appName": "TikTok 틱톡",
+  "seller": "TIKTOK PTE. LTD.",
+  "bundleId": "com.ss.iphone.ugc.Ame",
+  "appStore": "https://apps.apple.com/kr/app/tiktok-%ED%8B%B1%ED%86%A1/id1235601864?uo=4",
+  "size": [
+   256,
+   256
+  ],
+  "imageSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/32/51/cc325125-e939-eeca-96d5-1eb36bc3f060/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.png",
+  "fetchedAt": "2026-12-11"
+ },
+ "tiktok-lite": {
+  "file": "icons/tiktok-lite.png",
+  "appName": "TikTok Lite",
+  "seller": "TIKTOK PTE. LTD.",
+  "bundleId": "com.ss.iphone.ugc.tiktok.lite",
+  "appStore": "https://apps.apple.com/kr/app/tiktok-lite/id6447160980?uo=4",
+  "size": [
+   256,
+   256
+  ],
+  "imageSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/7a/22/b17a2291-45c6-e261-e584-28e7609b5a29/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.png",
+  "fetchedAt": "2026-12-11"
+ },
+ "bithumb": {
+  "file": "icons/bithumb.png",
+  "appName": "빗썸",
+  "seller": "Bithumb Co., Ltd.",
+  "bundleId": "com.btckorea.bithumb",
+  "appStore": "https://apps.apple.com/kr/app/%EB%B9%97%EC%8D%B8/id1299421592?uo=4",
+  "size": [
+   256,
+   256
+  ],
+  "imageSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/13/31/19133139-b435-aa35-fc2b-635d2e56dfa5/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/256x256bb.png",
+  "fetchedAt": "2026-12-11"
+ },
+ "coinone": {
+  "file": "icons/coinone.png",
+  "appName": "코인원 - 디지털 자산 거래소",
+  "seller": "Coinone Inc.",
+  "bundleId": "kr.co.coinone.officialapp",
+  "appStore": "https://apps.apple.com/kr/app/%EC%BD%94%EC%9D%B8%EC%9B%90-%EB%94%94%EC%A7%80%ED%84%B8-%EC%9E%90%EC%82%B0-%EA%B1%B0%EB%9E%98%EC%86%8C/id1326526995?uo=4",
+  "size": [
+   256,
+   256
+  ],
+  "imageSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/88/d8/bc88d8ab-61f5-4166-4dc6-abea5ffacb96/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.png",
+  "fetchedAt": "2026-12-11"
+ },
+ "kbank": {
+  "file": "icons/kbank.png",
+  "appName": "케이뱅크",
+  "seller": "kbank",
+  "bundleId": "com.kbankwith.smartbank",
+  "appStore": "https://apps.apple.com/kr/app/%EC%BC%80%EC%9D%B4%EB%B1%85%ED%81%AC/id1178872627?uo=4",
+  "size": [
+   256,
+   256
+  ],
+  "imageSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/60/58/546058b0-7611-05ca-791b-04bfff2b6597/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.png",
+  "fetchedAt": "2026-12-11"
+ },
+ "cashwalk": {
+  "file": "icons/cashwalk.png",
+  "appName": "캐시워크 - 돈 버는 만보기",
+  "seller": "CashWalk, Inc.",
+  "bundleId": "com.cashwalk.cashwalk",
+  "appStore": "https://apps.apple.com/kr/app/%EC%BA%90%EC%8B%9C%EC%9B%8C%ED%81%AC-%EB%8F%88-%EB%B2%84%EB%8A%94-%EB%A7%8C%EB%B3%B4%EA%B8%B0/id1220307907?uo=4",
+  "size": [
+   256,
+   256
+  ],
+  "imageSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/f6/34/39f6348b-f298-f037-2926-2f3f3e6ca09a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/256x256bb.png",
+  "fetchedAt": "2026-12-11"
+ },
+ "monimo": {
+  "file": "icons/monimo.png",
+  "appName": "모니모(삼성금융통합앱) 생명 화재 카드 증권",
+  "seller": "Samsungcard Co., Ltd.",
+  "bundleId": "com.samsungCard.samsungCard",
+  "appStore": "https://apps.apple.com/kr/app/%EB%AA%A8%EB%8B%88%EB%AA%A8-%EC%82%BC%EC%84%B1%EA%B8%88%EC%9C%B5%ED%86%B5%ED%95%A9%EC%95%B1-%EC%83%9D%EB%AA%85-%ED%99%94%EC%9E%AC-%EC%B9%B4%EB%93%9C-%EC%A6%9D%EA%B6%8C/id379577046?uo=4",
+  "size": [
+   256,
+   256
+  ],
+  "imageSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/69/11/5f691199-5f9e-b001-7089-41ab4bcd3c7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.png",
+  "fetchedAt": "2026-12-11"
+ },
+ "toss": {
+  "file": "icons/toss.png",
+  "appName": "토스",
+  "seller": "Viva Republica",
+  "bundleId": "com.vivarepublica.cash",
+  "appStore": "https://apps.apple.com/kr/app/%ED%86%A0%EC%8A%A4/id839333328?uo=4",
+  "size": [
+   256,
+   256
+  ],
+  "imageSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/65/61/d96561a4-e9a6-0afe-a192-f3a90805986c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.png",
+  "fetchedAt": "2026-12-11"
+ }
+}

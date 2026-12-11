@@ -1,0 +1,403 @@
+{
+  "updatedAt": "2026-12-11T04:35:00+09:00",
+  "referenceDate": "2026-12-11",
+  "_howto": "이 파일만 고치면 화면이 바로 바뀝니다. invites[] 한 칸 = 카드 한 장 + 상세 화면 한 장. 대장님 초대 링크·코드가 생기면 url·code 에 넣고 placeholder 를 false 로 바꾸면 '[초대 링크 설정 전 — 예시]' 배지가 사라지고 CTA·복사·QR이 살아납니다. 금액은 amountLabel(사람이 읽는 금액)·amountSub(조건 붙은 설명)·amount(숫자, 정렬용)·unit(현금/포인트/리워드/코인)·condition(수령 조건)·checkedAt(확인일)·inviter(초대한 사람 몫)·note(주의 한 줄)로 나눠 적습니다. 화면용 큰 금액은 amountBig · amountBigNote 이고, amountLabel 의 뜻을 벗어나면 안 됩니다. spec{earnings,minutes,difficulty,platform} 은 condition(본인인증·계좌·거래)을 기준으로 정리한 참고값입니다. icon 은 gifti-site/icons/ 로컬 PNG(앱스토어 공식 아이콘), company 는 앱스토어 판매자명입니다. kind 는 세모앱테크 도식화 2페이지의 수익 유형: '1-A' 가입 즉시 / '1-B' 추가 미션. hidden: true 인 칸은 데이터에만 남기고 화면에는 그리지 않습니다(초대 링크·코드가 생기면 hidden 을 지우면 다시 보입니다).",
+  "bonusMeta": {
+    "checkedAt": "2026-12-11",
+    "types": {
+      "1-A": "가입 즉시",
+      "1-B": "추가 미션"
+    },
+    "disclosure": "이 카드의 초대 링크로 가입하면 운영자에게도 리워드가 지급됩니다(대가성 표시). 가입자 혜택은 동일합니다.",
+    "amountNotice": "금액은 앱 안내가 기준인 참고 금액입니다. 확인일을 함께 표기하며, 링크·코드를 넣기 전까지는 예시 카드입니다.",
+    "specNotice": "소요 시간·난이도는 수령 조건(설치·본인인증·계좌·거래)을 기준으로 정리한 참고값입니다. 금액·조건은 앱 안내가 바뀌면 함께 바뀝니다.",
+    "iconNotice": "앱 아이콘은 각 앱 개발사의 상표이며, 앱을 식별하기 위한 목적으로만 사용합니다.",
+    "localNotice": "완료 표시·좋아요·내 조회·루틴은 이 기기 브라우저에만 저장됩니다. 서버 집계가 아닙니다."
+  },
+  "coupang": {
+    "tag": "AF1381574",
+    "partnerName": "쿠팡 파트너스",
+    "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "link": "https://link.coupang.com/a/jnl2XzVu4O",
+    "placeholder": false,
+    "placeholderNote": "",
+    "headline": "오늘의 골드박스 특가",
+    "subline": "단 하루 특가 · 로켓배송",
+    "cta": "특가 구경하기"
+  },
+  "invites": [
+    {
+      "id": "tiktok",
+      "name": "틱톡",
+      "fullName": "틱톡 (TikTok)",
+      "tag": "숏폼",
+      "kind": "1-B",
+      "kindLabel": "추가 미션",
+      "amountLabel": "2만 5,000원 상당",
+      "amountSub": "리워드 잔액으로 교환 · 현금 아님",
+      "amount": 25000,
+      "unit": "리워드",
+      "condition": "본인인증 + 코드",
+      "checkedAt": "2026-12-10",
+      "inviter": "금액 앱 안내 (미확인)",
+      "note": "현금 아님 · 만 19세 이상",
+      "priority": "상",
+      "code": "935975743",
+      "url": "https://www.tiktok.com/d/2/ZS95nvHpaBE8D-cKAGY",
+      "placeholder": false,
+      "icon": "icons/tiktok.png",
+      "company": "TIKTOK PTE. LTD.",
+      "amountBig": "₩25,000",
+      "amountBigNote": "상당 · 리워드 잔액",
+      "summary": "숏폼 보고 친구 초대하면 리워드 — 틱톡 본체도 앱테크",
+      "spec": {
+        "earnings": "2만 5,000원 상당\n리워드 잔액",
+        "minutes": "10~20분",
+        "difficulty": "쉬움",
+        "platform": "iOS · Android"
+      },
+      "tags": ["#숏폼", "#리워드", "#본인인증", "#만19세"],
+      "steps": [
+        "앱스토어·플레이스토어에서 '틱톡'을 설치한다 (틱톡 라이트와 다른 앱)",
+        "만 19세 이상 신규 계정으로 가입한다",
+        "가입 후 24시간 안에 초대 코드 935975743을 입력한다",
+        "리워드(동전) 탭에서 적립을 확인하고, 교환·출금 절차를 거친다"
+      ],
+      "tips": [
+        "현금이 아니라 틱톡 리워드 잔액으로 들어갑니다. 출금·교환 조건은 앱 안내를 확인하세요.",
+        "과거에 틱톡을 설치했던 계정은 신규 대상이 아닐 수 있습니다."
+      ],
+      "stores": {
+        "ios": "https://apps.apple.com/kr/app/id1235601864",
+        "android": "https://play.google.com/store/search?q=%ED%8B%B1%ED%86%A1&c=apps"
+      }
+    },
+    {
+      "id": "bithumb",
+      "name": "빗썸",
+      "fullName": "빗썸",
+      "tag": "거래소",
+      "kind": "1-B",
+      "kindLabel": "추가 미션",
+      "amountLabel": "가입·계좌 3만원",
+      "amountSub": "30만원 거래하면 총 7만원",
+      "amount": 30000,
+      "unit": "현금",
+      "condition": "본인인증·계좌·거래",
+      "checkedAt": "2026-12-10",
+      "inviter": "친구 1명당 3만원",
+      "note": "생애 최초 · 가입 후 7일 내 코드",
+      "priority": "상",
+      "code": "",
+      "url": "",
+      "placeholder": true,
+      "hidden": true,
+      "icon": "icons/bithumb.png",
+      "company": "Bithumb Co., Ltd.",
+      "amountBig": "₩70,000",
+      "amountBigNote": "거래까지 하면 · 가입+계좌만 3만원",
+      "summary": "가입·KYC 2만 + 계좌 1만 + 30만원 거래 4만 — 최고 단가, 거래 미션 포함",
+      "spec": {
+        "earnings": "가입·계좌 3만원\n+ 거래 4만원",
+        "minutes": "20~30분",
+        "difficulty": "보통",
+        "platform": "iOS · Android"
+      },
+      "tags": ["#거래소", "#현금", "#생애최초", "#거래미션"],
+      "steps": [
+        "빗썸 앱을 설치하고 생애 최초 계정으로 가입한다",
+        "본인인증(KYC)과 원화 계좌 연결을 마친다 (여기까지 3만원)",
+        "가입일로부터 7일 안에 [더보기 > 쿠폰/코드 등록 > 초대코드 등록]에 코드를 넣는다",
+        "30만원 이상 거래하면 4만원이 더 붙어 최대 7만원이 된다"
+      ],
+      "tips": [
+        "‘7만원’만 쓰면 30만원 거래를 숨기는 셈입니다. 가입·계좌 3만원과 거래 4만원을 나눠 보세요.",
+        "리워드는 30일 출금 제한이 있고, 거래가 1년간 30일 이상 없으면 소멸할 수 있습니다."
+      ],
+      "stores": {
+        "ios": "https://apps.apple.com/kr/app/id1299421592",
+        "android": "https://play.google.com/store/search?q=%EB%B9%97%EC%8D%B8&c=apps"
+      }
+    },
+    {
+      "id": "coinone",
+      "name": "코인원",
+      "fullName": "코인원",
+      "tag": "거래소",
+      "kind": "1-A",
+      "kindLabel": "가입 즉시",
+      "amountLabel": "3만원 상당 BTC",
+      "amountSub": "12월 신규 이벤트 · 초대 4,000원 별도",
+      "amount": 30000,
+      "unit": "코인",
+      "condition": "카카오뱅크 계좌 연결",
+      "checkedAt": "2026-12-11",
+      "inviter": "친구 1명당 4,000원",
+      "note": "초대코드는 가입 후 3일 내 등록",
+      "priority": "상",
+      "code": "",
+      "url": "",
+      "placeholder": true,
+      "hidden": true,
+      "icon": "icons/coinone.png",
+      "company": "Coinone Inc.",
+      "amountBig": "₩30,000",
+      "amountBigNote": "상당 BTC · 입금·거래 미션 없음",
+      "summary": "가입 + KYC + 카카오뱅크 계좌 연결만 — 거래 없이 받는 3만원",
+      "spec": {
+        "earnings": "3만원 상당 BTC\n초대 1명당 4,000원",
+        "minutes": "20~30분",
+        "difficulty": "보통",
+        "platform": "iOS · Android"
+      },
+      "tags": ["#거래소", "#코인", "#계좌연결", "#미션없음"],
+      "steps": [
+        "코인원 앱을 설치하고 생애 최초 계정으로 가입한다",
+        "본인인증(KYC)을 마치고 카카오뱅크 계좌를 연결한다",
+        "가입 후 3일 안에 초대코드를 등록한다 (초대 링크로 가입하면 자동 입력)",
+        "가입한 달 안에 12월 이벤트 코드를 [더보기 > 이벤트 코드]에 넣는다"
+      ],
+      "tips": [
+        "초대코드와 이벤트 코드는 서로 다른 칸입니다. 둘을 구분해서 넣어야 합니다.",
+        "은행 점검 시간(23:30~00:20)에는 코드 입력이 막힐 수 있습니다."
+      ],
+      "stores": {
+        "ios": "https://apps.apple.com/kr/app/id1326526995",
+        "android": "https://play.google.com/store/search?q=%EC%BD%94%EC%9D%B8%EC%9B%90&c=apps"
+      }
+    },
+    {
+      "id": "kbank",
+      "name": "케이뱅크",
+      "fullName": "케이뱅크",
+      "tag": "은행",
+      "kind": "1-B",
+      "kindLabel": "추가 미션",
+      "amountLabel": "현금 1만원",
+      "amountSub": "첫 계좌 개설 · 12/31까지",
+      "amount": 10000,
+      "unit": "현금",
+      "condition": "본인인증·계좌 개설",
+      "checkedAt": "2026-12-10",
+      "inviter": "1명당 5,000원~1만원",
+      "note": "최초 1회 · 재가입은 재지급 없음",
+      "priority": "상",
+      "code": "",
+      "url": "",
+      "placeholder": true,
+      "hidden": true,
+      "icon": "icons/kbank.png",
+      "company": "kbank",
+      "amountBig": "₩10,000",
+      "amountBigNote": "현금 · 12/31까지",
+      "summary": "처음 가입하고 첫 계좌만 만들면 대표계좌로 현금 1만원",
+      "spec": {
+        "earnings": "현금 1만원\n초대 1명당 5,000~1만원",
+        "minutes": "15~25분",
+        "difficulty": "보통",
+        "platform": "iOS · Android"
+      },
+      "tags": ["#은행", "#현금", "#첫계좌", "#기간한정"],
+      "steps": [
+        "케이뱅크 앱을 설치하고 최초 1회 가입한다",
+        "본인인증 후 첫 계좌를 개설한다",
+        "가입 시 초대코드·추천 링크를 넣는다",
+        "대표계좌로 현금 1만원이 들어오는지 확인한다"
+      ],
+      "tips": [
+        "다른 금융사 계좌를 만든 지 20영업일이 안 됐으면 개설이 거절될 수 있습니다.",
+        "탈퇴 후 다시 가입해도 재지급되지 않습니다. 12월 크리스마스 랜덤 이벤트와는 별개입니다."
+      ],
+      "stores": {
+        "ios": "https://apps.apple.com/kr/app/id1178872627",
+        "android": "https://play.google.com/store/search?q=%EC%BC%80%EC%9D%B4%EB%B1%85%ED%81%AC&c=apps"
+      }
+    },
+    {
+      "id": "tiktok-lite",
+      "name": "틱톡 라이트",
+      "fullName": "틱톡 라이트 (TikTok Lite)",
+      "tag": "숏폼",
+      "kind": "1-B",
+      "kindLabel": "추가 미션",
+      "amountLabel": "신규 4,500원",
+      "amountSub": "출석 라운드 보너스는 별도",
+      "amount": 4500,
+      "unit": "현금",
+      "condition": "본인인증 + 코드",
+      "checkedAt": "2026-12-10",
+      "inviter": "10일 출석 완주 시 라운드 보너스",
+      "note": "출석 라운드는 가입 즉시 금액 아님",
+      "priority": "상",
+      "code": "",
+      "url": "https://lite.tiktok.com/t/ZS95ncAbyXmWR-HXhwb/",
+      "placeholder": false,
+      "icon": "icons/tiktok-lite.png",
+      "company": "TIKTOK PTE. LTD.",
+      "amountBig": "₩4,500",
+      "amountBigNote": "신규 가입 · 출석 라운드 별도",
+      "summary": "설치하고 24시간 안에 계정 만들고 코드 넣으면 4,500원 — 진입장벽 최저",
+      "spec": {
+        "earnings": "신규 4,500원\n+ 출석 라운드 별도",
+        "minutes": "10~20분",
+        "difficulty": "쉬움",
+        "platform": "iOS · Android"
+      },
+      "tags": ["#숏폼", "#현금", "#24시간", "#출석"],
+      "steps": [
+        "앱스토어·플레이스토어에서 '틱톡 라이트'를 설치한다 (일반 틱톡과 다른 앱)",
+        "기존 틱톡 계정 또는 새 계정으로 가입한다 (초대 링크로 가입하면 신규 보상이 가장 큼)",
+        "가입 후 24시간 안에 리워드 탭에서 코드를 넣는다",
+        "매일 출석·영상 시청으로 포인트를 모아 5,000원부터 출금한다"
+      ],
+      "tips": [
+        "같은 와이파이로 가족이 이미 쓰면 ‘참여 대상 아님’ 오류가 날 수 있습니다.",
+        "‘최대 10만원’은 친구 2~4명을 10일 출석까지 끌고 갔을 때의 라운드 합계입니다. 가입 즉시 금액이 아닙니다."
+      ],
+      "stores": {
+        "ios": "https://apps.apple.com/kr/app/id6447160980",
+        "android": "https://play.google.com/store/search?q=%ED%8B%B1%ED%86%A1%20%EB%9D%BC%EC%9D%B4%ED%8A%B8&c=apps"
+      }
+    },
+    {
+      "id": "cashwalk",
+      "name": "캐시워크",
+      "fullName": "캐시워크",
+      "tag": "만보기",
+      "kind": "1-A",
+      "kindLabel": "가입 즉시",
+      "amountLabel": "3,000캐시",
+      "amountSub": "가입일 포함 3일 내 코드",
+      "amount": 3000,
+      "unit": "포인트",
+      "condition": "코드 입력",
+      "checkedAt": "2026-11",
+      "inviter": "3,000캐시 + 10명마다 2,000",
+      "note": "캐시는 쿠폰 교환용 · 현금 아님",
+      "priority": "상",
+      "code": "",
+      "url": "",
+      "placeholder": true,
+      "hidden": true,
+      "icon": "icons/cashwalk.png",
+      "company": "CashWalk, Inc.",
+      "amountBig": "₩3,000",
+      "amountBigNote": "캐시 · 쿠폰 교환용",
+      "summary": "국민 만보기 — 걸으면 캐시가 쌓이고, 가입할 때 코드 한 번이면 3,000캐시",
+      "spec": {
+        "earnings": "3,000캐시\n+ 걷기 보물상자",
+        "minutes": "5분 이내",
+        "difficulty": "쉬움",
+        "platform": "iOS · Android"
+      },
+      "tags": ["#만보기", "#포인트", "#쿠폰교환"],
+      "steps": [
+        "캐시워크 앱을 설치하고 가입한다",
+        "가입일을 포함해 3일 안에 추천코드를 입력한다",
+        "걸음 수 구간마다 열리는 보물상자로 캐시를 더 모은다",
+        "모은 캐시는 제휴점 쿠폰으로 교환한다"
+      ],
+      "tips": [
+        "캐시는 현금이 아니라 쿠폰 교환용 포인트입니다.",
+        "추천코드는 [설정 > 프로필 설정 > 추천코드]에서 확인합니다(친구초대 탭은 없어졌습니다)."
+      ],
+      "stores": {
+        "ios": "https://apps.apple.com/kr/app/id1220307907",
+        "android": "https://play.google.com/store/search?q=%EC%BA%90%EC%8B%9C%EC%9B%8C%ED%81%AC&c=apps"
+      }
+    },
+    {
+      "id": "monimo",
+      "name": "모니모",
+      "fullName": "모니모",
+      "tag": "금융",
+      "kind": "1-A",
+      "kindLabel": "가입 즉시",
+      "amountLabel": "1,000원 이상 랜덤",
+      "amountSub": "스페셜젤리 1개 → 모니머니",
+      "amount": 1000,
+      "unit": "포인트",
+      "condition": "코드 1회",
+      "checkedAt": "2026-12-02",
+      "inviter": "스페셜젤리 + 추가 모니머니",
+      "note": "1원부터 현금 출금 · 젤리는 그달 말일 소멸",
+      "priority": "상",
+      "code": "",
+      "url": "",
+      "placeholder": true,
+      "hidden": true,
+      "icon": "icons/monimo.png",
+      "company": "Samsungcard Co., Ltd.",
+      "amountBig": "₩1,000",
+      "amountBigNote": "이상 랜덤 · 모니머니",
+      "summary": "삼성 금융 통합앱 — 코드 한 번으로 스페셜젤리, 1원부터 현금 출금",
+      "spec": {
+        "earnings": "스페셜젤리 1개\n→ 1,000원 이상 랜덤",
+        "minutes": "5~10분",
+        "difficulty": "쉬움",
+        "platform": "iOS · Android"
+      },
+      "tags": ["#금융", "#랜덤", "#현금출금"],
+      "steps": [
+        "모니모 앱을 설치하고 최초 가입한다",
+        "가입 후 초대코드를 1회 입력한다 (변경 불가)",
+        "받은 스페셜젤리를 모니머니로 바꾼다",
+        "모니머니를 1원부터 현금으로 출금한다"
+      ],
+      "tips": [
+        "‘가입만 해도 5,000원+’는 초대한 사람 몫입니다. 방문자 몫은 랜덤 젤리입니다.",
+        "젤리는 적립한 달 말일 23:59에 소멸합니다. 모니머니로 바꾸면 유효기간이 10년입니다."
+      ],
+      "stores": {
+        "ios": "https://apps.apple.com/kr/app/id379577046",
+        "android": "https://play.google.com/store/search?q=%EB%AA%A8%EB%8B%88%EB%AA%A8&c=apps"
+      }
+    },
+    {
+      "id": "toss",
+      "name": "토스",
+      "fullName": "토스",
+      "tag": "금융",
+      "kind": "1-A",
+      "kindLabel": "가입 즉시",
+      "amountLabel": "1,000P",
+      "amountSub": "앱 내 현재 진행 확인 필요",
+      "amount": 1000,
+      "unit": "포인트",
+      "condition": "가입 후 24시간 내 코드",
+      "checkedAt": "2026-12-09",
+      "inviter": "1,000P (최대 20회)",
+      "note": "과거 가입 이력 있으면 불가",
+      "priority": "상",
+      "code": "",
+      "url": "",
+      "placeholder": true,
+      "hidden": true,
+      "icon": "icons/toss.png",
+      "company": "Viva Republica",
+      "amountBig": "₩1,000",
+      "amountBigNote": "P · 가입 후 24시간 내",
+      "summary": "9자리 코드로 가입 후 24시간 안에 입력 — ‘가입만’에 가장 가까운 1,000P",
+      "spec": {
+        "earnings": "1,000P (양쪽)\n최대 20회",
+        "minutes": "5분 이내",
+        "difficulty": "쉬움",
+        "platform": "iOS · Android"
+      },
+      "tags": ["#금융", "#포인트", "#24시간"],
+      "steps": [
+        "토스 앱을 설치하고 가입한다 (과거 가입 이력이 있으면 대상이 아님)",
+        "가입 후 24시간 안에 9자리 초대코드를 입력한다",
+        "양쪽에 1,000P가 들어오는지 [설정 > 친구 초대하고 포인트 받기]에서 확인한다"
+      ],
+      "tips": [
+        "마케팅 페이지는 ‘이벤트 종료’로 보이지만 고객센터 FAQ는 1,000P 조건이 유효하다고 안내합니다. 앱에서 한 번 확인하세요.",
+        "탈퇴·삭제 후 재가입해도 과거 이력이 있으면 받을 수 없습니다."
+      ],
+      "stores": {
+        "ios": "https://apps.apple.com/kr/app/id839333328",
+        "android": "https://play.google.com/store/search?q=%ED%86%A0%EC%8A%A4&c=apps"
+      }
+    }
+  ]
+}

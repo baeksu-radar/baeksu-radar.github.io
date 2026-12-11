@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2026-12-11T13:30+09:00",
+  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
+  "items": [
+    {
+      "id": "8527004003",
+      "name": "피지 모락셀라 냄새제거 세탁세제 코튼향",
+      "price": 15950,
+      "image": "https://image10.coupangcdn.com/image/retail/images/2026/04/06/16/1/1b23d043-ce1e-46e9-b7af-f803a16c6132.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8527004003&itemId=24689455523&vendorItemId=95175775104&traceid=V0-143-8d79f6b2a59883f6&pt=0&slot=1",
+      "category": "생활용품",
+      "isRocket": true
+    },
+    {
+      "id": "252301180",
+      "name": "코멧 시그니처 아기물티슈 엠보싱 캡형 저자극 더마테스트 시험완료",
+      "price": 11690,
+      "image": "https://image2.coupangcdn.com/image/retail/images/9084091501221-f02120d0-8bf3-41b1-81ab-44740731e905.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=252301180&itemId=795038805&vendorItemId=5018255169&traceid=V0-143-d36878ff7f395b16&pt=0&slot=2",
+      "category": "출산/유아",
+      "isRocket": true
+    },
+    {
+      "id": "6262029593",
+      "name": "스타벅스 미디엄 로스트 아메리카노 원두커피믹스",
+      "price": 11620,
+      "image": "https://img1c.coupangcdn.com/image/1025_amir_coupang_oct_80k/42a5/329f18046272cfaf0c18d676f3942665043814bccbd794a95db90a43f4a3.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6262029593&itemId=23343834052&vendorItemId=90375249663&traceid=V0-143-8fdacc5324147e6d&pt=0&slot=3",
+      "category": "식품",
+      "isRocket": true
+    },
+    {
+      "id": "10000011585672",
+      "name": "★[특가][대/소공통] 레고랜드 1일 이용권",
+      "price": 40000,
+      "image": "https://img3a.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/47cace78-14c0-4e49-a74b-f50c8fd3c73e.jpg",
+      "url": "https://link.coupang.com/re/AFFTDP?lptag=AF1381574&pageKey=10000011585672&vendorItemId=70000322846990&itemId=20002267408404&traceid=V0-143-8fef2acce4e2e5a8&pt=0&slot=9",
+      "category": "국내투어",
+      "isRocket": false
+    },
+    {
+      "id": "8732326011",
+      "name": "아리얼 엑스퍼트 펩타이드 콜라겐 레티놀 겔 마스크",
+      "price": 13250,
+      "image": "https://image12.coupangcdn.com/image/retail/images/2025/04/23/10/1/b31cd08c-af56-443f-abf9-df43f8a6423e.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8732326011&itemId=25374620991&vendorItemId=92368716817&traceid=V0-143-ad2a992905b53a1f&pt=0&slot=12",
+      "category": "뷰티",
+      "isRocket": true
+    },
+    {
+      "id": "7115546499",
+      "name": "까사베니 연마제 없는 스테인레스 김치통",
+      "price": 14900,
+      "image": "https://img4c.coupangcdn.com/image/retail/images/2630186798786898-41d243bd-f7a1-4bdc-94e1-2d4dec325b56.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7115546499&itemId=17801571897&vendorItemId=84965638933&traceid=V0-143-b395a3b9d422a85b&pt=0&slot=20",
+      "category": "주방용품",
+      "isRocket": true
+    }
+  ]
+}
