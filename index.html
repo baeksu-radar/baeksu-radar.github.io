@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#c2410c">
+<meta name="theme-color" content="#ea580c">
 <title>백수 생존 쌀먹 레이더 — 기프티콘 설문·앱테크</title>
 <meta name="description" content="2026년 12월 11일 기준, 마감 전인 기프티콘 설문·퀴즈·인스타그램 댓글 이벤트 1,314건과 가입 리워드 2개, 오늘의 골드박스 6개를 한 화면에. 확인된 당첨 인원·원본 링크·추천인 코드·QR까지.">
 <link rel="canonical" href="https://baeksu-radar.github.io/">
@@ -12,11 +12,51 @@
 <meta property="og:title" content="백수 생존 쌀먹 레이더 — 기프티콘 설문·앱테크">
 <meta property="og:description" content="마감 전 기프티콘 설문·퀴즈·앱테크 이벤트 1,314건을 한 화면에. 카드마다 원본 링크와 피클 프롬프트 복사.">
 <meta property="og:url" content="https://baeksu-radar.github.io/">
+<meta property="og:image" content="https://baeksu-radar.github.io/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="백수 생존 쌀먹 레이더 — 마감 전 기프티콘·앱테크 이벤트">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="백수 생존 쌀먹 레이더 — 기프티콘 설문·앱테크">
+<meta name="twitter:description" content="마감 전 기프티콘 설문·퀴즈·앱테크 이벤트 1,314건을 한 화면에. 매일 오전 8시 갱신, 카드마다 원본 링크와 피클 프롬프트 복사.">
+<meta name="twitter:image" content="https://baeksu-radar.github.io/og-image.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/app-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="쌀먹 레이더">
+<meta name="application-name" content="백수 생존 쌀먹 레이더">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23c2410c'/><text y='72' x='50' font-size='58' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='bold'>₩</text></svg>">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#list">목록으로 바로가기</a>
+
+<div id="installBanner" class="install-banner" hidden role="region" aria-label="홈 화면에 추가 안내" data-mode="android">
+  <div class="install-copy">
+    <p class="install-title">📲 홈 화면에 추가하고 매일 8시 새 이벤트 보기</p>
+    <p class="install-sub">설치하면 앱처럼 전체 화면으로 열려요</p>
+  </div>
+  <button type="button" id="installBtn" class="install-cta">홈 화면에 추가</button>
+  <button type="button" id="installClose" class="install-close" aria-label="설치 안내 닫기(7일간)">✕</button>
+</div>
+
+<div id="iosGuide" class="ios-guide" hidden>
+  <div class="ios-guide-panel" role="dialog" aria-modal="true" aria-labelledby="iosGuideTitle">
+    <div class="ios-guide-head">
+      <p class="ios-guide-kicker">아이폰 · 아이패드 사파리</p>
+      <h2 id="iosGuideTitle">홈 화면에 추가하는 법</h2>
+    </div>
+    <ol class="ios-steps">
+      <li><span class="ios-step-n">1</span><span>사파리 하단의 <b>공유 ↗</b> 버튼을 누릅니다</span></li>
+      <li><span class="ios-step-n">2</span><span>목록에서 <b>홈 화면에 추가</b>를 선택합니다</span></li>
+      <li><span class="ios-step-n">3</span><span>오른쪽 위 <b>추가</b>를 누르면 홈 화면에 앱처럼 생깁니다</span></li>
+    </ol>
+    <p class="ios-guide-note">추가하면 매일 오전 8시에 새 이벤트가 올라온 걸 앱처럼 열어 볼 수 있어요.</p>
+    <button type="button" class="btn btn-primary ios-guide-close" data-close-ios>확인</button>
+  </div>
+</div>
 
 <header class="site-head">
   <div class="container head-inner">
@@ -42,6 +82,7 @@
       <div class="hero-pills">
         <p class="hero-pill"><span>🎁 마감 전만 골랐어요</span></p>
         <p class="hero-pill"><span>⏰ 이번 주 마감 <b id="heroWeek">0</b>건</span></p>
+        <p class="hero-pill streak-pill"><span>🔥 <b id="streakDays">1</b>일 연속 출석</span></p>
       </div>
       <h1 class="hero-title">
         <span class="hero-kicker">지금 응모 가능한 <b id="countAll">0</b>건, 확인된 당첨 인원</span>
@@ -77,6 +118,14 @@
         <span class="quick-sub"><b id="countDone">0</b>건</span>
       </button>
     </div>
+    <a id="hotdealBanner" class="hotdeal-banner" href="https://open.kakao.com/o/grj13IJi" target="_blank" rel="noopener" hidden>
+      <span class="hotdeal-ico" aria-hidden="true">💬</span>
+      <span class="hotdeal-copy">
+        <b id="hotdealTitle">오픈채팅 핫딜정보 입장</b>
+        <span id="hotdealSub">매일 새 이벤트·핫딜 알림 받기</span>
+      </span>
+      <span class="hotdeal-cta">입장하기 <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 
   <section id="affiliate" class="container section" aria-labelledby="affiliateTitle">
@@ -155,6 +204,11 @@
 
     <div class="list-bar">
       <p id="listCount" class="list-count">0건</p>
+      <button type="button" id="newFilter" class="new-filter" aria-pressed="false" hidden>🆕 오늘 새로 추가 <b id="newFilterCount">0</b></button>
+      <p id="dateFilterNote" class="filter-note" hidden>
+        <span id="dateFilterText">날짜 마감만 보는 중</span>
+        <button type="button" id="dateFilterClear">해제</button>
+      </p>
       <p id="myFilterNote" class="filter-note" hidden>
         <span id="myFilterText">내 기록만 보는 중</span>
         <button type="button" id="myFilterClear">해제</button>
@@ -168,9 +222,32 @@
     <div class="section-head">
       <div class="section-copy">
         <h2 id="myTitle">👤 내 기록</h2>
-        <p>찜·참여완료·루틴은 이 기기 브라우저에만 저장됩니다</p>
+        <p>출석·찜·참여완료·루틴은 이 기기 브라우저에만 저장됩니다</p>
       </div>
     </div>
+    <div class="card ret-card">
+      <div class="ret-head">
+        <div class="ret-copy">
+          <p class="ret-title">🔥 <b id="streakNum">1</b>일 연속 출석</p>
+          <p class="ret-sub" id="streakSub">오늘 첫 출석! 내일 또 오면 2일째</p>
+        </div>
+      </div>
+      <div class="streak-dots" id="streakWeek" aria-label="최근 7일 출석"></div>
+      <button type="button" class="btn btn-ghost ret-btn" id="shareBtn">🔗 친구한테 공유하기</button>
+    </div>
+
+    <div class="card ret-card cal-card">
+      <div class="ret-head">
+        <div class="ret-copy">
+          <p class="ret-title">🗓 마감 캘린더</p>
+          <p class="ret-sub">날짜를 누르면 그 날 마감만 모아 봅니다</p>
+        </div>
+      </div>
+      <p class="cal-summary" id="calSummary">마감 일정을 세는 중</p>
+      <div class="cal-days" id="calDays" role="group" aria-label="마감 캘린더"></div>
+      <button type="button" class="btn btn-ghost ret-btn" id="icsDaily">📅 매일 오전 8시 체크 루틴 등록(.ics)</button>
+    </div>
+
     <div class="card my-card">
       <div class="my-stats">
         <button type="button" class="my-stat" data-flag="saved" aria-pressed="false">
@@ -202,6 +279,16 @@
     </div>
   </section>
 
+  <section id="channels" class="container section" aria-labelledby="channelsTitle" hidden>
+    <div class="section-head">
+      <div class="section-copy">
+        <h2 id="channelsTitle">🔔 알림방</h2>
+        <p>새 이벤트가 올라오면 알려 드리는 방</p>
+      </div>
+    </div>
+    <div id="channelList" class="channel-list"></div>
+  </section>
+
   <section id="notice" class="container section" aria-labelledby="noticeTitle">
     <div class="section-head">
       <div class="section-copy">
@@ -213,6 +300,8 @@
       <p class="notice-lead" id="noticeText">데이터를 불러오는 중입니다.</p>
       <ul>
         <li>카드의 <b>참여완료</b>·<b>찜</b>·<b>내 루틴</b>·<b>좋아요</b>는 이 기기 브라우저에만 저장됩니다. 서버 집계가 아닙니다.</li>
+        <li><b>연속 출석</b>과 <b>오늘 새로 추가(NEW)</b>는 이 기기의 방문 기록·지난 방문 목록과 비교해 셉니다. 로그인 없이 기기에만 남습니다.</li>
+        <li><b>.ics</b>는 구글·애플·삼성 캘린더가 읽는 표준 일정 파일입니다. 내려받아 열면 매일 오전 8시 체크나 마감일 오전 9시 알림을 직접 등록할 수 있습니다.</li>
         <li>가입 보너스의 <b>소요 시간·난이도</b>는 수령 조건(설치·본인인증·계좌·거래)을 기준으로 정리한 참고값입니다.</li>
         <li><b>집계 기준</b> 배지가 붙은 카드는 집계 사이트(프리티켓·이벤트 나라·쌀먹냥) 목록에서 확인한 정보입니다. 원문을 직접 확인한 카드에는 배지가 없습니다.</li>
         <li>경품과 마감은 주최 측 사정으로 바뀔 수 있습니다. 응모 전 원본 페이지에서 다시 확인하세요.</li>

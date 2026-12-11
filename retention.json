@@ -1,0 +1,22 @@
+{
+  "updatedAt": "2026-12-11T16:55:00+09:00",
+  "note": "재방문 알림방 슬롯. url이 있는 방만 화면에 나온다(빈 자리·예시 노출 금지). 카카오 오픈채팅 핫딜정보는 2026-12-11 연결됨.",
+  "channels": {
+    "telegram": {
+      "label": "텔레그램 알림방",
+      "url": ""
+    },
+    "kakao": {
+      "label": "오픈채팅 핫딜정보",
+      "url": "https://open.kakao.com/o/grj13IJi"
+    },
+    "instagram": {
+      "label": "인스타 공지방",
+      "url": ""
+    }
+  },
+  "reminders": {
+    "dailyCheckTime": "08:05",
+    "eventAlarmTime": "09:00"
+  }
+}

@@ -1521,3 +1521,187 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
   .goldbox-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 12px; }
   .goldbox-body { padding: 10px 12px 13px; }
 }
+
+/* ==========================================================================
+   재방문 시스템 (2026-12-11) — 홈 화면 추가 · 스트릭 · 마감 캘린더 · 새 이벤트 · 공유
+   주황/로즈/골드 토큰만 쓴다(에메랄드·틸 금지). 카드·버튼은 손가락 44px 기준.
+   ========================================================================== */
+
+/* ---- 홈 화면에 추가 배너 ---- */
+.install-banner {
+  position: fixed; left: 12px; right: 12px;
+  bottom: calc(84px + env(safe-area-inset-bottom));
+  z-index: 45;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
+  gap: 3px 10px;
+  background: #fff; border: 1px solid var(--brand-line); border-radius: 16px;
+  padding: 12px 42px 12px 14px;
+  box-shadow: 0 12px 30px rgba(124, 45, 18, .18);
+}
+.install-title { font-size: 13px; font-weight: 800; line-height: 1.4; color: var(--ink); letter-spacing: -.02em; }
+.install-sub { font-size: 11px; font-weight: 600; line-height: 1.4; color: var(--muted); }
+.install-cta {
+  grid-column: 2; grid-row: 1 / span 2;
+  appearance: none; cursor: pointer; font: inherit;
+  min-height: 44px; padding: 10px 13px; border: 0; border-radius: 12px;
+  background: var(--brand); color: #fff;
+  font-size: 12.5px; font-weight: 800; white-space: nowrap;
+}
+.install-cta:active { background: var(--brand-dark); }
+.install-close {
+  position: absolute; top: 4px; right: 4px;
+  width: 32px; height: 32px; padding: 0;
+  appearance: none; border: 0; background: transparent; cursor: pointer;
+  color: var(--faint); font-size: 14px; font-weight: 800; line-height: 1;
+  border-radius: 999px;
+}
+.install-close:hover { color: var(--ink-2); background: var(--line-soft); }
+
+/* ---- 아이폰 설치 안내 시트 ---- */
+.ios-guide {
+  position: fixed; inset: 0; z-index: 58;
+  display: grid; align-items: end; justify-items: center;
+  background: rgba(28, 25, 23, .45);
+}
+.ios-guide-panel {
+  width: 100%; max-width: 520px;
+  background: #fff; border-radius: 20px 20px 0 0;
+  padding: 20px 18px calc(18px + env(safe-area-inset-bottom));
+  display: grid; gap: 12px;
+  box-shadow: 0 -10px 40px rgba(28, 25, 23, .25);
+}
+.ios-guide-kicker { font-size: 11px; font-weight: 800; color: var(--brand-dark); }
+.ios-guide-head h2 { font-size: 18px; font-weight: 800; letter-spacing: -.03em; margin-top: 2px; }
+.ios-steps { display: grid; gap: 10px; }
+.ios-steps li { display: grid; grid-template-columns: 24px minmax(0, 1fr); align-items: start; gap: 10px; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+.ios-steps b { color: var(--ink); font-weight: 800; }
+.ios-step-n {
+  width: 24px; height: 24px; display: grid; place-items: center;
+  border-radius: 999px; background: var(--brand-soft); color: var(--brand-dark);
+  font-size: 12px; font-weight: 800;
+}
+.ios-guide-note { font-size: 12px; line-height: 1.55; color: var(--muted); }
+.ios-guide-close { min-height: 48px; font-size: 15px; }
+
+/* ---- 내 기록: 스트릭 · 마감 캘린더 ---- */
+.ret-card { margin-top: 12px; padding: 14px 16px; display: grid; gap: 10px; }
+.ret-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.ret-title { font-size: 15px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
+.ret-title b { font-size: 20px; font-weight: 800; color: var(--brand-dark); letter-spacing: -.03em; }
+.ret-sub { margin-top: 2px; font-size: 11.5px; font-weight: 600; line-height: 1.45; color: var(--muted); }
+.ret-btn { width: 100%; min-height: 44px; font-size: 13px; font-weight: 800; }
+.streak-dots { display: flex; gap: 6px; }
+.streak-dot {
+  flex: 1 1 0; min-width: 0;
+  display: grid; justify-items: center; gap: 1px;
+  padding: 6px 0; border-radius: 10px;
+  background: var(--line-soft); color: var(--faint);
+  font-size: 10px; font-weight: 800; line-height: 1.2;
+}
+.streak-dot b { font-size: 10.5px; font-weight: 800; }
+.streak-dot.is-on { background: var(--brand-soft); color: var(--brand-dark); box-shadow: inset 0 0 0 1px var(--brand-line); }
+.streak-dot.is-today { box-shadow: inset 0 0 0 2px var(--brand-bright); }
+
+.cal-summary { font-size: 12px; font-weight: 700; line-height: 1.55; color: var(--ink-2); }
+.cal-summary b { color: var(--brand-dark); font-weight: 800; }
+.cal-days {
+  display: flex; gap: 8px;
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+  padding: 2px 0 4px; scrollbar-width: none;
+}
+.cal-days::-webkit-scrollbar { display: none; }
+.cal-day {
+  flex: 0 0 66px;
+  appearance: none; cursor: pointer; font: inherit;
+  display: grid; justify-items: center; gap: 1px;
+  min-height: 64px; padding: 7px 4px;
+  background: #fff; border: 1px solid var(--line); border-radius: 12px;
+  color: var(--ink-2);
+}
+.cal-day .cal-dow { font-size: 10.5px; font-weight: 800; color: var(--muted); }
+.cal-day .cal-date { font-size: 13px; font-weight: 800; color: var(--ink); letter-spacing: -.02em; }
+.cal-day .cal-n {
+  font-size: 10px; font-weight: 800; color: var(--brand-dark);
+  background: var(--brand-soft); border-radius: 999px; padding: 1px 6px;
+}
+.cal-day.is-soon { border-color: var(--brand-line); }
+.cal-day.is-on { background: var(--brand); border-color: var(--brand); }
+.cal-day.is-on .cal-dow, .cal-day.is-on .cal-date { color: #fff; }
+.cal-day.is-on .cal-n { color: #fff; background: rgba(255, 255, 255, .22); }
+
+/* ---- 오늘 새로 추가(NEW) ---- */
+.tag.new {
+  background: var(--rose-soft); color: var(--rose-ink);
+  border: 1px solid var(--rose-line);
+  font-weight: 900; letter-spacing: .04em; padding: 2px 7px;
+}
+.new-filter {
+  appearance: none; cursor: pointer; font: inherit;
+  display: inline-flex; align-items: center; gap: 4px;
+  min-height: 30px; padding: 4px 10px; white-space: nowrap;
+  border: 1px solid var(--rose-line); border-radius: 999px;
+  background: var(--rose-soft); color: var(--rose-ink);
+  font-size: 11.5px; font-weight: 800;
+}
+.new-filter b { font-weight: 900; }
+.new-filter.is-on { background: var(--rose-ink); border-color: var(--rose-ink); color: #fff; }
+.list-bar { flex-wrap: wrap; }
+
+/* ---- 알림방 슬롯(링크가 있을 때만 렌더) ---- */
+.channel-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.channel-link {
+  display: inline-flex; align-items: center; gap: 7px;
+  min-height: 44px; padding: 10px 14px;
+  border-radius: 12px; background: #fff; border: 1px solid var(--line);
+  font-size: 13px; font-weight: 800; color: var(--brand-dark);
+}
+.channel-link:hover { border-color: var(--brand-line); background: var(--brand-soft); }
+
+@media (min-width: 768px) {
+  .install-banner { left: auto; right: 20px; bottom: 20px; width: 400px; }
+  .ret-card { padding: 16px 18px; }
+  .cal-day { flex-basis: 82px; }
+  .streak-dots { max-width: 560px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .install-banner, .cal-day, .channel-link { transition: none; }
+}
+
+/* 재방문 카드 다듬기 (2026-12-11) — iOS 안내 단계 들여쓰기 제거, PC 버튼은 폭 자동 */
+.ios-steps { list-style: none; padding: 0; margin: 0; }
+@media (min-width: 768px) {
+  .ret-btn { width: auto; min-width: 280px; justify-self: start; padding: 0 20px; }
+  .ret-card { gap: 12px; }
+}
+
+/* ---- 상단 오픈채팅(핫딜정보) 배너 ---- */
+.hotdeal-banner {
+  display: flex; align-items: center; gap: 10px;
+  margin-top: 12px; padding: 11px 12px 11px 13px;
+  border-radius: 14px;
+  background: linear-gradient(120deg, #fef3c7 0%, #fff7ed 100%);
+  border: 1px solid #fcd34d;
+  box-shadow: var(--shadow);
+}
+.hotdeal-banner:hover { border-color: var(--brand-line); box-shadow: var(--shadow-hover); }
+.hotdeal-ico {
+  flex: 0 0 34px; width: 34px; height: 34px;
+  display: grid; place-items: center; border-radius: 11px;
+  background: #fff; box-shadow: inset 0 0 0 1px #fcd34d;
+  font-size: 18px; line-height: 1;
+}
+.hotdeal-copy { flex: 1 1 auto; min-width: 0; display: grid; gap: 1px; }
+.hotdeal-copy b { font-size: 13.5px; font-weight: 900; letter-spacing: -.02em; color: #92400e; }
+.hotdeal-copy span { font-size: 11.5px; font-weight: 600; line-height: 1.4; color: #854d0e; }
+.hotdeal-cta {
+  flex: 0 0 auto;
+  font-size: 12px; font-weight: 900; color: #fff;
+  background: var(--brand); padding: 9px 12px; border-radius: 999px;
+  white-space: nowrap;
+}
+@media (min-width: 768px) {
+  .hotdeal-banner { margin-top: 14px; padding: 13px 16px; }
+  .hotdeal-copy b { font-size: 15px; }
+  .hotdeal-copy span { font-size: 12.5px; }
+  .hotdeal-cta { font-size: 13px; padding: 10px 16px; }
+}

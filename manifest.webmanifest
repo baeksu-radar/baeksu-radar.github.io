@@ -1,0 +1,47 @@
+{
+  "id": "./",
+  "name": "백수 생존 쌀먹 레이더",
+  "short_name": "쌀먹 레이더",
+  "description": "마감 전 기프티콘·설문·앱테크 이벤트를 매일 오전 8시에 모아 주는 레이더. 원본 링크와 피클 프롬프트 복사까지.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#ea580c",
+  "background_color": "#faf9f7",
+  "categories": ["shopping", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "icons/app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "마감 전 이벤트",
+      "short_name": "이벤트",
+      "url": "./#list"
+    },
+    {
+      "name": "내 기록·마감 캘린더",
+      "short_name": "내 기록",
+      "url": "./#my"
+    }
+  ]
+}

@@ -8,7 +8,10 @@
     inviteLike: "radar.invite.like.v1",
     inviteView: "radar.invite.views.v1",
     routine: "radar.routine.v1",
-    routineDone: "radar.routine.done.v1"
+    routineDone: "radar.routine.done.v1",
+    visitDays: "radar.visit.days.v1",
+    seenIds: "radar.seen.ids.v1",
+    installDismiss: "radar.install.dismiss.v1"
   };
 
   /* 카드 앞에 붙는 경품 아이콘 — 경품 분류만 보고 고른다(데이터에 없는 값은 만들지 않음) */
@@ -39,7 +42,10 @@
     inviteLike: loadSet(STORE_KEYS.inviteLike),
     routine: loadSet(STORE_KEYS.routine),
     routineDone: loadSet(STORE_KEYS.routineDone),
-    views: loadMap(STORE_KEYS.inviteView)
+    views: loadMap(STORE_KEYS.inviteView),
+    newOnly: false,
+    dateKey: null,
+    newIds: new Set()
   };
 
   var events = [];
@@ -47,6 +53,9 @@
   var affiliates = null;
   var invites = [];
   var lastFocus = null;
+  var deferredPrompt = null;
+  var retention = null;
+  var SITE_URL = "https://baeksu-radar.github.io/";
 
   var el = {};
   ["todayLabel", "countAll", "heroWeek", "heroWinners", "heroWinnerNote", "heroDate",
@@ -59,7 +68,11 @@
    "openAllInvites", "sheet", "sheetBody", "sheetTitle", "sheetKicker",
    "goldbox", "goldboxList", "goldboxStamp", "goldboxNotice",
    "eventSearch", "eventSearchClear", "routineList", "routineEmpty", "routineProgress", "routineBar",
-   "toolsToggle", "toolsPanel", "toolsState", "sortTabs"].forEach(function (id) {
+   "toolsToggle", "toolsPanel", "toolsState", "sortTabs",
+   "streakDays", "streakNum", "streakSub", "streakWeek", "calSummary", "calDays", "icsDaily",
+   "shareBtn", "newFilter", "newFilterCount", "dateFilterNote", "dateFilterText", "dateFilterClear",
+   "installBanner", "installBtn", "installClose", "iosGuide", "channels", "channelList",
+   "hotdealBanner", "hotdealTitle"].forEach(function (id) {
     el[id] = document.getElementById(id);
   });
 
@@ -180,6 +193,407 @@
     }
   }
 
+  /* ---------- 재방문: 스트릭 · 캘린더 · 새 이벤트 · 공유 · 설치 ---------- */
+  function readArr(key) {
+    try {
+      var raw = localStorage.getItem(key);
+      var arr = raw ? JSON.parse(raw) : [];
+      return Array.isArray(arr) ? arr : [];
+    } catch (e) { return []; }
+  }
+  function writeArr(key, arr) {
+    try { localStorage.setItem(key, JSON.stringify(arr)); } catch (e) {}
+  }
+  function shiftDayKey(key, n) {
+    return kstKey(new Date(kstMidnight(key) + n * 86400000));
+  }
+  function fmtDateLabel(key) {
+    var d = new Date(kstMidnight(key));
+    return (d.getMonth() + 1) + "." + (d.getDate() < 10 ? "0" : "") + d.getDate();
+  }
+  function validDay(k) {
+    return typeof k === "string" && /^\d{4}-\d{2}-\d{2}$/.test(k);
+  }
+
+  /* 방문한 날을 이 기기에만 남긴다(최근 120일) */
+  function recordVisit() {
+    var today = kstKey(new Date());
+    var days = readArr(STORE_KEYS.visitDays).filter(validDay);
+    if (days.indexOf(today) === -1) days.push(today);
+    days.sort();
+    days = days.slice(-120);
+    writeArr(STORE_KEYS.visitDays, days);
+    return days;
+  }
+
+  function streakFrom(days) {
+    var set = {};
+    days.forEach(function (k) { set[k] = true; });
+    var today = kstKey(new Date());
+    var streak = 0, cur = today;
+    while (set[cur]) { streak++; cur = shiftDayKey(cur, -1); }
+    var best = 0, run = 0, prev = null;
+    days.slice().sort().forEach(function (k) {
+      run = (prev && shiftDayKey(prev, 1) === k) ? run + 1 : 1;
+      if (run > best) best = run;
+      prev = k;
+    });
+    return { streak: streak, best: Math.max(best, streak) };
+  }
+
+  function renderStreak() {
+    var days = readArr(STORE_KEYS.visitDays);
+    var info = streakFrom(days);
+    if (el.streakDays) el.streakDays.textContent = info.streak;
+    if (el.streakNum) el.streakNum.textContent = info.streak;
+    if (el.streakSub) {
+      el.streakSub.textContent = info.streak <= 1
+        ? "오늘 첫 출석! 내일 또 오면 2일째 · 최고 " + info.best + "일"
+        : "오늘도 출석했어요 · 최고 " + info.best + "일";
+    }
+    if (el.streakWeek) {
+      var today = kstKey(new Date());
+      var set = {};
+      days.forEach(function (k) { set[k] = true; });
+      var html = "";
+      for (var i = 6; i >= 0; i--) {
+        var key = shiftDayKey(today, -i);
+        var d = new Date(kstMidnight(key));
+        html += '<span class="streak-dot' + (set[key] ? " is-on" : "") + (i === 0 ? " is-today" : "") +
+          '" title="' + key + '"><b>' + weekdayKR(d) + "</b>" + fmtDateLabel(key) + "</span>";
+      }
+      el.streakWeek.innerHTML = html;
+    }
+  }
+
+  /* 지난 방문에서 보지 못한 이벤트 = 오늘 새로 추가된 이벤트 (아이디 기준, 이 기기 한정) */
+  function computeNewIds() {
+    var stored = readArr(STORE_KEYS.seenIds);
+    var prev = {};
+    stored.forEach(function (id) { prev[id] = true; });
+    var fresh = new Set();
+    if (stored.length && events.length) {
+      events.forEach(function (ev) { if (!prev[ev.id]) fresh.add(ev.id); });
+      /* 아이디 체계가 통째로 바뀐 날은 '새 이벤트'로 보지 않는다 */
+      if (fresh.size > events.length * 0.5) fresh = new Set();
+    }
+    writeArr(STORE_KEYS.seenIds, events.map(function (ev) { return ev.id; }));
+    return fresh;
+  }
+
+  function deadlineCounts() {
+    var byDate = {};
+    events.forEach(function (ev) {
+      var d = daysLeft(ev.deadline);
+      if (d === null || d < 0) return;
+      var key = kstKey(new Date(ev.deadline));
+      byDate[key] = (byDate[key] || 0) + 1;
+    });
+    return byDate;
+  }
+
+  /* 마감 캘린더 — 오늘/내일/이번 주 8일을 날짜별 건수로 */
+  function renderCalendar() {
+    if (!el.calDays) return;
+    var byDate = deadlineCounts();
+    var today = kstKey(new Date());
+    var todayN = 0, tomorrowN = 0, weekSum = 0, html = "";
+    for (var i = 0; i < 8; i++) {
+      var key = shiftDayKey(today, i);
+      var n = byDate[key] || 0;
+      if (i === 0) todayN = n;
+      if (i === 1) tomorrowN = n;
+      weekSum += n;
+      var d = new Date(kstMidnight(key));
+      var dow = i === 0 ? "오늘" : i === 1 ? "내일" : weekdayKR(d);
+      html += '<button type="button" class="cal-day' + (i < 2 ? " is-soon" : "") +
+        '" data-cal-date="' + key + '" aria-pressed="false" aria-label="' +
+        fmtDateLabel(key) + " " + n + '건 마감">' +
+        '<span class="cal-dow">' + esc(dow) + "</span>" +
+        '<span class="cal-date">' + fmtDateLabel(key) + "</span>" +
+        '<span class="cal-n">' + n + "건</span></button>";
+    }
+    el.calDays.innerHTML = html;
+    if (el.calSummary) {
+      el.calSummary.innerHTML = "오늘 마감 <b>" + numKR(todayN) + "</b>건 · 내일 마감 <b>" +
+        numKR(tomorrowN) + "</b>건 · 이번 주(7일 내) <b>" + numKR(weekSum) + "</b>건";
+    }
+    el.calDays.querySelectorAll("[data-cal-date]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        state.dateKey = state.dateKey === b.dataset.calDate ? null : b.dataset.calDate;
+        renderList();
+        if (state.dateKey) scrollToSection("list");
+      });
+    });
+  }
+
+  /* ---------- .ics 캘린더 파일 (표준 VCALENDAR, 외부 API 없음) ---------- */
+  function icsEsc(s) {
+    return String(s == null ? "" : s)
+      .replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,")
+      .replace(/\r?\n/g, "\\n");
+  }
+  /* RFC 5545 75바이트 줄바꿈 — 한글·이모지를 중간에서 자르지 않는다 */
+  function icsFold(line) {
+    var chars = Array.from(String(line == null ? "" : line));
+    var out = [], buf = "", bytes = 0;
+    for (var i = 0; i < chars.length; i++) {
+      var ch = chars[i];
+      var b = unescape(encodeURIComponent(ch)).length;
+      if (bytes + b > 73) { out.push(buf); buf = " "; bytes = 1; }
+      buf += ch; bytes += b;
+    }
+    out.push(buf);
+    return out.join("\r\n");
+  }
+  function icsStamp(d) {
+    var p = function (n) { return (n < 10 ? "0" : "") + n; };
+    return d.getUTCFullYear() + p(d.getUTCMonth() + 1) + p(d.getUTCDate()) + "T" +
+      p(d.getUTCHours()) + p(d.getUTCMinutes()) + p(d.getUTCSeconds()) + "Z";
+  }
+  function icsLocal(key, hh, mm) {
+    return key.replace(/-/g, "") + "T" + (hh < 10 ? "0" : "") + hh + (mm < 10 ? "0" : "") + mm + "00";
+  }
+  function icsHash(s) {
+    var h = 5381;
+    for (var i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  }
+  function icsTimezone() {
+    return [
+      "BEGIN:VTIMEZONE",
+      "TZID:Asia/Seoul",
+      "X-LIC-LOCATION:Asia/Seoul",
+      "BEGIN:STANDARD",
+      "TZOFFSETFROM:+0900",
+      "TZOFFSETTO:+0900",
+      "TZNAME:KST",
+      "DTSTART:19700101T000000",
+      "END:STANDARD",
+      "END:VTIMEZONE"
+    ];
+  }
+
+  /* 매일 오전 8시 5분 체크 루틴 */
+  function dailyIcsText() {
+    var now = new Date();
+    var today = kstKey(now);
+    var start = today;
+    if (now.getTime() > Date.parse(today + "T08:05:00+09:00")) start = shiftDayKey(today, 1);
+    var lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Baeksu Radar//Daily Check//KO",
+      "CALSCALE:GREGORIAN", "METHOD:PUBLISH"].concat(icsTimezone());
+    lines.push("BEGIN:VEVENT");
+    lines.push("UID:daily-check@baeksu-radar.github.io");
+    lines.push("DTSTAMP:" + icsStamp(now));
+    lines.push("DTSTART;TZID=Asia/Seoul:" + icsLocal(start, 8, 5));
+    lines.push("DTEND;TZID=Asia/Seoul:" + icsLocal(start, 8, 20));
+    lines.push("RRULE:FREQ=DAILY;BYHOUR=8;BYMINUTE=5");
+    lines.push("SUMMARY:" + icsEsc("🔥 쌀먹 레이더 오늘의 기프티콘 체크"));
+    lines.push("DESCRIPTION:" + icsEsc("마감 전 기프티콘·설문·앱테크 이벤트를 확인하는 시간입니다.\n" + SITE_URL));
+    lines.push("URL:" + SITE_URL);
+    lines.push("BEGIN:VALARM");
+    lines.push("TRIGGER:PT0M");
+    lines.push("ACTION:DISPLAY");
+    lines.push("DESCRIPTION:" + icsEsc("쌀먹 레이더 — 오늘 새 이벤트 확인"));
+    lines.push("END:VALARM");
+    lines.push("END:VEVENT");
+    lines.push("END:VCALENDAR");
+    return lines.map(icsFold).join("\r\n") + "\r\n";
+  }
+
+  /* 이벤트 마감일 당일 오전 9시 알림 */
+  function eventIcsText(ev) {
+    var now = new Date();
+    var key = kstKey(new Date(ev.deadline));
+    var lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Baeksu Radar//Deadline//KO",
+      "CALSCALE:GREGORIAN", "METHOD:PUBLISH"].concat(icsTimezone());
+    lines.push("BEGIN:VEVENT");
+    lines.push("UID:deadline-" + icsHash(ev.id) + "@baeksu-radar.github.io");
+    lines.push("DTSTAMP:" + icsStamp(now));
+    lines.push("DTSTART;TZID=Asia/Seoul:" + icsLocal(key, 9, 0));
+    lines.push("DTEND;TZID=Asia/Seoul:" + icsLocal(key, 9, 15));
+    lines.push("SUMMARY:" + icsEsc("⏰ 오늘 마감 — " + ev.title));
+    lines.push("DESCRIPTION:" + icsEsc("마감 " + ev.deadlineLabel + " " + ev.deadline.slice(11, 16) +
+      "\n참여: " + ev.joinType + " · " + (ev.channel || "원문 페이지") +
+      "\n원본: " + ev.url + "\n사이트: " + SITE_URL));
+    lines.push("URL:" + ev.url);
+    lines.push("BEGIN:VALARM");
+    lines.push("TRIGGER:PT0M");
+    lines.push("ACTION:DISPLAY");
+    lines.push("DESCRIPTION:" + icsEsc("오늘 마감: " + ev.title));
+    lines.push("END:VALARM");
+    lines.push("END:VEVENT");
+    lines.push("END:VCALENDAR");
+    return lines.map(icsFold).join("\r\n") + "\r\n";
+  }
+
+  function downloadText(name, mime, text) {
+    try {
+      var blob = new Blob([text], { type: mime + ";charset=utf-8" });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = name;
+      a.rel = "noopener";
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () {
+        URL.revokeObjectURL(url);
+        if (a.parentNode) a.parentNode.removeChild(a);
+      }, 1500);
+      return true;
+    } catch (e) { return false; }
+  }
+
+  /* ---------- 공유 (Web Share → 미지원이면 복사) ---------- */
+  function shareSite() {
+    var text = "마감 전 기프티콘·설문·앱테크 이벤트 " + numKR(events.length) + "건 — 매일 오전 8시 갱신";
+    if (navigator.share) {
+      try {
+        navigator.share({ title: "백수 생존 쌀먹 레이더", text: text, url: SITE_URL }).catch(function () {});
+        return;
+      } catch (e) { /* 아래 복사로 */ }
+    }
+    copyText(text + "\n" + SITE_URL).then(function () {
+      toast("공유 문구와 링크를 복사했어요 · 붙여넣기만 하세요");
+    }).catch(function () {
+      toast("링크를 복사하지 못했어요. 주소창의 주소를 복사해 주세요.");
+    });
+  }
+
+  /* ---------- 홈 화면에 추가(PWA) ---------- */
+  function isStandalone() {
+    return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+      window.navigator.standalone === true;
+  }
+  function isIOS() {
+    var ua = navigator.userAgent || "";
+    return /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  }
+  function installDismissed() {
+    try {
+      var t = Number(localStorage.getItem(STORE_KEYS.installDismiss) || 0);
+      return t > 0 && Date.now() - t < 7 * 86400000;
+    } catch (e) { return false; }
+  }
+  function setInstallMode(mode) {
+    if (!el.installBanner) return;
+    el.installBanner.dataset.mode = mode;
+    if (el.installBtn) el.installBtn.textContent = mode === "ios" ? "설치 방법 보기" : "홈 화면에 추가";
+    var sub = el.installBanner.querySelector(".install-sub");
+    if (sub) sub.textContent = mode === "ios"
+      ? "사파리 공유 ↗ → 홈 화면에 추가를 누르면 끝"
+      : "설치하면 앱처럼 전체 화면으로 열려요";
+  }
+  function showInstallBanner(mode) {
+    if (!el.installBanner || isStandalone() || installDismissed()) return;
+    setInstallMode(mode || "android");
+    el.installBanner.hidden = false;
+  }
+  function hideInstallBanner() { if (el.installBanner) el.installBanner.hidden = true; }
+
+  function registerSW() {
+    if (!("serviceWorker" in navigator)) return;
+    try { navigator.serviceWorker.register("sw.js").catch(function () {}); } catch (e) {}
+  }
+
+  /* 알림방 슬롯 — 링크가 하나도 없으면 섹션을 아예 그리지 않는다(빈 자리 금지) */
+  function renderChannels(data) {
+    retention = data;
+    if (!el.channels || !el.channelList) return;
+    var ch = (data && data.channels) || {};
+    var order = ["telegram", "kakao", "instagram"];
+    var keys = order.concat(Object.keys(ch).filter(function (k) { return order.indexOf(k) === -1; }));
+    var live = keys.filter(function (k) {
+      return ch[k] && typeof ch[k].url === "string" && /^https?:\/\//.test(ch[k].url);
+    }).filter(function (k, i, arr) { return arr.indexOf(k) === i; });
+    if (!live.length) {
+      el.channelList.innerHTML = "";
+      el.channels.hidden = true;
+      if (el.hotdealBanner) el.hotdealBanner.hidden = true;
+      return;
+    }
+    var icons = { telegram: "✈️", kakao: "💬", instagram: "📸" };
+    el.channelList.innerHTML = live.map(function (k) {
+      return '<a class="channel-link" href="' + esc(ch[k].url) + '" target="_blank" rel="noopener">' +
+        '<span aria-hidden="true">' + (icons[k] || "🔔") + "</span>" +
+        esc(ch[k].label || k) + "</a>";
+    }).join("");
+    el.channels.hidden = false;
+
+    /* 상단 재방문 배너 — 카카오 오픈채팅을 먼저, 없으면 첫 번째 등록 방 */
+    var pick = live.indexOf("kakao") !== -1 ? "kakao" : live[0];
+    if (el.hotdealBanner && pick) {
+      el.hotdealBanner.href = ch[pick].url;
+      if (el.hotdealTitle) el.hotdealTitle.textContent = (ch[pick].label || "알림방") + " 입장";
+      el.hotdealBanner.hidden = false;
+    }
+  }
+
+  function wireRetention() {
+    if (el.shareBtn) el.shareBtn.addEventListener("click", shareSite);
+    if (el.dateFilterClear) el.dateFilterClear.addEventListener("click", function () {
+      state.dateKey = null;
+      renderList();
+    });
+    if (el.newFilter) el.newFilter.addEventListener("click", function () {
+      state.newOnly = !state.newOnly;
+      renderList();
+    });
+    if (el.icsDaily) el.icsDaily.addEventListener("click", function () {
+      var ok = downloadText("baeksu-radar-daily-check.ics", "text/calendar", dailyIcsText());
+      toast(ok ? "캘린더 파일을 내려받았어요 — 열면 매일 8시 체크가 등록됩니다"
+        : "캘린더 파일을 만들지 못했어요");
+    });
+
+    window.addEventListener("beforeinstallprompt", function (e) {
+      e.preventDefault();
+      deferredPrompt = e;
+      showInstallBanner("android");
+    });
+    window.addEventListener("appinstalled", function () {
+      deferredPrompt = null;
+      hideInstallBanner();
+      toast("홈 화면에 추가됐어요 · 매일 8시에 만나요");
+    });
+    if (el.installBtn) el.installBtn.addEventListener("click", function () {
+      if (deferredPrompt && deferredPrompt.prompt) {
+        var prompt = deferredPrompt;
+        deferredPrompt = null;
+        prompt.prompt();
+        var choice = prompt.userChoice;
+        if (choice && choice.then) {
+          choice.then(function (res) {
+            hideInstallBanner();
+            if (res && res.outcome === "accepted") toast("홈 화면에 추가했어요");
+          }).catch(function () { hideInstallBanner(); });
+        } else {
+          hideInstallBanner();
+        }
+        return;
+      }
+      if (isIOS()) {
+        if (el.iosGuide) el.iosGuide.hidden = false;
+      } else {
+        toast("브라우저 메뉴(⋮)에서 ‘홈 화면에 추가’를 선택해 주세요");
+      }
+    });
+    if (el.installClose) el.installClose.addEventListener("click", function () {
+      hideInstallBanner();
+      try { localStorage.setItem(STORE_KEYS.installDismiss, String(Date.now())); } catch (e) {}
+    });
+    if (el.iosGuide) {
+      el.iosGuide.addEventListener("click", function (e) {
+        if (e.target.closest("[data-close-ios]")) el.iosGuide.hidden = true;
+      });
+    }
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && el.iosGuide && !el.iosGuide.hidden) el.iosGuide.hidden = true;
+    });
+
+    if (isIOS() && !isStandalone()) showInstallBanner("ios");
+  }
+
   /* ---------- data ---------- */
   function load() {
     return Promise.all([
@@ -193,6 +607,10 @@
       }).catch(function () { return null; }),
       fetch("goldbox.json", { cache: "no-store" }).then(function (r) {
         if (!r.ok) throw new Error("goldbox.json " + r.status);
+        return r.json();
+      }).catch(function () { return null; }),
+      fetch("retention.json", { cache: "no-store" }).then(function (r) {
+        if (!r.ok) throw new Error("retention.json " + r.status);
         return r.json();
       }).catch(function () { return null; })
     ]);
@@ -216,6 +634,11 @@
       el.heroDate.textContent = meta.referenceDate;
       if (el.footDate) el.footDate.textContent = meta.referenceDate;
 
+      state.newIds = computeNewIds();
+      recordVisit();
+      renderStreak();
+      renderCalendar();
+
       renderSummary();
       renderChips();
       renderNotice();
@@ -224,6 +647,8 @@
       renderGoldbox(res[2]);
       if (res[1] && res[1].coupang) renderCoupang(res[1].coupang);
       renderFootQr();
+      renderChannels(res[3]);
+      registerSW();
     }).catch(function (err) {
       el.heroWinnerNote.textContent = "불러오기 실패";
       el.listCount.textContent = "0건";
@@ -234,6 +659,7 @@
     });
 
     wireStatic();
+    wireRetention();
   }
 
   function wireStatic() {
@@ -349,6 +775,18 @@
     if (on) {
       el.myFilterText.textContent = state.flag === "saved" ? "찜한 이벤트만 보는 중" : "참여완료한 이벤트만 보는 중";
     }
+    document.querySelectorAll(".cal-day").forEach(function (b) {
+      var picked = b.dataset.calDate === state.dateKey;
+      b.classList.toggle("is-on", picked);
+      b.setAttribute("aria-pressed", String(picked));
+    });
+    if (el.dateFilterNote) {
+      el.dateFilterNote.hidden = !state.dateKey;
+      if (state.dateKey) {
+        el.dateFilterText.textContent = fmtDateLabel(state.dateKey) + "(" +
+          weekdayKR(new Date(kstMidnight(state.dateKey))) + ") 마감만 보는 중";
+      }
+    }
   }
 
   /* ---------- summary ---------- */
@@ -440,6 +878,8 @@
       if (state.type !== "all" && ev.joinType !== state.type) return false;
       if (state.prize !== "all" && ev.prizeCategory !== state.prize) return false;
       if (state.loginOnly && ev.login !== false) return false;
+      if (state.newOnly && !state.newIds.has(ev.id)) return false;
+      if (state.dateKey && kstKey(new Date(ev.deadline)) !== state.dateKey) return false;
       if (state.flag === "saved" && !state.saved.has(ev.id)) return false;
       if (state.flag === "done" && !state.done.has(ev.id)) return false;
       if (q) {
@@ -507,11 +947,15 @@
     if (!list.length) {
       el.emptyState.textContent = state.q
         ? "‘" + state.q + "’와 맞는 이벤트가 없습니다. 검색어를 지워 보세요."
-        : state.flag === "saved"
-          ? "아직 찜한 이벤트가 없습니다. 카드의 ‘찜’을 눌러 모아 두세요."
-          : state.flag === "done"
-            ? "아직 참여완료로 표시한 이벤트가 없습니다."
-            : "조건에 맞는 이벤트가 없습니다. 필터를 풀어 보세요.";
+        : state.newOnly
+          ? "오늘 새로 추가된 이벤트가 없습니다. 내일 오전 8시 갱신 때 다시 확인해 주세요."
+          : state.dateKey
+            ? "이 날 마감인 이벤트가 없습니다. 다른 날짜를 눌러 보세요."
+            : state.flag === "saved"
+              ? "아직 찜한 이벤트가 없습니다. 카드의 ‘찜’을 눌러 모아 두세요."
+              : state.flag === "done"
+                ? "아직 참여완료로 표시한 이벤트가 없습니다."
+                : "조건에 맞는 이벤트가 없습니다. 필터를 풀어 보세요.";
     }
 
     el.eventList.querySelectorAll("[data-copy]").forEach(function (btn) {
@@ -545,6 +989,12 @@
     renderToolsState();
     syncFilterUI();
     updateMy();
+    if (el.newFilter) {
+      el.newFilter.hidden = state.newIds.size === 0;
+      el.newFilter.classList.toggle("is-on", state.newOnly);
+      el.newFilter.setAttribute("aria-pressed", String(state.newOnly));
+      if (el.newFilterCount) el.newFilterCount.textContent = numKR(state.newIds.size);
+    }
   }
 
   function toggleInSet(kind, key, id, btn) {
@@ -589,6 +1039,7 @@
     return '<article class="card event' + (isDone ? " is-done" : "") + '" data-id="' + esc(ev.id) + '">' +
       '<div class="event-top">' +
         '<span class="event-emoji" aria-hidden="true">🎁</span>' +
+        (state.newIds.has(ev.id) ? '<span class="tag new">NEW</span>' : "") +
         verifBadge +
         (ev.highlight ? '<span class="tag hot">' + esc(ev.highlight) + "</span>" : "") +
         '<span class="dday ' + ddayClass(d) + '">' + esc(ddayLabel(d)) + "</span>" +
@@ -666,6 +1117,7 @@
       '<div class="ev-sheet-actions">' +
         '<a class="btn btn-primary" href="' + esc(ev.url) + '" target="_blank" rel="noopener nofollow">원본 링크 열기</a>' +
         '<button type="button" class="btn btn-ghost" data-sheet-copy="' + esc(ev.id) + '">피클 프롬프트 복사</button>' +
+        '<button type="button" class="btn btn-ghost" data-ics-event="' + esc(ev.id) + '">📅 마감일 알림(.ics)</button>' +
       "</div>" +
       (ev.notes ? '<p class="ev-sheet-notes">' + esc(ev.notes) + "</p>" : "") +
       '<div class="toggles">' +
@@ -717,6 +1169,13 @@
     if (doneBtn) {
       doneBtn.addEventListener("click", function () {
         toggleInSet("done", STORE_KEYS.done, ev.id, doneBtn);
+      });
+    }
+    var icsBtn = el.sheetBody.querySelector("[data-ics-event]");
+    if (icsBtn) {
+      icsBtn.addEventListener("click", function () {
+        var ok = downloadText("baeksu-radar-" + icsHash(ev.id) + ".ics", "text/calendar", eventIcsText(ev));
+        toast(ok ? "마감일 오전 9시 알림 파일을 내려받았어요" : "캘린더 파일을 만들지 못했어요");
       });
     }
   }
