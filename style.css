@@ -1705,3 +1705,116 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
   .hotdeal-copy span { font-size: 12.5px; }
   .hotdeal-cta { font-size: 13px; padding: 10px 16px; }
 }
+
+/* ==========================================================================
+   2026-12-11 6차: 홈 접기·펼치기 — 카테고리별 보기 · 마감 임박 8장 미리보기
+   - 기본 홈은 접힌 요약(카테고리 그리드 + 8장 컴팩트 카드)만 보여 주고,
+     '전체 N건 펼쳐보기'로 기존 전체 목록(필터·검색·페이지 전체)을 연다.
+   - 필터·검색·카테고리·날짜를 건드리면 자동으로 펼쳐진다.
+   ========================================================================== */
+
+/* ---- 섹션 헤더·목록 아래의 펼치기/접기 버튼 ---- */
+.list-toggle {
+  appearance: none; cursor: pointer; font: inherit;
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  min-height: 40px; padding: 8px 13px;
+  background: var(--brand-soft); border: 1px solid var(--brand-line);
+  border-radius: 999px; color: var(--brand-dark);
+  font-size: 12.5px; font-weight: 800; letter-spacing: -.02em;
+  white-space: nowrap; flex: 0 0 auto;
+  transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+.list-toggle:hover { background: var(--brand-tint); border-color: var(--brand-bright); }
+.list-toggle-ico { font-size: 11px; line-height: 1; }
+.list-toggle.is-open { background: #fff; border-color: var(--line); color: var(--ink-2); }
+.list-toggle.is-wide { width: 100%; min-height: 48px; font-size: 14px; }
+
+/* ---- 카테고리별 보기 (세모앱테크식 그리드) ---- */
+.cat-summary { margin-top: 12px; display: grid; gap: 8px; }
+.cat-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.cat-title { font-size: 14.5px; font-weight: 900; letter-spacing: -.03em; color: var(--ink); }
+.cat-sub { font-size: 11px; font-weight: 600; color: var(--faint); }
+.cat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.cat-card {
+  appearance: none; cursor: pointer; font: inherit; text-align: left;
+  display: flex; align-items: center; gap: 8px; min-width: 0;
+  padding: 9px 10px; min-height: 56px;
+  background: #fff; border: 1px solid var(--line); border-radius: 12px;
+  box-shadow: var(--shadow);
+  transition: border-color .15s ease, background .15s ease;
+}
+.cat-card:hover { border-color: var(--brand-line); background: #fffaf5; }
+.cat-card.is-on {
+  border-color: var(--brand); background: var(--brand-soft);
+  box-shadow: inset 0 0 0 1px var(--brand);
+}
+.cat-ico {
+  flex: 0 0 30px; width: 30px; height: 30px; display: grid; place-items: center;
+  border-radius: 9px; background: var(--brand-soft);
+  font-size: 15px; line-height: 1;
+}
+.cat-card.is-login .cat-ico { background: var(--amber-soft); }
+.cat-copy { display: grid; min-width: 0; }
+.cat-copy b {
+  font-size: 12.5px; font-weight: 800; color: var(--ink); letter-spacing: -.02em;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.cat-copy span { font-size: 11px; font-weight: 700; color: var(--muted); }
+.cat-card.is-on .cat-copy b, .cat-card.is-on .cat-copy span { color: var(--brand-dark); }
+
+/* ---- 접힌 홈: 마감 임박 8장 컴팩트 카드 ---- */
+.event-list.is-preview { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.event.is-compact {
+  display: flex; flex-direction: column; align-items: stretch;
+  padding: 10px 11px 9px; gap: 4px; border-radius: 14px;
+}
+.event.is-compact .event-top { gap: 4px; }
+.event.is-compact .event-emoji { font-size: 19px; }
+.event.is-compact .tag { font-size: 9.5px; padding: 1px 6px; max-width: 48%; }
+.event.is-compact .dday { font-size: 10px; padding: 2px 7px; }
+.event.is-compact .event-title { display: block; font-size: 13px; line-height: 1.36; }
+.event.is-compact .event-title-btn { -webkit-line-clamp: 2; min-height: 2.72em; }
+.event.is-compact .event-prize { font-size: 11.5px; min-height: 1.45em; }
+.event.is-compact .event-when { font-size: 10.5px; font-weight: 700; color: var(--muted); }
+.event.is-compact.is-done { background: #fffdf9; border-color: var(--brand-line); }
+.compact-actions {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px;
+  margin-top: auto; padding-top: 3px;
+}
+.compact-actions .btn { min-height: 40px; padding: 6px 4px; font-size: 12px; border-radius: 9px; }
+.compact-actions .toggle.is-compact {
+  min-height: 40px; padding: 6px 9px; font-size: 11.5px;
+  border-radius: 9px; white-space: nowrap;
+}
+
+/* ---- 목록 아래 펼치기/접기 ---- */
+.list-more { margin-top: 12px; display: grid; gap: 6px; justify-items: center; }
+.list-more-note { font-size: 11.5px; font-weight: 700; color: var(--muted); text-align: center; }
+
+@media (min-width: 560px) {
+  .cat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .event-list.is-preview { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+}
+@media (min-width: 1024px) {
+  .cat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .cat-card { min-height: 60px; padding: 10px 12px; }
+  .cat-copy b { font-size: 13px; }
+  .event-list.is-preview { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .event.is-compact { padding: 12px 13px 11px; }
+  .event.is-compact .event-title { font-size: 13.5px; }
+  .list-toggle.is-wide { width: auto; min-width: 320px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .list-toggle, .cat-card { transition: none; }
+}
+
+/* ---- 접힌 홈에서는 필터·정렬 바를 감춰 요약만 남긴다 (PC는 검색창만 유지) ---- */
+@media (max-width: 767px) {
+  body.list-collapsed .tools { display: none; }
+}
+@media (min-width: 768px) {
+  body.list-collapsed .tools { margin-top: 14px; }
+  body.list-collapsed .tools-row { display: none; }
+  body.list-collapsed .tools-panel .filterbar { display: none; }
+  body.list-collapsed .searchbox { margin-top: 0; }
+}

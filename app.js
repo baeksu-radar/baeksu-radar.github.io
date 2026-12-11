@@ -28,9 +28,23 @@
     "기타": "🎁"
   };
 
+  var PREVIEW_LIMIT = 8;
+
+  /* 카테고리별 보기 그리드 — 참여 유형 아이콘(데이터에 없는 유형은 만들지 않는다) */
+  var TYPE_EMOJI = {
+    "댓글·SNS": "💬",
+    "퀴즈·투표": "🧩",
+    "설문": "📝",
+    "응모·기타": "🎁",
+    "유튜브·구독": "▶️",
+    "가입·방문": "👤"
+  };
+  var TYPE_ORDER = ["댓글·SNS", "퀴즈·투표", "설문", "응모·기타", "유튜브·구독", "가입·방문"];
+
   var state = {
     closing: "all",
     type: "all",
+    collapsed: true,
     prize: "all",
     loginOnly: false,
     flag: "all",
@@ -72,7 +86,9 @@
    "streakDays", "streakNum", "streakSub", "streakWeek", "calSummary", "calDays", "icsDaily",
    "shareBtn", "newFilter", "newFilterCount", "dateFilterNote", "dateFilterText", "dateFilterClear",
    "installBanner", "installBtn", "installClose", "iosGuide", "channels", "channelList",
-   "hotdealBanner", "hotdealTitle"].forEach(function (id) {
+   "hotdealBanner", "hotdealTitle",
+   "listSummary", "catGrid", "listMore", "listMoreNote",
+   "listToggleTop", "listToggleTopLabel", "listToggleBottom", "listToggleBottomLabel"].forEach(function (id) {
     el[id] = document.getElementById(id);
   });
 
@@ -321,6 +337,7 @@
     el.calDays.querySelectorAll("[data-cal-date]").forEach(function (b) {
       b.addEventListener("click", function () {
         state.dateKey = state.dateKey === b.dataset.calDate ? null : b.dataset.calDate;
+        expandList();
         renderList();
         if (state.dateKey) scrollToSection("list");
       });
@@ -538,6 +555,7 @@
     });
     if (el.newFilter) el.newFilter.addEventListener("click", function () {
       state.newOnly = !state.newOnly;
+      expandList();
       renderList();
     });
     if (el.icsDaily) el.icsDaily.addEventListener("click", function () {
@@ -641,6 +659,7 @@
 
       renderSummary();
       renderChips();
+      renderCategoryGrid();
       renderNotice();
       renderList();
       renderAffiliates(res[1]);
@@ -663,6 +682,10 @@
   }
 
   function wireStatic() {
+    [el.listToggleTop, el.listToggleBottom].forEach(function (btn) {
+      if (!btn) return;
+      btn.addEventListener("click", function () { setCollapsed(!state.collapsed); });
+    });
     if (el.toolsToggle && el.toolsPanel) {
       el.toolsToggle.addEventListener("click", function () {
         var open = el.toolsToggle.getAttribute("aria-expanded") === "true";
@@ -694,6 +717,7 @@
     el.eventSearch.addEventListener("input", function () {
       state.q = el.eventSearch.value.trim();
       el.eventSearchClear.hidden = !state.q;
+      if (state.q) expandList();
       renderList();
     });
     el.eventSearchClear.addEventListener("click", function () {
@@ -744,12 +768,14 @@
 
   function applyFilter(patch) {
     Object.keys(patch).forEach(function (k) { state[k] = patch[k]; });
+    expandList();
     syncFilterUI();
     renderList();
   }
 
   function setFlag(flag) {
     state.flag = flag;
+    expandList();
     syncFilterUI();
     renderList();
   }
@@ -771,6 +797,7 @@
       b.setAttribute("aria-pressed", String(b.dataset.flag === state.flag));
     });
     var on = state.flag !== "all";
+    syncCatActive();
     el.myFilterNote.hidden = !on;
     if (on) {
       el.myFilterText.textContent = state.flag === "saved" ? "찜한 이벤트만 보는 중" : "참여완료한 이벤트만 보는 중";
@@ -938,11 +965,103 @@
     });
   }
 
+  /* ---------- 카테고리별 보기 그리드 (접힌 홈) ---------- */
+  function renderCategoryGrid() {
+    if (!el.catGrid) return;
+    var c = counts();
+    var types = TYPE_ORDER.filter(function (t) { return c.type[t]; })
+      .sort(function (a, b) { return c.type[b] - c.type[a]; });
+    var html = types.map(function (t) {
+      return '<button type="button" class="cat-card" data-cat-type="' + esc(t) + '" aria-pressed="false">' +
+        '<span class="cat-ico" aria-hidden="true">' + (TYPE_EMOJI[t] || "🎁") + "</span>" +
+        '<span class="cat-copy"><b>' + esc(t) + "</b><span>" + numKR(c.type[t]) + "건</span></span>" +
+      "</button>";
+    }).join("");
+    var nLogin = events.filter(function (ev) { return ev.login === false; }).length;
+    html += '<button type="button" class="cat-card is-login" data-cat-login="1" aria-pressed="false">' +
+      '<span class="cat-ico" aria-hidden="true">🔓</span>' +
+      '<span class="cat-copy"><b>로그인 없이</b><span>' + numKR(nLogin) + "건</span></span></button>";
+    el.catGrid.innerHTML = html;
+
+    el.catGrid.querySelectorAll("[data-cat-type]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var t = b.dataset.catType;
+        applyFilter({ type: state.type === t ? "all" : t });
+        scrollToSection("list");
+      });
+    });
+    var loginBtn = el.catGrid.querySelector("[data-cat-login]");
+    if (loginBtn) {
+      loginBtn.addEventListener("click", function () {
+        applyFilter({ loginOnly: !state.loginOnly });
+        scrollToSection("list");
+      });
+    }
+    syncCatActive();
+  }
+
+  function syncCatActive() {
+    if (!el.catGrid) return;
+    el.catGrid.querySelectorAll("[data-cat-type]").forEach(function (b) {
+      var on = state.type === b.dataset.catType;
+      b.classList.toggle("is-on", on);
+      b.setAttribute("aria-pressed", String(on));
+    });
+    var loginBtn = el.catGrid.querySelector("[data-cat-login]");
+    if (loginBtn) {
+      loginBtn.classList.toggle("is-on", state.loginOnly);
+      loginBtn.setAttribute("aria-pressed", String(state.loginOnly));
+    }
+  }
+
+  /* ---------- 접힘/펼침 ---------- */
+  /* 필터·검색·카테고리·날짜를 건드리면 결과를 바로 보여 주려고 자동으로 펼친다 */
+  function expandList() {
+    state.collapsed = false;
+  }
+
+  function setCollapsed(on) {
+    state.collapsed = on;
+    renderList();
+    scrollToSection("list");
+  }
+
+  function renderCollapseUI(total) {
+    var preview = state.collapsed;
+    document.body.classList.toggle("list-collapsed", preview);
+    var label = "전체 " + numKR(total) + "건 펼쳐보기";
+    [[el.listToggleTop, el.listToggleTopLabel], [el.listToggleBottom, el.listToggleBottomLabel]]
+      .forEach(function (pair) {
+        var btn = pair[0];
+        if (!btn) return;
+        btn.setAttribute("aria-expanded", String(!preview));
+        btn.classList.toggle("is-open", !preview);
+        if (pair[1]) pair[1].textContent = preview ? label : "접기";
+        var ico = btn.querySelector(".list-toggle-ico");
+        if (ico) ico.textContent = preview ? "▾" : "▴";
+      });
+    if (el.listSummary) el.listSummary.hidden = !preview;
+    if (el.listMore) el.listMore.hidden = total === 0;
+    if (el.listMoreNote) {
+      var note = preview && total > PREVIEW_LIMIT;
+      el.listMoreNote.hidden = !note;
+      if (note) {
+        el.listMoreNote.textContent = "전체 " + numKR(total) + "건 중 마감 임박 " +
+          numKR(Math.min(PREVIEW_LIMIT, total)) + "건만 보는 중";
+      }
+    }
+  }
+
   function renderList() {
     var list = filtered();
+    var preview = state.collapsed;
+    var shown = preview ? list.slice(0, PREVIEW_LIMIT) : list;
     renderLoginChip();
-    el.listCount.textContent = numKR(list.length) + " / " + numKR(events.length) + "건";
-    el.eventList.innerHTML = list.map(cardHTML).join("");
+    el.listCount.textContent = preview
+      ? numKR(list.length) + "건 중 " + numKR(shown.length) + "건 미리보기"
+      : numKR(list.length) + " / " + numKR(events.length) + "건";
+    el.eventList.classList.toggle("is-preview", preview);
+    el.eventList.innerHTML = shown.map(function (ev) { return cardHTML(ev, preview); }).join("");
     el.emptyState.hidden = list.length !== 0;
     if (!list.length) {
       el.emptyState.textContent = state.q
@@ -989,12 +1108,42 @@
     renderToolsState();
     syncFilterUI();
     updateMy();
+    renderCollapseUI(list.length);
     if (el.newFilter) {
       el.newFilter.hidden = state.newIds.size === 0;
       el.newFilter.classList.toggle("is-on", state.newOnly);
       el.newFilter.setAttribute("aria-pressed", String(state.newOnly));
       if (el.newFilterCount) el.newFilterCount.textContent = numKR(state.newIds.size);
     }
+  }
+
+  /* 접힌 홈의 8장 미리보기 — 큰 카드에서 확인·링크만 남긴 컴팩트 카드 */
+  function compactCardHTML(ev) {
+    var d = daysLeft(ev.deadline);
+    var isDone = state.done.has(ev.id);
+    var prizeEmoji = PRIZE_EMOJI[ev.prizeCategory] || "🎁";
+    var prizes = ev.prizes && ev.prizes.length > 1
+      ? ev.prizes[0] + " 외 " + (ev.prizes.length - 1) + "종"
+      : (ev.prizes && ev.prizes[0]) || ev.prizeTag;
+    if (prizes && ev.title && prizes.trim() === ev.title.trim()) prizes = "";
+
+    return '<article class="card event is-compact' + (isDone ? " is-done" : "") + '" data-id="' + esc(ev.id) + '">' +
+      '<div class="event-top">' +
+        '<span class="event-emoji" aria-hidden="true">' + prizeEmoji + "</span>" +
+        (state.newIds.has(ev.id) ? '<span class="tag new">NEW</span>' : "") +
+        '<span class="dday ' + ddayClass(d) + '">' + esc(ddayLabel(d)) + "</span>" +
+      "</div>" +
+      '<h3 class="event-title"><button type="button" class="event-title-btn" data-open-event="' + esc(ev.id) +
+        '" aria-label="' + esc(ev.title) + ' 상세 보기">' + esc(ev.title) + "</button></h3>" +
+      '<p class="event-prize">' + (prizes ? prizeEmoji + ' ' + esc(prizes) : "") + "</p>" +
+      '<p class="event-when">마감 ' + esc(ev.deadlineLabel) + "</p>" +
+      '<div class="compact-actions">' +
+        '<a class="btn btn-primary" href="' + esc(ev.url) + '" target="_blank" rel="noopener nofollow" ' +
+          'aria-label="' + esc(ev.title) + ' 원본 링크 열기">참여 →</a>' +
+        '<button type="button" class="toggle is-compact" data-toggle-done="' + esc(ev.id) + '" data-compact="1" ' +
+          'aria-pressed="' + isDone + '">' + (isDone ? "완료 ✓" : "완료") + "</button>" +
+      "</div>" +
+    "</article>";
   }
 
   function toggleInSet(kind, key, id, btn) {
@@ -1009,9 +1158,13 @@
       return;
     }
     btn.setAttribute("aria-pressed", String(on));
-    btn.textContent = kind === "saved"
-      ? (on ? "찜 ✓" : "찜")
-      : (on ? "참여완료 ✓" : "참여완료");
+    if (btn.dataset.compact) {
+      btn.textContent = on ? "완료 ✓" : "완료";
+    } else {
+      btn.textContent = kind === "saved"
+        ? (on ? "찜 ✓" : "찜")
+        : (on ? "참여완료 ✓" : "참여완료");
+    }
     if (kind === "done") {
       var card = btn.closest(".event");
       if (card) card.classList.toggle("is-done", on);
@@ -1019,7 +1172,8 @@
     updateMy();
   }
 
-  function cardHTML(ev) {
+  function cardHTML(ev, compact) {
+    if (compact) return compactCardHTML(ev);
     var d = daysLeft(ev.deadline);
     var loginBadge = ev.login === true ? '<li class="is-login">로그인 필요</li>'
       : ev.login === false ? '<li class="is-open">로그인 없이</li>' : "";

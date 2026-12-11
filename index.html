@@ -155,8 +155,20 @@
     <div class="section-head">
       <div class="section-copy">
         <h2 id="listTitle">🎁 마감 전 이벤트</h2>
-        <p>마감 임박순 — 원문 링크와 피클 프롬프트까지</p>
+        <p>마감 임박순 · 기본 8개</p>
       </div>
+      <button type="button" class="list-toggle" id="listToggleTop" aria-expanded="false" aria-controls="eventList">
+        <span class="list-toggle-label" id="listToggleTopLabel">전체 0건 펼쳐보기</span>
+        <span class="list-toggle-ico" aria-hidden="true">▾</span>
+      </button>
+    </div>
+
+    <div class="cat-summary" id="listSummary">
+      <div class="cat-head">
+        <p class="cat-title">카테고리별 보기</p>
+        <p class="cat-sub">건수 많은 순 · 누르면 그 목록만 펼쳐집니다</p>
+      </div>
+      <div class="cat-grid" id="catGrid" role="group" aria-label="카테고리별 보기"></div>
     </div>
 
     <div class="tools" id="tools">
@@ -216,6 +228,14 @@
     </div>
     <div id="eventList" class="event-list"></div>
     <p id="emptyState" class="empty" hidden>조건에 맞는 이벤트가 없습니다. 필터를 풀어 보세요.</p>
+
+    <div class="list-more" id="listMore">
+      <p class="list-more-note" id="listMoreNote" hidden></p>
+      <button type="button" class="list-toggle is-wide" id="listToggleBottom" aria-expanded="false" aria-controls="eventList">
+        <span class="list-toggle-label" id="listToggleBottomLabel">전체 0건 펼쳐보기</span>
+        <span class="list-toggle-ico" aria-hidden="true">▾</span>
+      </button>
+    </div>
   </section>
 
   <section id="my" class="container section" aria-labelledby="myTitle">
