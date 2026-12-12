@@ -1,603 +1,8 @@
 {
- "updatedAt": "2026-12-12T08:25:00+09:00",
- "referenceDate": "2026-12-12",
- "notice": "2026-12-12 낮 기준입니다. 주최 측 원문 페이지·공식 SNS를 직접 열어 확인한 이벤트(원문 확인 66건)와, 집계 사이트(프리티켓·이벤트 나라·쌀먹냥) 목록에서 확인한 이벤트(집계 기준)를 카드에 구분해 표시합니다. 집계 기준 카드는 경품·마감이 집계 사이트 표기 그대로이니 응모 전 원문에서 다시 확인하세요.",
+ "updatedAt": "2026-12-13T08:03:58+09:00",
+ "referenceDate": "2026-12-13",
+ "notice": "12월 13일 기준입니다. 주최 측 원문 페이지·공식 SNS를 직접 열어 확인한 이벤트(원문 확인 64건)와, 집계 사이트(프리티켓·이벤트 나라·쌀먹냥) 목록에서 확인한 이벤트(집계 기준)를 카드에 구분해 표시합니다. 집계 기준 카드는 경품·마감이 집계 사이트 표기 그대로이니 응모 전 원문에서 다시 확인하세요.",
  "events": [
-  {
-   "id": "todaysflower-ofcl-실물-꽃다발",
-   "title": "실물 꽃다발",
-   "host": "@todaysflower_ofcl",
-   "prizeTag": "실물 꽃다발",
-   "prizes": [
-    "실물 꽃다발"
-   ],
-   "prizeCategory": "굿즈·문화",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DguUrfuhtBv",
-   "deadline": "2026-12-12T15:00:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "12월 12일 오후 6시 라이브 방송 중 핀볼 추첨, 개별 DM 발표",
-   "winners": 9,
-   "minutes": 5,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: todaysflower_ofcl 팔로우 및 게시물 좋아요 → 댓글로 꾸미고 싶은 꽃과 장소 남기기 · 대상: 댓글 1인 1개만 인정, 여러 개 작성 시 첫 댓글만 인정, 게임 없이도 참여 가능",
-   "source": {
-    "label": "집계: 프리티켓",
-    "checkedAt": "2026-12-11",
-    "ref": "https://freeticket.co.kr/deal/todaysflower_ofcl-%EC%8B%A4%EB%AC%BC-%EA%BD%83%EB%8B%A4%EB%B0%9C-202612/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "영도구육아종합지원센터-2026-만족도-조사",
-   "title": "2026 만족도 조사",
-   "host": "영도구육아종합지원센터",
-   "prizeTag": "파리바게뜨 1만원 25명·배달의민족 1만원 25명",
-   "prizes": [
-    "파리바게뜨 1만원 25명·배달의민족 1만원 25명"
-   ],
-   "prizeCategory": "편의점·간식",
-   "joinType": "설문",
-   "channel": "인스타그램",
-   "url": "https://eventnara.co.kr/events/evt-05720111cedd19c8c0ee/",
-   "deadline": "2026-12-12T18:00:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "",
-   "winners": 50,
-   "minutes": null,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: QR 또는 하이라이트 설문 제출",
-   "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-05720111cedd19c8c0ee/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "노원구-보건소-2026-건강도시-이벤트-마음건강으로-말해요-4행시-챌린지",
-   "title": "2026 건강도시 이벤트: 마음건강으로 말해요!! 4행시 챌린지",
-   "host": "노원구 보건소",
-   "prizeTag": "기프티콘 200명",
-   "prizes": [
-    "기프티콘 200명"
-   ],
-   "prizeCategory": "식품·생활",
-   "joinType": "응모·기타",
-   "channel": "공식 페이지",
-   "url": "https://naver.me/5xgfXtCh",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "",
-   "winners": 200,
-   "minutes": null,
-   "login": false,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 쌀먹냥은 응모 주소와 로그인 여부를 표기합니다.",
-   "source": {
-    "label": "집계: 쌀먹냥",
-    "checkedAt": "2026-12-12",
-    "ref": "https://ssalmeok.net/today/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "busan-stats-survey-2026",
-   "title": "2026년 부산통계 이용자 만족도 조사",
-   "host": "부산광역시",
-   "prizeTag": "홍보물품 100명",
-   "prizes": [
-    "소정의 홍보물품 100명 추첨"
-   ],
-   "prizeCategory": "식품·생활",
-   "joinType": "설문",
-   "channel": "부산민원120 설문",
-   "url": "https://www.busan.go.kr/minwon/survey/view?qestnarNo=543",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "기관 추첨 후 개별 안내",
-   "winners": 100,
-   "minutes": null,
-   "login": null,
-   "highlight": "끝까지 응답해야 응모",
-   "notes": "부산민원120 → 시민참여 → 설문조사에서 '2026년 부산통계 이용자 만족도 조사'를 연다. 조사기간 2026.11.23~12.12(20일간), 끝까지 응답한 사람 중 100명을 추첨해 소정의 홍보물품을 보낸다. 경품 종류와 발표일은 공고에 적혀 있지 않다.",
-   "source": {
-    "label": "기관 설문 페이지",
-    "checkedAt": "2026-12-11",
-    "ref": "busan.go.kr 설문 543 (조사기간 2026.11.23~12.12, '끝까지 응답한 분 중 100명 추첨, 소정의 홍보물품' 확인)"
-   },
-   "verification": "original"
-  },
-  {
-   "id": "consumer24-survey-2026",
-   "title": "2026년 소비자24 이용자 만족도 조사",
-   "host": "공정거래위원회 소비자24",
-   "prizeTag": "투썸 커피 100명",
-   "prizes": [
-    "투썸플레이스 커피 쿠폰 100명"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "설문",
-   "channel": "기관 홈페이지 설문",
-   "url": "https://www.consumer.go.kr/user/bbs/consumer/140/726/bbsDataView/5425.do",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "12.15(화) 발표",
-   "winners": 100,
-   "minutes": 5,
-   "login": false,
-   "highlight": "중복 참여 1회만 인정",
-   "notes": "소비자24 알림소식 → 공지사항 → 이벤트에서 '설문조사 참여하기'로 들어간다. 이름·휴대전화 번호만 넣고 제출. 경품은 고를 수 없고 투썸 커피 쿠폰으로 일괄 지급.",
-   "source": {
-    "label": "기관 공지",
-    "checkedAt": "2026-12-11",
-    "ref": "consumer.go.kr 공지 5425 (기간 12.1~12.12, 경품 '투썸플레이스 커피 쿠폰(100명)', 발표 12.15 확인)"
-   },
-   "verification": "original"
-  },
-  {
-   "id": "한국여성인권진흥원-2026년-한국여성인권진흥원-홈페이지-이용자-만족도-조사",
-   "title": "2026년 한국여성인권진흥원 홈페이지 이용자 만족도 조사",
-   "host": "한국여성인권진흥원",
-   "prizeTag": "추첨 소정의 상품 (종류·인원 미명시)",
-   "prizes": [
-    "추첨 소정의 상품 (종류·인원 미명시)"
-   ],
-   "prizeCategory": "기타",
-   "joinType": "설문",
-   "channel": "공식 페이지",
-   "url": "https://www.stop.or.kr/home/kor/M543401227/research/survey/view.do?idx=cb00d1a0008a85e71a41b8741facbffec54bc2d98bf17189f861b8b905a0e526&pageIndex=1&searchKeyword=&searchValue2=",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "",
-   "winners": null,
-   "minutes": null,
-   "login": null,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 홈페이지 이용 경험에 따른 설문 응답 → 추첨 참여를 위한 개인정보 수집 동의 및 휴대폰 번호 입력",
-   "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-b61bbe1a8e0d112b3d8f/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "상상황리단길-2027년-첫-경주여행-계획",
-   "title": "2027년 첫 경주여행 계획",
-   "host": "상상황리단길",
-   "prizeTag": "문화상품권 5천원 100명·맥도날드 1만원 5명",
-   "prizes": [
-    "문화상품권 5천원 100명·맥도날드 1만원 5명"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://eventnara.co.kr/events/evt-c805c65ebbf1be24d161/",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "",
-   "winners": 105,
-   "minutes": null,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 테마 선택·여행지 추천을 홈페이지 응모 게시판에 제출",
-   "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-c805c65ebbf1be24d161/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "김쥬디-gs에서-데려온-치이카와-캘린더-디테일-미쳤음-이벤트",
-   "title": "GS에서 데려온 치이카와 캘린더 디테일 미쳤음 ㅠㅠ (+이벤트)",
-   "host": "김쥬디",
-   "prizeTag": "치이카와 2027 탁상 캘린더",
-   "prizes": [
-    "치이카와 2027 탁상 캘린더"
-   ],
-   "prizeCategory": "기타",
-   "joinType": "유튜브·구독",
-   "channel": "유튜브",
-   "url": "https://www.youtube.com/watch?v=JJDYRxgvGsA",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "",
-   "winners": 3,
-   "minutes": null,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 좋아요 + 고정 댓글 질문에 댓글 답변",
-   "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-12",
-    "ref": "https://eventnara.co.kr/events/evt-69863effb0252489c04c/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "바이탈플랜트-롤팬-플러스-tv홈쇼핑-3차-완판-기념-이벤트",
-   "title": "롤팬 플러스 TV홈쇼핑 3차 완판 기념 이벤트",
-   "host": "바이탈플랜트",
-   "prizeTag": "바이탈플랜트 롤팬 플러스 1개(색상 랜덤)",
-   "prizes": [
-    "바이탈플랜트 롤팬 플러스 1개(색상 랜덤)"
-   ],
-   "prizeCategory": "전자기기",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DfrU-CGGowK/",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "",
-   "winners": 1,
-   "minutes": null,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 공식 계정 팔로우 → 게시물에 좋아요와 댓글",
-   "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-ed7998b3c54e798d2bad/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "모노버니-문구전2026-겨울-초대권-이벤트",
-   "title": "문구전2026 겨울 초대권 이벤트",
-   "host": "모노버니",
-   "prizeTag": "문구전2026 겨울 E티켓10명",
-   "prizes": [
-    "문구전2026 겨울 E티켓10명"
-   ],
-   "prizeCategory": "여행·공연",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DgHd0kioygH/",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "",
-   "winners": 10,
-   "minutes": null,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 공식 계정 팔로우 → 게시물 좋아요·리그램 → 참여완료 댓글",
-   "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-0c4c95a679fc4b2ce1c3/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "스타듀토마토-사랑하는-사람-위한-산타",
-   "title": "사랑하는 사람 위한 산타",
-   "host": "스타듀토마토",
-   "prizeTag": "방울토마토 1.5kg 3팀 6명",
-   "prizes": [
-    "방울토마토 1.5kg 3팀 6명"
-   ],
-   "prizeCategory": "식품·생활",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DgjK5Q8jqIx/",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "",
-   "winners": 6,
-   "minutes": null,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 팔로우 → 실제 지인 태그 → 따뜻한 말 댓글",
-   "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-8d8464e97dc71d1c1fb6/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "서울특별시-서울시-누리집-홈페이지-이용에-대한-만족도-조사",
-   "title": "서울시 누리집(홈페이지) 이용에 대한 만족도 조사",
-   "host": "서울특별시",
-   "prizeTag": "5천 원 상품권 205명",
-   "prizes": [
-    "5천 원 상품권 205명"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "퀴즈·투표",
-   "channel": "공식 페이지",
-   "url": "https://func.seoul.go.kr/survey/surveyMain.do?surveyNo=361",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "",
-   "winners": 205,
-   "minutes": null,
-   "login": null,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 쌀먹냥은 응모 주소와 로그인 여부를 표기합니다.",
-   "source": {
-    "label": "집계: 쌀먹냥",
-    "checkedAt": "2026-12-12",
-    "ref": "https://ssalmeok.net/today/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "삼천리그룹-최애-컬러",
-   "title": "최애 컬러",
-   "host": "삼천리그룹",
-   "prizeTag": "김 48봉 5명",
-   "prizes": [
-    "김 48봉 5명"
-   ],
-   "prizeCategory": "식품·생활",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DghE3oZk_du/",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "",
-   "winners": 5,
-   "minutes": null,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 팔로우 → 친구에 공유 → 컬러 및 이유 댓글",
-   "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-27657adb41fd084ba96c/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "구미도시공사-카카오톡-친구-추가-응원",
-   "title": "카카오톡 친구 추가 응원",
-   "host": "구미도시공사",
-   "prizeTag": "네이버페이 5000원 50명",
-   "prizes": [
-    "네이버페이 5000원 50명"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "설문",
-   "channel": "인스타그램",
-   "url": "https://eventnara.co.kr/events/evt-2bb70ba8a3a0235282b1/",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "",
-   "winners": 50,
-   "minutes": null,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 댓글 → 카카오톡 채널 추가 → 네이버폼 설문과 인증",
-   "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-2bb70ba8a3a0235282b1/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "행정안전부-풍수해-지진재해보험-ox-퀴즈",
-   "title": "풍수해·지진재해보험 OX 퀴즈",
-   "host": "행정안전부",
-   "prizeTag": "편의점",
-   "prizes": [
-    "편의점"
-   ],
-   "prizeCategory": "편의점·간식",
-   "joinType": "응모·기타",
-   "channel": "공식 페이지",
-   "url": "https://forms.gle/wzn71zHLtx8abAsC9",
-   "deadline": "2026-12-12T23:59:00+09:00",
-   "deadlineLabel": "12.12(토)",
-   "announceLabel": "",
-   "winners": 1000,
-   "minutes": null,
-   "login": false,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 쌀먹냥은 응모 주소와 로그인 여부를 표기합니다.",
-   "source": {
-    "label": "집계: 쌀먹냥",
-    "checkedAt": "2026-12-12",
-    "ref": "https://ssalmeok.net/today/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "프롬슬로우-itsfromslow-스웨이드-숄더백",
-   "title": "스웨이드 숄더백",
-   "host": "프롬슬로우 (itsfromslow)",
-   "prizeTag": "스웨이드 숄더백",
-   "prizes": [
-    "스웨이드 숄더백"
-   ],
-   "prizeCategory": "뷰티·패션",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/reel/DggwzhCTus3",
-   "deadline": "2026-12-13T00:00:00+09:00",
-   "deadlineLabel": "12.13(일)",
-   "announceLabel": "2026-12-14(월) 당첨자 발표",
-   "winners": 2,
-   "minutes": 2,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: itsfromslow 팔로우 및 게시물 좋아요 → 댓글로 원하는 컬러 남기기",
-   "source": {
-    "label": "집계: 프리티켓",
-    "checkedAt": "2026-12-11",
-    "ref": "https://freeticket.co.kr/deal/%ED%94%84%EB%A1%AC%EC%8A%AC%EB%A1%9C%EC%9A%B0-itsfromslow-%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%93%9C-%EC%88%84%EB%8D%94%EB%B0%B1-202612/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "슈마커-플러스-스탠리-텀블러",
-   "title": "스탠리 텀블러",
-   "host": "슈마커 플러스",
-   "prizeTag": "스탠리 텀블러",
-   "prizes": [
-    "스탠리 텀블러"
-   ],
-   "prizeCategory": "굿즈·문화",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/reel/DgrezUmTEcA",
-   "deadline": "2026-12-13T00:00:00+09:00",
-   "deadlineLabel": "12.13(일)",
-   "announceLabel": "12월 14일 개별 DM 발표",
-   "winners": 3,
-   "minutes": 3,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 슈마커 플러스 계정 팔로우 → 응원 메시지를 댓글로 남기기",
-   "source": {
-    "label": "집계: 프리티켓",
-    "checkedAt": "2026-12-11",
-    "ref": "https://freeticket.co.kr/deal/%EC%8A%88%EB%A7%88%EC%BB%A4-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%8A%A4%ED%83%A0%EB%A6%AC-%ED%85%80%EB%B8%94%EB%9F%AC-202612/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "베리비-아도르-겨울-신상-랜덤-의류",
-   "title": "아도르 겨울 신상 랜덤 의류",
-   "host": "베리비",
-   "prizeTag": "아도르 겨울 신상 랜덤 의류",
-   "prizes": [
-    "아도르 겨울 신상 랜덤 의류"
-   ],
-   "prizeCategory": "뷰티·패션",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DgovTcrEws1",
-   "deadline": "2026-12-13T00:00:00+09:00",
-   "deadlineLabel": "12.13(일)",
-   "announceLabel": "12월 14일 발표",
-   "winners": null,
-   "minutes": 3,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: yoonnammae.mom 계정 팔로우 → 게시물 좋아요와 계정 태그 후 댓글에 아기 스펙 남기기 · 대상: 비공개 계정 및 이벤트 헌터, 이벤트 종료 후 언팔 예정자 제외",
-   "source": {
-    "label": "집계: 프리티켓",
-    "checkedAt": "2026-12-11",
-    "ref": "https://freeticket.co.kr/deal/%EB%B2%A0%EB%A6%AC%EB%B9%84-%EC%95%84%EB%8F%84%EB%A5%B4-%EA%B2%A8%EC%9A%B8-%EC%8B%A0%EC%83%81-%EB%9E%9C%EB%8D%A4-%EC%9D%98%EB%A5%98-202612/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "oee-official-적립금-4만원",
-   "title": "적립금 4만원",
-   "host": "@oee__official",
-   "prizeTag": "적립금 4만원",
-   "prizes": [
-    "적립금 4만원"
-   ],
-   "prizeCategory": "뷰티·패션",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/Dgt0LvhhsyH",
-   "deadline": "2026-12-13T00:00:00+09:00",
-   "deadlineLabel": "12.13(일)",
-   "announceLabel": "12월 13일 개별 DM 발표",
-   "winners": 3,
-   "minutes": 5,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: oee__official 공식 계정 팔로우 → 게시물 좋아요 후 스토리에 공유하고 계정 태그 → 댓글에 이모지와 친구 태그",
-   "source": {
-    "label": "집계: 프리티켓",
-    "checkedAt": "2026-12-11",
-    "ref": "https://freeticket.co.kr/deal/oee__official-%EC%A0%81%EB%A6%BD%EA%B8%88-4%EB%A7%8C%EC%9B%90-202612/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "밸류드-valued-커스텀-티셔츠-크리스마스-티꾸-무료-증정",
-   "title": "커스텀 티셔츠·크리스마스 티꾸 무료 증정",
-   "host": "밸류드(VALUED)",
-   "prizeTag": "커스텀 티셔츠·크리스마스 티꾸 무료 증정",
-   "prizes": [
-    "커스텀 티셔츠·크리스마스 티꾸 무료 증정"
-   ],
-   "prizeCategory": "뷰티·패션",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DguzhRhEuRr",
-   "deadline": "2026-12-13T00:00:00+09:00",
-   "deadlineLabel": "12.13(일)",
-   "announceLabel": "12월 10일(금 방문자), 12월 11일(토 방문자), 12월 12일…",
-   "winners": null,
-   "minutes": 3,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: valued_kr 팔로우 및 게시물 좋아요 → 요일별 댓글에 답글 남기기 → 룰렛 추첨으로 당첨자 선정 · 대상: 계정당 1회 응모, 방문 요일별 추첨 전까지 응모 가능, 현장 수령만 가능(택배 불가)",
-   "source": {
-    "label": "집계: 프리티켓",
-    "checkedAt": "2026-12-11",
-    "ref": "https://freeticket.co.kr/deal/%EB%B0%B8%EB%A5%98%EB%93%9Cvalued-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%8B%B0%EC%85%94%EC%B8%A0%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%ED%8B%B0%EA%BE%B8-%EB%AC%B4%EB%A3%8C-%EC%A6%9D%EC%A0%95-202612/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "상황리단길-컬쳐랜드-문화상품권-5천원",
-   "title": "컬쳐랜드 문화상품권 5천원",
-   "host": "상황리단길",
-   "prizeTag": "컬쳐랜드 문화상품권 5천원 100명",
-   "prizes": [
-    "컬쳐랜드 문화상품권 5천원 100명",
-    "반짝이는 발견상(맥도날드 모바일 금액권 1만원) 5명"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DgeDMUTEsjI",
-   "deadline": "2026-12-13T00:00:00+09:00",
-   "deadlineLabel": "12.13(일)",
-   "announceLabel": "2026년 12월 15일 발표",
-   "winners": 105,
-   "minutes": 15,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 피드 이미지 1의 테마 중 여행 선택 → 추천 경주 여행지 1-2곳을 홈페이지 응모 게시판에 제출",
-   "source": {
-    "label": "집계: 프리티켓",
-    "checkedAt": "2026-12-11",
-    "ref": "https://freeticket.co.kr/deal/%EC%83%81%ED%99%A9%EB%A6%AC%EB%8B%A8%EA%B8%B8-%EC%BB%AC%EC%B3%90%EB%9E%9C%EB%93%9C-%EB%AC%B8%ED%99%94%EC%83%81%ED%92%88%EA%B6%8C-5%EC%B2%9C%EC%9B%90-202612/"
-   },
-   "verification": "aggregator"
-  },
-  {
-   "id": "funyframe-funyframe-kr-크리스마스-에디션-30종-세트",
-   "title": "크리스마스 에디션 30종 세트",
-   "host": "FUNYFRAME (funyframe.kr)",
-   "prizeTag": "크리스마스 에디션 30종 세트",
-   "prizes": [
-    "크리스마스 에디션 30종 세트"
-   ],
-   "prizeCategory": "기타",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DgepgPek9bt",
-   "deadline": "2026-12-13T00:00:00+09:00",
-   "deadlineLabel": "12.13(일)",
-   "announceLabel": "2026-12-13 게시물 및 DM 안내",
-   "winners": 3,
-   "minutes": 5,
-   "login": true,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: funyframe.kr 팔로우 후 게시물 좋아요 → 마음에 드는 번호와 친구 1명 태그 댓글 작성 → 스토리에 공유하면 당첨 확률 상승 · 대상: 비공개 계정은 참여 확인이 어려움. 이미 팔로우 중인 사용자도 참여 가능",
-   "source": {
-    "label": "집계: 프리티켓",
-    "checkedAt": "2026-12-11",
-    "ref": "https://freeticket.co.kr/deal/funyframe-funyframekr-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%97%90%EB%94%94%EC%85%98-30%EC%A2%85-%EC%84%B8%ED%8A%B8-202612/"
-   },
-   "verification": "aggregator"
-  },
   {
    "id": "도겸이-엄마-인스타그램-계정-투썸플레이스-브라우니-루돌프-케이크-기프티콘",
    "title": "투썸플레이스 브라우니 루돌프 케이크 기프티콘",
@@ -2545,6 +1950,33 @@
     "label": "집계: 이벤트 나라",
     "checkedAt": "2026-12-11",
     "ref": "https://eventnara.co.kr/events/evt-78fc6819dbfad6822a81/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "원광대병원tv-이벤트-2027-건강기원-희망트리에-소원을-들려주세요",
+   "title": "[이벤트] 2027 건강기원 희망트리에 소원을 들려주세요🎄",
+   "host": "원광대병원tv",
+   "prizeTag": "1만 원 상당 커피 기프티콘 (50명)",
+   "prizes": [
+    "1만 원 상당 커피 기프티콘 (50명)"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "유튜브·구독",
+   "channel": "유튜브",
+   "url": "https://www.youtube.com/watch?v=pOHrSo6qHqQ",
+   "deadline": "2026-12-13T23:59:00+09:00",
+   "deadlineLabel": "12.13(일)",
+   "announceLabel": "",
+   "winners": 50,
+   "minutes": null,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 구독 + 새해 소망 댓글",
+   "source": {
+    "label": "집계: 이벤트 나라",
+    "checkedAt": "2026-12-13",
+    "ref": "https://eventnara.co.kr/events/evt-1dc1c010985d19790d05/"
    },
    "verification": "aggregator"
   },
@@ -7495,6 +6927,34 @@
    "verification": "aggregator"
   },
   {
+   "id": "한국부동산원-부동산테크-gs25-상품권-1만원-등-경품",
+   "title": "GS25 상품권 1만원 등 경품",
+   "host": "한국부동산원 부동산테크",
+   "prizeTag": "GS25 모바일 상품권 1만원 350명",
+   "prizes": [
+    "GS25 모바일 상품권 1만원 350명",
+    "배달의민족 3만원 50명"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzYuf4KCGE",
+   "deadline": "2026-12-14T00:00:00+09:00",
+   "deadlineLabel": "12.14(월)",
+   "announceLabel": "",
+   "winners": 400,
+   "minutes": 1,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 부동산테크 사이트 접속 후 팝업 확인 → '퀴즈 참여하기'에서 정답 제출",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EB%B6%80%EB%8F%99%EC%82%B0%EC%9B%90-%EB%B6%80%EB%8F%99%EC%82%B0%ED%85%8C%ED%81%AC-gs25-%EC%83%81%ED%92%88%EA%B6%8C-1%EB%A7%8C%EC%9B%90-%EB%93%B1-%EA%B2%BD%ED%92%88-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "수성구청-gs25-편의점-5천원권",
    "title": "GS25 편의점 5천원권",
    "host": "수성구청",
@@ -7767,6 +7227,34 @@
    "verification": "aggregator"
   },
   {
+   "id": "대한민국-정부-디지털-온누리상품권-3만원-등-경품",
+   "title": "디지털 온누리상품권 3만원 등 경품",
+   "host": "대한민국 정부",
+   "prizeTag": "디지털 온누리상품권 3만원 50명",
+   "prizes": [
+    "디지털 온누리상품권 3만원 50명",
+    "커피 교환권 450명"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzYipfKHA3",
+   "deadline": "2026-12-14T00:00:00+09:00",
+   "deadlineLabel": "12.14(월)",
+   "announceLabel": "",
+   "winners": 500,
+   "minutes": 2,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 구글폼 설문에 응답하기 → 휴대전화번호 입력하기",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%EC%A0%95%EB%B6%80-%EB%94%94%EC%A7%80%ED%84%B8-%EC%98%A8%EB%88%84%EB%A6%AC%EC%83%81%ED%92%88%EA%B6%8C-3%EB%A7%8C%EC%9B%90-%EB%93%B1-%EA%B2%BD%ED%92%88-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "루아온-luaon-studio-랜덤-클리커-1개",
    "title": "랜덤 클리커 1개",
    "host": "루아온(Luaon Studio)",
@@ -7986,6 +7474,33 @@
    "verification": "aggregator"
   },
   {
+   "id": "서울특별시-한국비건진흥원-메가커피-컴포즈-아메리카노-쿠폰",
+   "title": "메가커피·컴포즈 아메리카노 쿠폰",
+   "host": "서울특별시 · 한국비건진흥원",
+   "prizeTag": "메가커피·컴포즈 아메리카노 쿠폰",
+   "prizes": [
+    "메가커피·컴포즈 아메리카노 쿠폰"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgy1RqzEWH6",
+   "deadline": "2026-12-14T00:00:00+09:00",
+   "deadlineLabel": "12.14(월)",
+   "announceLabel": "설문 종료 후 12월 내 일괄 지급 예정",
+   "winners": 500,
+   "minutes": 10,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 대상별 QR코드로 설문 참여 후 완료 화면 캡처 → kva_vegan 공식 계정에 캡처 화면 DM 전송 → 게시물에 '참여완료' 댓글 남기기 · 대상: 서울시 채식음식점 이용 시민·점주·외국인 대상, 기존 설문 참여자…",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%ED%95%9C%EA%B5%AD%EB%B9%84%EA%B1%B4%EC%A7%84%ED%9D%A5%EC%9B%90-%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC%EC%BB%B4%ED%8F%AC%EC%A6%88-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EB%85%B8-%EC%BF%A0%ED%8F%B0-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "순천-멜리본-멜리본-프리미엄-카라멜-컬렉션-12구",
    "title": "멜리본 프리미엄 카라멜 컬렉션 12구",
    "host": "순천 멜리본",
@@ -8036,6 +7551,33 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-11",
     "ref": "https://freeticket.co.kr/deal/%EC%95%84%EC%82%B0%EC%8B%9C%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EA%B3%B5%EB%8B%A8-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%83%81%ED%92%88%EA%B6%8C-5000%EC%9B%90%EA%B6%8C-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "행정안전부-모바일-커피-쿠폰",
+   "title": "모바일 커피 쿠폰",
+   "host": "행정안전부",
+   "prizeTag": "모바일 커피 쿠폰",
+   "prizes": [
+    "모바일 커피 쿠폰"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzY56qKIzj",
+   "deadline": "2026-12-14T00:00:00+09:00",
+   "deadlineLabel": "12.14(월)",
+   "announceLabel": "12월 18일 발표",
+   "winners": 1000,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 국민비서 회원가입 → 신규 알림서비스 신청",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%BB%A4%ED%94%BC-%EC%BF%A0%ED%8F%B0-202612/"
    },
    "verification": "aggregator"
   },
@@ -8559,6 +8101,35 @@
    "verification": "aggregator"
   },
   {
+   "id": "말랑왕국-원하는-말랑이-1개-등-168개-경품",
+   "title": "원하는 말랑이 1개 등 168개 경품",
+   "host": "말랑왕국",
+   "prizeTag": "1등 원하는 말랑이 1개",
+   "prizes": [
+    "1등 원하는 말랑이 1개",
+    "2등 랜덤 말랑이 1개",
+    "3등 말랑이 보수키트"
+   ],
+   "prizeCategory": "굿즈·문화",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg0I6SwTt00",
+   "deadline": "2026-12-14T00:00:00+09:00",
+   "deadlineLabel": "12.14(월)",
+   "announceLabel": "",
+   "winners": 168,
+   "minutes": 15,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 말랑왕국 인스타그램 팔로우 → 말랑왕국 게시물 공유 → 현장 부스에서 인증 후 뽑기 참여 · 대상: 1인 1회 참여, 구매 없이 누구나 가능, 경품 소진 시 조기 종료",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EB%A7%90%EB%9E%91%EC%99%95%EA%B5%AD-%EC%9B%90%ED%95%98%EB%8A%94-%EB%A7%90%EB%9E%91%EC%9D%B4-1%EA%B0%9C-%EB%93%B1-168%EA%B0%9C-%EA%B2%BD%ED%92%88-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "국립중앙박물관-이순신-등롱-램프-등-경품",
    "title": "이순신 등롱 램프 등 경품",
    "host": "국립중앙박물관",
@@ -8748,6 +8319,33 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-11",
     "ref": "https://freeticket.co.kr/deal/%EC%BA%90%EC%B9%98-%EC%BA%90%EC%B9%98-%ED%94%BC%EB%94%A9-%EC%95%A1%EC%84%B8%EC%84%9C%EB%A6%AC-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "한국가스공사-커피-1만원권-상품권",
+   "title": "커피 1만원권 상품권",
+   "host": "한국가스공사",
+   "prizeTag": "커피 1만원권 상품권",
+   "prizes": [
+    "커피 1만원권 상품권"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgz4oh3CgAJ",
+   "deadline": "2026-12-14T00:00:00+09:00",
+   "deadlineLabel": "12.14(월)",
+   "announceLabel": "",
+   "winners": 120,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 도시가스 캐시백 게시물을 인스타그램에 공유 → 공유 화면 캡처 → 이미지 QR코드로 네이버폼 접속해 캡처 첨부 제출",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC-%EC%BB%A4%ED%94%BC-1%EB%A7%8C%EC%9B%90%EA%B6%8C-%EC%83%81%ED%92%88%EA%B6%8C-202612/"
    },
    "verification": "aggregator"
   },
@@ -13550,6 +13148,33 @@
    "verification": "aggregator"
   },
   {
+   "id": "토리마루-크리스마스-구디백",
+   "title": "크리스마스 구디백",
+   "host": "토리마루",
+   "prizeTag": "크리스마스 구디백",
+   "prizes": [
+    "크리스마스 구디백"
+   ],
+   "prizeCategory": "기타",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/reel/Dg0FaaczBwv",
+   "deadline": "2026-12-15T00:00:00+09:00",
+   "deadlineLabel": "12.15(화)",
+   "announceLabel": "12월 15일 발표",
+   "winners": 5,
+   "minutes": 2,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 토리마루 팔로우 → 댓글에 '참여완료' 남기기",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%ED%86%A0%EB%A6%AC%EB%A7%88%EB%A3%A8-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EA%B5%AC%EB%94%94%EB%B0%B1-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "육아-상식-퀴즈-인스타그램-계정-투썸-브라우니-바닐라-아포가토-세트",
    "title": "투썸 브라우니 + 바닐라 아포가토 세트",
    "host": "육아 상식 퀴즈 인스타그램 계정",
@@ -17610,6 +17235,33 @@
    "verification": "aggregator"
   },
   {
+   "id": "부산시설공단-커피-2잔-티라미수-세트",
+   "title": "커피 2잔+티라미수 세트",
+   "host": "부산시설공단",
+   "prizeTag": "커피 2잔+티라미수 세트",
+   "prizes": [
+    "커피 2잔+티라미수 세트"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgyiz3CCWEf",
+   "deadline": "2026-12-16T00:00:00+09:00",
+   "deadlineLabel": "12.16(수)",
+   "announceLabel": "12월 16일 발표",
+   "winners": 100,
+   "minutes": 10,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 네이버폼 설문 15문항 응답 → 이름·휴대전화번호 입력 후 개인정보 동의 제출 · 대상: 로그인·구독 없이 누구나 참여 가능",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EB%B6%80%EC%82%B0%EC%8B%9C%EC%84%A4%EA%B3%B5%EB%8B%A8-%EC%BB%A4%ED%94%BC-2%EC%9E%94%ED%8B%B0%EB%9D%BC%EB%AF%B8%EC%88%98-%EC%84%B8%ED%8A%B8-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "도깨비의세계-카카오게임즈-슈퍼캣-파라다이스-스파-도고-입장권-등-경품",
    "title": "파라다이스 스파 도고 입장권 등 경품",
    "host": "도깨비의세계 (카카오게임즈·슈퍼캣)",
@@ -21430,6 +21082,33 @@
    "verification": "aggregator"
   },
   {
+   "id": "광주도시관리공사-메가커피-모바일-금액권-5천원권",
+   "title": "메가커피 모바일 금액권 5천원권",
+   "host": "광주도시관리공사",
+   "prizeTag": "메가커피 모바일 금액권 5천원권",
+   "prizes": [
+    "메가커피 모바일 금액권 5천원권"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgy68mzRggh",
+   "deadline": "2026-12-17T00:00:00+09:00",
+   "deadlineLabel": "12.17(목)",
+   "announceLabel": "12월 21일 발표",
+   "winners": 30,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: gumc_official 계정 팔로우 → 게시물에 응원 메시지 댓글 남기기 → 게시물 좋아요 후 친구에게 공유",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EA%B4%91%EC%A3%BC%EB%8F%84%EC%8B%9C%EA%B4%80%EB%A6%AC%EA%B3%B5%EC%82%AC-%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EA%B8%88%EC%95%A1%EA%B6%8C-5%EC%B2%9C%EC%9B%90%EA%B6%8C-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "경륜경정-국민체육진흥공단-희망길벗-메가커피-카페라떼",
    "title": "메가커피 카페라떼",
    "host": "경륜경정 (국민체육진흥공단 희망길벗)",
@@ -21482,6 +21161,33 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-11",
     "ref": "https://freeticket.co.kr/deal/%EC%B9%B4%EB%A9%94%EB%9E%A9-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%AC%B4%EC%8B%A0%EC%82%AC-5%EB%A7%8C-%EC%9B%90-%EC%83%81%ED%92%88%EA%B6%8C-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "고용노동부-배스킨라빈스-파인트-아이스크림",
+   "title": "배스킨라빈스 파인트 아이스크림",
+   "host": "고용노동부",
+   "prizeTag": "배스킨라빈스 파인트 아이스크림",
+   "prizes": [
+    "배스킨라빈스 파인트 아이스크림"
+   ],
+   "prizeCategory": "편의점·간식",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzVtCnp3Wj",
+   "deadline": "2026-12-17T00:00:00+09:00",
+   "deadlineLabel": "12.17(목)",
+   "announceLabel": "12월 18일 개별 DM 발송",
+   "winners": 5,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 고용노동부 인스타그램 moel.tomorrow 팔로우 → 영문 메시지를 한글로 바꿔 정답을 댓글로 남기기",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80-%EB%B0%B0%EC%8A%A4%ED%82%A8%EB%9D%BC%EB%B9%88%EC%8A%A4-%ED%8C%8C%EC%9D%B8%ED%8A%B8-%EC%95%84%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC-202612/"
    },
    "verification": "aggregator"
   },
@@ -21970,6 +21676,33 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-12",
     "ref": "https://freeticket.co.kr/deal/%ED%9C%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%ED%8E%B8%EC%9D%98%EC%A0%90-%EB%AA%A8%EB%B0%94%EC%9D%BC%EC%83%81%ED%92%88%EA%B6%8C-5%EC%B2%9C%EC%9B%90-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "부산광역시청소년활동진흥센터-편의점-상품권-5-000원",
+   "title": "편의점 상품권 5,000원",
+   "host": "부산광역시청소년활동진흥센터",
+   "prizeTag": "편의점 상품권 5,000원",
+   "prizes": [
+    "편의점 상품권 5,000원"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzPq6ZguCT",
+   "deadline": "2026-12-17T00:00:00+09:00",
+   "deadlineLabel": "12.17(목)",
+   "announceLabel": "12월 17일 발표 예정",
+   "winners": 20,
+   "minutes": 10,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 센터 홈페이지에서 퀴즈 정답 확인 → 참여 링크 또는 QR로 접속해 정답 및 정보 입력 · 대상: 부산에 거주하거나 활동하는 청소년 및 시민, 1인 1회(전화번호 기준)",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%EC%B2%AD%EC%86%8C%EB%85%84%ED%99%9C%EB%8F%99%EC%A7%84%ED%9D%A5%EC%84%BC%ED%84%B0-%ED%8E%B8%EC%9D%98%EC%A0%90-%EC%83%81%ED%92%88%EA%B6%8C-5000%EC%9B%90-202612/"
    },
    "verification": "aggregator"
   },
@@ -23383,6 +23116,33 @@
    "verification": "aggregator"
   },
   {
+   "id": "즈윌링-네이버페이-포인트-1만원",
+   "title": "네이버페이 포인트 1만원",
+   "host": "즈윌링",
+   "prizeTag": "네이버페이 포인트 1만원",
+   "prizes": [
+    "네이버페이 포인트 1만원"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzW11nCBY8",
+   "deadline": "2026-12-18T00:00:00+09:00",
+   "deadlineLabel": "12.18(금)",
+   "announceLabel": "12월 21일 발표",
+   "winners": 5,
+   "minutes": 2,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: zwilling_kr 계정 팔로우 → 게시물에 정답 번호를 댓글로 남기기",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EC%A6%88%EC%9C%8C%EB%A7%81-%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-%ED%8F%AC%EC%9D%B8%ED%8A%B8-1%EB%A7%8C%EC%9B%90-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "파주시-다이소-1만-원-상품권-등",
    "title": "다이소 1만 원 상품권 등",
    "host": "파주시",
@@ -23464,6 +23224,33 @@
    "verification": "aggregator"
   },
   {
+   "id": "말콤-말콤-핸드크림-듀오세트-100개",
+   "title": "말콤 핸드크림 듀오세트 100개",
+   "host": "말콤",
+   "prizeTag": "말콤 핸드크림 듀오세트 100개",
+   "prizes": [
+    "말콤 핸드크림 듀오세트 100개"
+   ],
+   "prizeCategory": "뷰티·패션",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/reel/DgzgLRAxBSP",
+   "deadline": "2026-12-18T00:00:00+09:00",
+   "deadlineLabel": "12.18(금)",
+   "announceLabel": "12월 18일 개별 DM 발표",
+   "winners": 1,
+   "minutes": 3,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 말콤 공식 인스타그램 팔로우 → 게시물 좋아요 및 리포스트 → 나누고 싶은 사연을 댓글로 남기기 · 대상: 공개 계정만 대상, 개인 소장·재판매 목적 참여 제한",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EB%A7%90%EC%BD%A4-%EB%A7%90%EC%BD%A4-%ED%95%B8%EB%93%9C%ED%81%AC%EB%A6%BC-%EB%93%80%EC%98%A4%EC%84%B8%ED%8A%B8-100%EA%B0%9C-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "닥터제코리-바디컨투어링-바디로션",
    "title": "바디컨투어링 바디로션",
    "host": "닥터제코리",
@@ -23487,6 +23274,33 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-11",
     "ref": "https://freeticket.co.kr/deal/%EB%8B%A5%ED%84%B0%EC%A0%9C%EC%BD%94%EB%A6%AC-%EB%B0%94%EB%94%94%EC%BB%A8%ED%88%AC%EC%96%B4%EB%A7%81-%EB%B0%94%EB%94%94%EB%A1%9C%EC%85%98-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "로도덴드론-셀인-배달의민족-모바일-상품권-1만원권",
+   "title": "배달의민족 모바일 상품권 1만원권",
+   "host": "로도덴드론 셀인",
+   "prizeTag": "배달의민족 모바일 상품권 1만원권",
+   "prizes": [
+    "배달의민족 모바일 상품권 1만원권"
+   ],
+   "prizeCategory": "외식·치킨",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzNPyBvXnm",
+   "deadline": "2026-12-18T00:00:00+09:00",
+   "deadlineLabel": "12.18(금)",
+   "announceLabel": "12월 22일 발표",
+   "winners": 10,
+   "minutes": 3,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 공식 계정 팔로우 → 게시물 좋아요 후 댓글로 정답 번호 남기기",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EB%A1%9C%EB%8F%84%EB%8D%B4%EB%93%9C%EB%A1%A0-%EC%85%80%EC%9D%B8-%EB%B0%B0%EB%8B%AC%EC%9D%98%EB%AF%BC%EC%A1%B1-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%83%81%ED%92%88%EA%B6%8C-1%EB%A7%8C%EC%9B%90%EA%B6%8C-202612/"
    },
    "verification": "aggregator"
   },
@@ -23600,6 +23414,33 @@
    "verification": "aggregator"
   },
   {
+   "id": "안산소식-ansannews-영화-관람권-2매",
+   "title": "영화 관람권 2매",
+   "host": "안산소식(ansannews)",
+   "prizeTag": "영화 관람권 2매",
+   "prizes": [
+    "영화 관람권 2매"
+   ],
+   "prizeCategory": "여행·공연",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgyyQzhEhCx",
+   "deadline": "2026-12-18T00:00:00+09:00",
+   "deadlineLabel": "12.18(금)",
+   "announceLabel": "12월 18일 댓글 및 스토리 발표",
+   "winners": 5,
+   "minutes": 10,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: ansannews 팔로우 및 게시글 좋아요 → DM으로 학교명·매점 사진·칭찬/자랑 보내기",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EC%95%88%EC%82%B0%EC%86%8C%EC%8B%9Dansannews-%EC%98%81%ED%99%94-%EA%B4%80%EB%9E%8C%EA%B6%8C-2%EB%A7%A4-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "두호코퍼레이션-두픽-올리브영-기프트카드-1만원-권",
    "title": "올리브영 기프트카드 1만원 권",
    "host": "두호코퍼레이션 (두픽)",
@@ -23650,6 +23491,34 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-11",
     "ref": "https://freeticket.co.kr/deal/%EC%9A%B0%ED%94%BC%EC%B9%98%EB%AF%B8%EC%88%A0%EA%B4%80-%ED%8A%B9%EB%B3%84%EC%A0%84-%EA%B3%B5%EC%8B%9D-%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8-%EA%B3%84%EC%A0%95-%EC%9A%B0%ED%94%BC%EC%B9%98%EB%AF%B8%EC%88%A0%EA%B4%80-%ED%8A%B9%EB%B3%84%EC%A0%84-%ED%8B%B0%EC%BC%93-2%EB%A7%A4-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "오브실-by-ovesil-원하는-뜨개실-500g-미만",
+   "title": "원하는 뜨개실 (500g 미만)",
+   "host": "오브실(by.ovesil)",
+   "prizeTag": "추첨 5명(원하는 뜨개실)",
+   "prizes": [
+    "추첨 5명(원하는 뜨개실)",
+    "선착순 10명(5,000원 쿠폰)"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzfJYbEvDB",
+   "deadline": "2026-12-18T00:00:00+09:00",
+   "deadlineLabel": "12.18(금)",
+   "announceLabel": "12월 18일 오후 2시 개별 DM 발표",
+   "winners": 15,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: by.ovesil 팔로우 및 게시물 좋아요 → 본 게시물 리그램 (스토리 공유 시 우대) → 댓글로 참여 완료 남기기 · 대상: 전체 공개 계정만 참여 가능 (비공개 계정 제한)",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EC%98%A4%EB%B8%8C%EC%8B%A4byovesil-%EC%9B%90%ED%95%98%EB%8A%94-%EB%9C%A8%EA%B0%9C%EC%8B%A4-500g-%EB%AF%B8%EB%A7%8C-202612/"
    },
    "verification": "aggregator"
   },
@@ -26058,6 +25927,60 @@
    "verification": "aggregator"
   },
   {
+   "id": "한국금융연구원-네이버페이-10-000원",
+   "title": "네이버페이 10,000원",
+   "host": "한국금융연구원",
+   "prizeTag": "네이버페이 10,000원",
+   "prizes": [
+    "네이버페이 10,000원"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzlLRmkuG8",
+   "deadline": "2026-12-19T00:00:00+09:00",
+   "deadlineLabel": "12.19(토)",
+   "announceLabel": "12월 22일 당첨자 개별 연락",
+   "winners": 30,
+   "minutes": 10,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: KIF 유튜브 채널 구독 및 알림설정 → 이벤트 영상 시청 후 퀴즈 3문제 풀기 → 구글 폼에 정답과 연락처 작성",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EA%B8%88%EC%9C%B5%EC%97%B0%EA%B5%AC%EC%9B%90-%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-10000%EC%9B%90-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "망고lab-네이버페이-5-000원-30명",
+   "title": "네이버페이 5,000원 (30명)",
+   "host": "망고LAB",
+   "prizeTag": "네이버페이 5,000원 (30명)",
+   "prizes": [
+    "네이버페이 5,000원 (30명)"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgy5nUVD06W",
+   "deadline": "2026-12-19T00:00:00+09:00",
+   "deadlineLabel": "12.19(토)",
+   "announceLabel": "12월 25일 설문지 기재 번호로 발송",
+   "winners": 30,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: mangostarkorealab 팔로우 → 프로필 링크에서 설문 참여 (약 5분) → 게시물에 '응모 완료' 댓글",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EB%A7%9D%EA%B3%A0lab-%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-5000%EC%9B%90-30%EB%AA%85-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "ppuppu-zip-다꾸템-마테-키스컷-메모지-등-소분-세트",
    "title": "다꾸템(마테, 키스컷, 메모지 등) 소분 세트",
    "host": "@ppuppu_zip",
@@ -26191,6 +26114,33 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-11",
     "ref": "https://freeticket.co.kr/deal/%EB%A7%A4%EC%9D%BC%ED%81%AC%EB%A6%B0-%EB%A7%88%EB%AF%B8%EC%BC%80%EC%96%B4-%ED%8E%9C%ED%83%80%ED%94%84%EB%9D%BC%EC%9E%84-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "제이비제이-jbj-koreaofficial-메종드-세탁바구니",
+   "title": "메종드 세탁바구니",
+   "host": "제이비제이 (jbj_koreaofficial)",
+   "prizeTag": "메종드 세탁바구니",
+   "prizes": [
+    "메종드 세탁바구니"
+   ],
+   "prizeCategory": "식품·생활",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzWmRGES5Y",
+   "deadline": "2026-12-19T00:00:00+09:00",
+   "deadlineLabel": "12.19(토)",
+   "announceLabel": "공식 계정에서 개별 DM 안내",
+   "winners": 3,
+   "minutes": 3,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: jbj_koreaofficial 팔로우 및 게시물 좋아요 → 받고 싶은 제품을 이유와 함께 댓글로 남기기 → 친구 태그 및 스토리 공유 시 당첨 확률 UP",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EC%A0%9C%EC%9D%B4%EB%B9%84%EC%A0%9C%EC%9D%B4-jbj_koreaofficial-%EB%A9%94%EC%A2%85%EB%93%9C-%EC%84%B8%ED%83%81%EB%B0%94%EA%B5%AC%EB%8B%88-202612/"
    },
    "verification": "aggregator"
   },
@@ -26362,6 +26312,89 @@
    "verification": "aggregator"
   },
   {
+   "id": "엘레나러브-엘레나러브-snowy-love-폰케이스",
+   "title": "엘레나러브 Snowy Love 폰케이스",
+   "host": "엘레나러브",
+   "prizeTag": "엘레나러브 Snowy Love 폰케이스",
+   "prizes": [
+    "엘레나러브 Snowy Love 폰케이스"
+   ],
+   "prizeCategory": "전자기기",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzbrmVKDMd",
+   "deadline": "2026-12-19T00:00:00+09:00",
+   "deadlineLabel": "12.19(토)",
+   "announceLabel": "12월 18일 오후 7시 발표",
+   "winners": 10,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 민심마켓 앱 설치 후 가입 → 돈버는예측 탭에서 초성 퀴즈 응모",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EC%97%98%EB%A0%88%EB%82%98%EB%9F%AC%EB%B8%8C-%EC%97%98%EB%A0%88%EB%82%98%EB%9F%AC%EB%B8%8C-snowy-love-%ED%8F%B0%EC%BC%80%EC%9D%B4%EC%8A%A4-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "농협양곡-여주쌀-진상미-크리스마스-에디션-10kg",
+   "title": "여주쌀 진상미 크리스마스 에디션 10kg",
+   "host": "농협양곡",
+   "prizeTag": "여주쌀 진상미 크리스마스 에디션 10kg",
+   "prizes": [
+    "여주쌀 진상미 크리스마스 에디션 10kg"
+   ],
+   "prizeCategory": "식품·생활",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzRH3dkh1V",
+   "deadline": "2026-12-19T00:00:00+09:00",
+   "deadlineLabel": "12.19(토)",
+   "announceLabel": "12월 21일 개별 DM 발표",
+   "winners": 3,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 농협양곡 인스타그램 팔로우 및 좋아요 → 스마트스토어 알림받기 후 정답 번호 댓글 · 대상: 팔로우 유지 필수, 팔로우 취소 시 당첨 취소",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EB%86%8D%ED%98%91%EC%96%91%EA%B3%A1-%EC%97%AC%EC%A3%BC%EC%8C%80-%EC%A7%84%EC%83%81%EB%AF%B8-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%97%90%EB%94%94%EC%85%98-10kg-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "nulbo-zip-올리브영-기프트카드-1만원권-등",
+   "title": "올리브영 기프트카드 1만원권 등",
+   "host": "@nulbo.zip",
+   "prizeTag": "올리브영 기프트카드 1만원권 3명",
+   "prizes": [
+    "올리브영 기프트카드 1만원권 3명",
+    "쿨톤 박스 1명",
+    "웜톤 박스 1명"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/reel/Dgz8dTbumHM",
+   "deadline": "2026-12-19T00:00:00+09:00",
+   "deadlineLabel": "12.19(토)",
+   "announceLabel": "12월 19일 스토리 공지",
+   "winners": 5,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: nulbo.zip 팔로우 및 게시물 좋아요 → 본 게시물 리포스트 후 댓글로 쿨톤/웜톤 선택",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/nulbozip-%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81-%EA%B8%B0%ED%94%84%ED%8A%B8%EC%B9%B4%EB%93%9C-1%EB%A7%8C%EC%9B%90%EA%B6%8C-%EB%93%B1-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "대한-산해진미-제주-타이벡-프리미엄-감귤-3kg",
    "title": "제주 타이벡 프리미엄 감귤 3kg",
    "host": "대한 산해진미",
@@ -26495,6 +26528,33 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-11",
     "ref": "https://freeticket.co.kr/deal/%ED%95%B4%EB%82%A8%EA%B5%B0%EC%9D%98%ED%9A%8C-%EC%BB%A4%ED%94%BC-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "경기도마을공동체지원센터-커피쿠폰-선착순-250명",
+   "title": "커피쿠폰 (선착순 250명)",
+   "host": "경기도마을공동체지원센터",
+   "prizeTag": "커피쿠폰 (선착순 250명)",
+   "prizes": [
+    "커피쿠폰 (선착순 250명)"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgy3t-UD1Bc",
+   "deadline": "2026-12-19T00:00:00+09:00",
+   "deadlineLabel": "12.19(토)",
+   "announceLabel": "",
+   "winners": 250,
+   "minutes": 5,
+   "login": true,
+   "highlight": "선착",
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: QR코드 스캔 → 만족도 설문 응답",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EA%B2%BD%EA%B8%B0%EB%8F%84%EB%A7%88%EC%9D%84%EA%B3%B5%EB%8F%99%EC%B2%B4%EC%A7%80%EC%9B%90%EC%84%BC%ED%84%B0-%EC%BB%A4%ED%94%BC%EC%BF%A0%ED%8F%B0-%EC%84%A0%EC%B0%A9%EC%88%9C-250%EB%AA%85-202612/"
    },
    "verification": "aggregator"
   },
@@ -26823,6 +26883,33 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-12",
     "ref": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EA%B3%A0%EC%9A%A9%EC%A0%95%EB%B3%B4%EC%9B%90-%EC%9E%84%EA%B8%88%EC%A7%81%EC%97%85%ED%8F%AC%ED%84%B8-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%9B%8C%EC%B9%98-9-%EB%93%B1-%EA%B2%BD%ED%92%88-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "modern-ment-모던먼트-성별공개-풍선",
+   "title": "모던먼트 성별공개 풍선",
+   "host": "@modern.ment",
+   "prizeTag": "모던먼트 성별공개 풍선",
+   "prizes": [
+    "모던먼트 성별공개 풍선"
+   ],
+   "prizeCategory": "기타",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzrcndHJXv",
+   "deadline": "2026-12-20T00:00:00+09:00",
+   "deadlineLabel": "12.20(일)",
+   "announceLabel": "12월 19일 게시물 댓글 및 DM 발표",
+   "winners": 3,
+   "minutes": 3,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: modern.ment 팔로우 및 게시물 좋아요 → 댓글로 01/02/03 중 선택 후 친구 태그 · 대상: 비공개 계정 참여 불가",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/modernment-%EB%AA%A8%EB%8D%98%EB%A8%BC%ED%8A%B8-%EC%84%B1%EB%B3%84%EA%B3%B5%EA%B0%9C-%ED%92%8D%EC%84%A0-202612/"
    },
    "verification": "aggregator"
   },
@@ -30177,6 +30264,61 @@
    "verification": "aggregator"
   },
   {
+   "id": "맑은하루-5천-원-상당-커피-기프티콘",
+   "title": "5천 원 상당 커피 기프티콘",
+   "host": "맑은하루",
+   "prizeTag": "5천 원 상당 커피 기프티콘",
+   "prizes": [
+    "5천 원 상당 커피 기프티콘"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzWjJZE5xR",
+   "deadline": "2026-12-21T00:00:00+09:00",
+   "deadlineLabel": "12.21(월)",
+   "announceLabel": "12월 22일 당첨자 개별 DM 발표",
+   "winners": 10,
+   "minutes": 3,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: malgeun.kr 계정 팔로우 → 게시물에 에어컨 질문 댓글 남기기",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EB%A7%91%EC%9D%80%ED%95%98%EB%A3%A8-5%EC%B2%9C-%EC%9B%90-%EC%83%81%EB%8B%B9-%EC%BB%A4%ED%94%BC-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "새만금개발공사-bbq-황금올리브치킨-콜라-세트-등-경품",
+   "title": "BBQ 황금올리브치킨+콜라 세트 등 경품",
+   "host": "새만금개발공사",
+   "prizeTag": "BBQ 황금올리브치킨+콜라 세트 5명",
+   "prizes": [
+    "BBQ 황금올리브치킨+콜라 세트 5명",
+    "컴포즈커피 아메리카노 모바일 상품권 40명"
+   ],
+   "prizeCategory": "외식·치킨",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgy7XMmk3Lq",
+   "deadline": "2026-12-21T00:00:00+09:00",
+   "deadlineLabel": "12.21(월)",
+   "announceLabel": "12월 23일 발표",
+   "winners": 45,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 인스타그램 등 채널 중 선택해 팔로우 → 선택 채널 게시글 좋아요 및 친구 소환 → 네이버 폼에서 설문조사 참여",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EC%83%88%EB%A7%8C%EA%B8%88%EA%B0%9C%EB%B0%9C%EA%B3%B5%EC%82%AC-bbq-%ED%99%A9%EA%B8%88%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%B9%98%ED%82%A8%EC%BD%9C%EB%9D%BC-%EC%84%B8%ED%8A%B8-%EB%93%B1-%EA%B2%BD%ED%92%88-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "해양환경공단-cu-모바일-상품권-5-000원권",
    "title": "CU 모바일 상품권 5,000원권",
    "host": "해양환경공단",
@@ -30612,6 +30754,33 @@
    "verification": "aggregator"
   },
   {
+   "id": "전주시에너지센터-소정의-인센티브",
+   "title": "소정의 인센티브",
+   "host": "전주시에너지센터",
+   "prizeTag": "소정의 인센티브",
+   "prizes": [
+    "소정의 인센티브"
+   ],
+   "prizeCategory": "기타",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzVcBFgVQ0",
+   "deadline": "2026-12-21T00:00:00+09:00",
+   "deadlineLabel": "12.21(월)",
+   "announceLabel": "",
+   "winners": 10,
+   "minutes": 10,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 카드뉴스 마지막 페이지 QR 또는 프로필 링크 접속 → 구글폼 퀴즈에 응답 제출 · 대상: 1인 1회만 참여 가능, 중복 참여는 무효",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EC%A0%84%EC%A3%BC%EC%8B%9C%EC%97%90%EB%84%88%EC%A7%80%EC%84%BC%ED%84%B0-%EC%86%8C%EC%A0%95%EC%9D%98-%EC%9D%B8%EC%84%BC%ED%8B%B0%EB%B8%8C-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "artois-official-아르투아-바디로션",
    "title": "아르투아 바디로션",
    "host": "@artois_official",
@@ -30805,6 +30974,87 @@
    "verification": "aggregator"
   },
   {
+   "id": "한국전기연구원-keri-이디야-아메리카노-모바일쿠폰",
+   "title": "이디야 아메리카노 모바일쿠폰",
+   "host": "한국전기연구원(KERI)",
+   "prizeTag": "이디야 아메리카노 모바일쿠폰",
+   "prizes": [
+    "이디야 아메리카노 모바일쿠폰"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzP-IzDfix",
+   "deadline": "2026-12-21T00:00:00+09:00",
+   "deadlineLabel": "12.21(월)",
+   "announceLabel": "12월 28일 발표",
+   "winners": 20,
+   "minutes": 10,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 유튜브 채널 구독 후 영상 좋아요·1분 이상 시청 → 카카오톡 등에 영상 링크 전송 후 인증샷 캡처 → 네이버폼 제출 및 게시물에 참여완료 댓글",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EC%A0%84%EA%B8%B0%EC%97%B0%EA%B5%AC%EC%9B%90keri-%EC%9D%B4%EB%94%94%EC%95%BC-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EB%85%B8-%EB%AA%A8%EB%B0%94%EC%9D%BC%EC%BF%A0%ED%8F%B0-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "새만금개발공사-이디야커피-아이스-아메리카노",
+   "title": "이디야커피 아이스 아메리카노",
+   "host": "새만금개발공사",
+   "prizeTag": "이디야커피 아이스 아메리카노",
+   "prizes": [
+    "이디야커피 아이스 아메리카노"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgyf8AmE51E",
+   "deadline": "2026-12-21T00:00:00+09:00",
+   "deadlineLabel": "12.21(월)",
+   "announceLabel": "12월 23일 발표",
+   "winners": 60,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 인스타 등 채널 팔로우 → 게시글 좋아요 및 친구 소환 → 네이버 폼 설문조사 참여 · 대상: 참여 방법을 모두 준수한 참여자, 동일인·동일 연락처 중복당첨 불가",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EC%83%88%EB%A7%8C%EA%B8%88%EA%B0%9C%EB%B0%9C%EA%B3%B5%EC%82%AC-%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC-%EC%95%84%EC%9D%B4%EC%8A%A4-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EB%85%B8-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "골프먼슬리코리아-이와이-자매-친필-사인-모자",
+   "title": "이와이 자매 친필 사인 모자",
+   "host": "골프먼슬리코리아",
+   "prizeTag": "이와이 자매 친필 사인 모자",
+   "prizes": [
+    "이와이 자매 친필 사인 모자"
+   ],
+   "prizeCategory": "뷰티·패션",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzYVowSv_5",
+   "deadline": "2026-12-21T00:00:00+09:00",
+   "deadlineLabel": "12.21(월)",
+   "announceLabel": "12월 21일 개별 DM 발표",
+   "winners": 5,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 골프먼슬리코리아 인스타그램 팔로우 → 게시물 속 퀴즈 확인 후 정답 댓글 작성",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EA%B3%A8%ED%94%84%EB%A8%BC%EC%8A%AC%EB%A6%AC%EC%BD%94%EB%A6%AC%EC%95%84-%EC%9D%B4%EC%99%80%EC%9D%B4-%EC%9E%90%EB%A7%A4-%EC%B9%9C%ED%95%84-%EC%82%AC%EC%9D%B8-%EB%AA%A8%EC%9E%90-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "메이웨이-주꾸미돌짜장",
    "title": "주꾸미돌짜장",
    "host": "메이웨이",
@@ -30887,6 +31137,33 @@
    "verification": "aggregator"
   },
   {
+   "id": "광주교통공사-커피-모바일-쿠폰-40명",
+   "title": "커피 모바일 쿠폰 40명",
+   "host": "광주교통공사",
+   "prizeTag": "커피 모바일 쿠폰 40명",
+   "prizes": [
+    "커피 모바일 쿠폰 40명"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzFmOPKdYA",
+   "deadline": "2026-12-21T00:00:00+09:00",
+   "deadlineLabel": "12.21(월)",
+   "announceLabel": "",
+   "winners": 40,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 광주교통공사 홈페이지 설문조사 게시판에서 설문 참여 → 게시물 좋아요와 친구 태그 또는 공유 · 대상: 시민 누구나",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EA%B4%91%EC%A3%BC%EA%B5%90%ED%86%B5%EA%B3%B5%EC%82%AC-%EC%BB%A4%ED%94%BC-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%BF%A0%ED%8F%B0-40%EB%AA%85-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "허그파파-커피-쿠폰",
    "title": "커피 쿠폰",
    "host": "허그파파",
@@ -30910,6 +31187,33 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-12",
     "ref": "https://freeticket.co.kr/deal/%ED%97%88%EA%B7%B8%ED%8C%8C%ED%8C%8C-%EC%BB%A4%ED%94%BC-%EC%BF%A0%ED%8F%B0-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "이어존-커피-쿠폰",
+   "title": "커피 쿠폰",
+   "host": "이어존",
+   "prizeTag": "커피 쿠폰",
+   "prizes": [
+    "커피 쿠폰"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/reel/DgzS7C0ifqy",
+   "deadline": "2026-12-21T00:00:00+09:00",
+   "deadlineLabel": "12.21(월)",
+   "announceLabel": "12월 21일 개별 DM 발표",
+   "winners": 5,
+   "minutes": 3,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: earzone_official 팔로우 → 릴스 게시물 좋아요 후 댓글로 지원합니다 남기기 · 대상: 비공개 계정은 참여 및 당첨 확인이 어려울 수 있음. 당첨 발표 전 팔로우 취소 시 당첨 취소",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EC%9D%B4%EC%96%B4%EC%A1%B4-%EC%BB%A4%ED%94%BC-%EC%BF%A0%ED%8F%B0-202612/"
    },
    "verification": "aggregator"
   },
@@ -32076,6 +32380,34 @@
    "verification": "aggregator"
   },
   {
+   "id": "모이몰른-모이몰른-선물-세트-a-또는-b",
+   "title": "모이몰른 선물 세트(A 또는 B)",
+   "host": "모이몰른",
+   "prizeTag": "선물 세트 6만원 상당",
+   "prizes": [
+    "선물 세트 6만원 상당",
+    "A(노노바바디수트) 또는 B(루아바디수트) 중 택 1"
+   ],
+   "prizeCategory": "뷰티·패션",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzU3kNE-Uz",
+   "deadline": "2026-12-22T00:00:00+09:00",
+   "deadlineLabel": "12.22(화)",
+   "announceLabel": "12월 22일 스토리 공지",
+   "winners": 30,
+   "minutes": 3,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: moimoln 인스타그램 계정 팔로우 → 댓글로 누구에게 + 원하는 세트(A or B) 남기기",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EB%AA%A8%EC%9D%B4%EB%AA%B0%EB%A5%B8-%EB%AA%A8%EC%9D%B4%EB%AA%B0%EB%A5%B8-%EC%84%A0%EB%AC%BC-%EC%84%B8%ED%8A%B8a-%EB%98%90%EB%8A%94-b-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "스쿱마켓-미니-향수-비즈-팔찌",
    "title": "미니 향수 + 비즈 팔찌",
    "host": "스쿱마켓",
@@ -32126,6 +32458,33 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-11",
     "ref": "https://freeticket.co.kr/deal/%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD-%EC%83%9D%EB%94%B8%EA%B8%B0-%ED%94%84%EB%A0%88%EC%A7%80%EC%97%90-%EC%BC%80%EC%9D%B4%ED%81%AC-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "자유기업원-아메리카노-기프티콘",
+   "title": "아메리카노 기프티콘",
+   "host": "자유기업원",
+   "prizeTag": "아메리카노 기프티콘",
+   "prizes": [
+    "아메리카노 기프티콘"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgy2cANNzfv",
+   "deadline": "2026-12-22T00:00:00+09:00",
+   "deadlineLabel": "12.22(화)",
+   "announceLabel": "12월 24일 스토리 및 개별 DM 발표",
+   "winners": 15,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 자유기업원 계정 팔로우 및 게시글 좋아요 → 댓글에 정답 남기기 (친구 태그 시 당첨 확률 2배)",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EC%9E%90%EC%9C%A0%EA%B8%B0%EC%97%85%EC%9B%90-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EB%85%B8-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-202612/"
    },
    "verification": "aggregator"
   },
@@ -34112,6 +34471,33 @@
    "verification": "aggregator"
   },
   {
+   "id": "퍼핑-pupping-퍼핑-원하는-제품",
+   "title": "퍼핑 원하는 제품",
+   "host": "퍼핑(_pupping)",
+   "prizeTag": "퍼핑 원하는 제품",
+   "prizes": [
+    "퍼핑 원하는 제품"
+   ],
+   "prizeCategory": "굿즈·문화",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgysr6khsac",
+   "deadline": "2026-12-24T00:00:00+09:00",
+   "deadlineLabel": "12.24(목)",
+   "announceLabel": "12월 24일 발표",
+   "winners": 3,
+   "minutes": 3,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 퍼핑 계정 팔로우 및 게시물 좋아요 → 댓글에 받고 싶은 퍼핑 제품명 남기기",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%ED%8D%BC%ED%95%91_pupping-%ED%8D%BC%ED%95%91-%EC%9B%90%ED%95%98%EB%8A%94-%EC%A0%9C%ED%92%88-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
    "id": "busan-hide-picture-2026",
    "title": "부산시보 12월호 숨은그림 찾기 이벤트",
    "host": "부산광역시",
@@ -34351,6 +34737,60 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-12",
     "ref": "https://freeticket.co.kr/deal/%ED%95%9C%EC%84%B1%EC%BB%B4%ED%93%A8%ED%84%B0officialhansung-devkey_asmr-tfg-cloud-max-cf-%ED%82%A4%EB%B3%B4%EB%93%9C-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "경륜경정-국민체육진흥공단-네이버페이-포인트-5-000원권",
+   "title": "네이버페이 포인트 5,000원권",
+   "host": "경륜경정 (국민체육진흥공단)",
+   "prizeTag": "네이버페이 포인트 5,000원권",
+   "prizes": [
+    "네이버페이 포인트 5,000원권"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgypTh7GwTO",
+   "deadline": "2026-12-25T00:00:00+09:00",
+   "deadlineLabel": "12.25(금)",
+   "announceLabel": "12월 30일 경륜경정 공식 SNS 게시물에서 발표",
+   "winners": 200,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 경륜경정 공식 SNS 이벤트 게시물 확인 및 구독 → 프로필 링크의 설문조사 참여 후 응답 제출 · 대상: 1인 1회 참여, 개인정보 수집·이용 동의 필요",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EA%B2%BD%EB%A5%9C%EA%B2%BD%EC%A0%95-%EA%B5%AD%EB%AF%BC%EC%B2%B4%EC%9C%A1%EC%A7%84%ED%9D%A5%EA%B3%B5%EB%8B%A8-%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-%ED%8F%AC%EC%9D%B8%ED%8A%B8-5000%EC%9B%90%EA%B6%8C-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "올데이-미니어처-allday-miniature-미니어처-양식-3종-세트",
+   "title": "미니어처 양식 3종 세트",
+   "host": "올데이 미니어처 (allday_miniature)",
+   "prizeTag": "미니어처 양식 3종 세트",
+   "prizes": [
+    "미니어처 양식 3종 세트"
+   ],
+   "prizeCategory": "식품·생활",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DgyY9Gkz7oh",
+   "deadline": "2026-12-25T00:00:00+09:00",
+   "deadlineLabel": "12.25(금)",
+   "announceLabel": "12월 25일 개별 DM 발표",
+   "winners": 5,
+   "minutes": 3,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: allday_miniature 팔로우 → 이벤트 게시물 좋아요 후 댓글에 '올데이' 삼행시 남기기",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EC%98%AC%EB%8D%B0%EC%9D%B4-%EB%AF%B8%EB%8B%88%EC%96%B4%EC%B2%98-allday_miniature-%EB%AF%B8%EB%8B%88%EC%96%B4%EC%B2%98-%EC%96%91%EC%8B%9D-3%EC%A2%85-%EC%84%B8%ED%8A%B8-202612/"
    },
    "verification": "aggregator"
   },
@@ -35193,6 +35633,34 @@
     "label": "집계: 프리티켓",
     "checkedAt": "2026-12-12",
     "ref": "https://freeticket.co.kr/deal/%EB%9D%BC%EB%AF%B8%EB%9D%BC%EB%AF%B8-ramirami_official-%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84-%ED%96%84%EB%B2%84%EA%B1%B0-%EC%84%B8%ED%8A%B8-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-202612/"
+   },
+   "verification": "aggregator"
+  },
+  {
+   "id": "대구북부소방서-일구-인형-키링-3d-키링",
+   "title": "일구 인형 키링·3D 키링",
+   "host": "대구북부소방서",
+   "prizeTag": "1등 일구 인형 키링 10명",
+   "prizes": [
+    "1등 일구 인형 키링 10명",
+    "2등 일구 3D 키링 20명"
+   ],
+   "prizeCategory": "굿즈·문화",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgy6F2-iNkD",
+   "deadline": "2026-12-26T00:00:00+09:00",
+   "deadlineLabel": "12.26(토)",
+   "announceLabel": "12월 28일 개별 연락 발표",
+   "winners": 30,
+   "minutes": 5,
+   "login": true,
+   "highlight": null,
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 119안심콜 가입 완료 화면 캡처 → QR코드 또는 링크로 네이버 폼 접속 → 가입 인증자료와 응모 정보 제출 · 대상: 대구북부소방서 대면 홍보로 119안심콜 가입을 완료한 시민, 이전 가입 참여자도 가능, 1인 1회",
+   "source": {
+    "label": "집계: 프리티켓",
+    "checkedAt": "2026-12-13",
+    "ref": "https://freeticket.co.kr/deal/%EB%8C%80%EA%B5%AC%EB%B6%81%EB%B6%80%EC%86%8C%EB%B0%A9%EC%84%9C-%EC%9D%BC%EA%B5%AC-%EC%9D%B8%ED%98%95-%ED%82%A4%EB%A7%813d-%ED%82%A4%EB%A7%81-202612/"
    },
    "verification": "aggregator"
   },
