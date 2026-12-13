@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-14T08:12:09+09:00",
+ "updatedAt": "2026-12-14T08:17:59+09:00",
  "referenceDate": "2026-12-14",
- "notice": "12월 14일 기준입니다. 주최 측 원문 페이지·공식 SNS를 직접 열어 확인한 이벤트(원문 확인 67건)와, 집계 사이트(프리티켓·이벤트 나라·쌀먹냥·딸깍) 목록에서 확인한 이벤트(집계 기준)를 카드에 구분해 표시합니다. 집계 기준 카드는 경품·마감이 집계 사이트 표기 그대로이니 응모 전 원문에서 다시 확인하세요.",
+ "notice": "12월 14일 기준입니다. 주최 측 원문 페이지·공식 SNS를 직접 열어 확인한 이벤트(원문 확인 74건)와, 집계 사이트(프리티켓·이벤트 나라·쌀먹냥·딸깍) 목록에서 확인한 이벤트(집계 기준)를 카드에 구분해 표시합니다. 집계 기준 카드는 경품·마감이 집계 사이트 표기 그대로이니 응모 전 원문에서 다시 확인하세요.",
  "events": [
   {
    "id": "뷰앤디-빵고미-댓글",
@@ -49,13 +49,26 @@
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 네이버 폼에서 콘텐츠 투표 → 성명·휴대전화 번호·SNS 채널명과 아이디 또는 이메일 입력 → 개인정보 수집·이용 동의 후 폼 제출",
+   "notes": "주최자 공지와 마감·경품·대상을 대조했습니다(같은 행사·회차로 확인되어 한 건으로 묶음). 집계 표기 마감 시각 23:30은(는) 공지에 없어 날짜로만 표시합니다.",
    "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-6730edc5dca685aac0ee/"
+    "discovery": "딸깍",
+    "label": "괴산군",
+    "ref": "https://blog.naver.com/goesan-gun/224508253070",
+    "checkedAt": "2026-12-14"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "aliases": [
+    "goesan-best-content-vote-2612"
+   ],
+   "officialUrl": "https://blog.naver.com/goesan-gun/224508253070",
+   "formUrl": "https://form.naver.com/response/LHr6TKmacam",
+   "deadlinePrecision": "date",
+   "firstSeenAt": "2026-12-11",
+   "eligibility": "누구나",
+   "joinTags": [
+    "설문",
+    "로그인 없이"
+   ]
   },
   {
    "id": "반려라이프-1-000-팔로워-팔로우-이벤트",
@@ -688,22 +701,36 @@
    ],
    "prizeCategory": "외식·치킨",
    "joinType": "설문",
-   "channel": "모두의 광장(소통24)",
-   "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=400fb39a8524488a83aa2ad32c2672dd",
+   "channel": "네이버 폼",
+   "url": "https://form.naver.com/response/32V4aoW4jX8",
    "deadline": "2026-12-14T23:59:00+09:00",
    "deadlineLabel": "12.14(월)",
    "announceLabel": "12월 중 개별 발송",
    "winners": 50,
    "minutes": 3,
-   "login": true,
+   "login": false,
    "highlight": "3분·50명",
-   "notes": "모두의 광장 로그인 후 참여. 12.14(월)까지 응답하면 추첨으로 배달의민족 상품권 1만원권 50명. 경품은 12월 중 당첨자에게 개별 발송.",
+   "notes": "주최자 공지와 마감·경품·대상을 대조해 한 건으로 묶었습니다. 응모 폼은 로그인 없이 제출, 공식 설문 페이지 경로의 로그인 여부는 미확인.",
    "source": {
-    "label": "기관 설문 페이지",
-    "checkedAt": "2026-12-11",
-    "ref": "modu.go.kr 설문 상세 (참여기간 2026.12.8~12.14, 50명 배달의민족 1만원권 확인)"
+    "discovery": "딸깍",
+    "label": "한국장애인개발원",
+    "ref": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=400fb39a8524488a83aa2ad32c2672dd",
+    "checkedAt": "2026-12-14"
    },
-   "verification": "original"
+   "verification": "original",
+   "aliases": [
+    "koddi-awareness-survey-2612"
+   ],
+   "officialUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=400fb39a8524488a83aa2ad32c2672dd",
+   "formUrl": "https://form.naver.com/response/32V4aoW4jX8",
+   "deadlinePrecision": "date",
+   "firstSeenAt": "2026-12-11",
+   "eligibility": "경품 응모는 14세 이상",
+   "joinTags": [
+    "설문",
+    "로그인 없이"
+   ],
+   "announceMethod": "경품 개별 발송"
   },
   {
    "id": "한국교통안전공단-2026년-화물차-최고속도제한-스티커-대국민-인식도-조사",
@@ -1074,18 +1101,32 @@
    "url": "https://form.naver.com/response/Cdtyap5QwEM",
    "deadline": "2026-12-14T23:59:00+09:00",
    "deadlineLabel": "12.14(월)",
-   "announceLabel": "",
+   "announceLabel": "소식지 다음 호 게재, 개별 연락",
    "winners": 2,
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 348호에 소개된 도서 5권 선택 후 네이버폼으로 정답·이름·휴대전화번호 제출",
+   "notes": "주최자 공지와 마감·경품·대상을 대조했습니다(같은 행사·회차로 확인되어 한 건으로 묶음).",
    "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-12",
-    "ref": "https://eventnara.co.kr/events/evt-0b5a245bd5282af76776/"
+    "discovery": "딸깍",
+    "label": "국립중앙도서관",
+    "ref": "https://blog.naver.com/dibrary1004/224493580563",
+    "checkedAt": "2026-12-14"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "aliases": [
+    "nlk-today-library-quiz-2612"
+   ],
+   "officialUrl": "https://blog.naver.com/dibrary1004/224493580563",
+   "formUrl": "https://form.naver.com/response/Cdtyap5QwEM",
+   "deadlinePrecision": "date",
+   "firstSeenAt": "2026-12-11",
+   "eligibility": "누구나",
+   "joinTags": [
+    "퀴즈·투표",
+    "로그인 없이"
+   ],
+   "announceMethod": "소식지 다음 호 게재, 개별 연락"
   },
   {
    "id": "이브레드-가짜-붕어빵-찾기",
@@ -2706,44 +2747,6 @@
     "ref": "https://eventnara.co.kr/events/evt-8f08ba711a6bf0d98ce4/"
    },
    "verification": "aggregator"
-  },
-  {
-   "id": "koddi-awareness-survey-2612",
-   "title": "인지도 설문조사 이벤트",
-   "host": "한국장애인개발원",
-   "prizeTag": "배달의민족 상품권 1만원권",
-   "prizes": [
-    "배달의민족 상품권 1만원권"
-   ],
-   "prizeCategory": "외식·치킨",
-   "joinType": "설문",
-   "channel": "네이버 폼",
-   "url": "https://form.naver.com/response/32V4aoW4jX8",
-   "formUrl": "https://form.naver.com/response/32V4aoW4jX8",
-   "officialUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=400fb39a8524488a83aa2ad32c2672dd",
-   "deadline": "2026-12-14T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.14(월)",
-   "announceLabel": "경품 개별 발송",
-   "announceMethod": "경품 개별 발송",
-   "winners": 50,
-   "minutes": null,
-   "login": false,
-   "eligibility": "경품 응모는 14세 이상",
-   "joinTags": [
-    "설문",
-    "로그인 없이"
-   ],
-   "highlight": null,
-   "notes": "주최자 공지(modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421)와 마감·경품·대상을 대조했습니다. 방식: 설문 응모 페이지 네이버 폼.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "한국장애인개발원",
-    "ref": "https://ddalkak.work/events/koddi-awareness-survey-2612",
-    "checkedAt": "2026-12-14"
-   },
-   "firstSeenAt": "2026-12-14",
-   "verification": "original"
   },
   {
    "id": "인천관광공사-인천투어-best-content-awards-투표",
@@ -4933,8 +4936,9 @@
    "deadline": "2026-12-15T23:30:00+09:00",
    "deadlinePrecision": "time",
    "deadlineLabel": "12.15(화)",
-   "announceLabel": "2026.12.18(금)",
+   "announceLabel": "12.18(금)",
    "announceMethod": "2026.12.18(금)",
+   "announceAt": "2026-12-18",
    "winners": 100,
    "minutes": null,
    "login": false,
@@ -4996,10 +5000,11 @@
    "formUrl": "https://form.naver.com/response/CWlBzg7H0Lc",
    "officialUrl": "https://blog.naver.com/gimpo2010/224483688311",
    "deadline": "2026-12-15T23:30:00+09:00",
-   "deadlinePrecision": "time",
+   "deadlinePrecision": "date",
    "deadlineLabel": "12.15(화)",
    "announceLabel": "경품 개별 발송",
    "announceMethod": "경품 개별 발송",
+   "announceAt": "",
    "winners": 100,
    "minutes": null,
    "login": false,
@@ -5009,7 +5014,7 @@
     "로그인 없이"
    ],
    "highlight": null,
-   "notes": "주최자 공지(blog.naver.com/gimpo2010/224483688311)와 마감·경품·대상을 대조했습니다. 방식: 설문 응모 페이지 네이버 폼.",
+   "notes": "주최자 공지(blog.naver.com/gimpo2010/224483688311)와 마감·경품·대상을 대조했습니다. 집계 표기 마감 시각 23:30은(는) 공지에 없어 날짜로만 표시합니다. 방식: 설문 응모 페이지 네이버 폼.",
    "source": {
     "discovery": "딸깍",
     "label": "김포시",
@@ -5767,6 +5772,7 @@
    "deadlineLabel": "12.15(화)",
    "announceLabel": "",
    "announceMethod": "",
+   "announceAt": "",
    "winners": 50,
    "minutes": null,
    "login": false,
@@ -5832,6 +5838,7 @@
    "deadlineLabel": "12.15(화)",
    "announceLabel": "",
    "announceMethod": "",
+   "announceAt": "",
    "winners": 100,
    "minutes": null,
    "login": false,
@@ -6324,18 +6331,32 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
    "deadline": "2026-12-15T23:59:00+09:00",
    "deadlineLabel": "12.15(화)",
-   "announceLabel": "",
+   "announceLabel": "당첨자 개별 연락",
    "winners": 5,
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 쌀먹냥은 응모 주소와 로그인 여부를 표기합니다.",
+   "notes": "주최자 공지와 마감·경품·대상을 대조했습니다(같은 행사·회차로 확인되어 한 건으로 묶음). 집계 표기 마감 시각 17:00은(는) 공지에 없어 날짜로만 표시합니다.",
    "source": {
-    "label": "집계: 쌀먹냥",
-    "checkedAt": "2026-12-12",
-    "ref": "https://ssalmeok.net/today/"
+    "discovery": "딸깍",
+    "label": "창원문화재단",
+    "ref": "https://blog.naver.com/changwonculture/224509926664",
+    "checkedAt": "2026-12-14"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "aliases": [
+    "cwcf-webzine-quiz-2612"
+   ],
+   "officialUrl": "https://blog.naver.com/changwonculture/224509926664",
+   "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
+   "deadlinePrecision": "date",
+   "firstSeenAt": "2026-12-11",
+   "eligibility": "누구나",
+   "joinTags": [
+    "퀴즈·투표",
+    "로그인 없이"
+   ],
+   "announceMethod": "당첨자 개별 연락"
   },
   {
    "id": "창원문화재단-문화누리-12월호-오픈북-퀴즈",
@@ -9223,26 +9244,27 @@
     "모바일 기프티콘"
    ],
    "prizeCategory": "기타",
-   "joinType": "퀴즈·투표",
+   "joinType": "설문",
    "channel": "네이버 폼",
    "url": "https://form.naver.com/response/5KJcWLUo9M2",
    "formUrl": "https://form.naver.com/response/5KJcWLUo9M2",
    "officialUrl": "https://blog.naver.com/djsiseol/224512028816",
    "deadline": "2026-12-16T23:30:00+09:00",
-   "deadlinePrecision": "time",
+   "deadlinePrecision": "date",
    "deadlineLabel": "12.16(수)",
    "announceLabel": "",
    "announceMethod": "",
+   "announceAt": "",
    "winners": 40,
    "minutes": null,
    "login": false,
    "eligibility": "누구나",
    "joinTags": [
-    "퀴즈·투표",
+    "설문",
     "로그인 없이"
    ],
    "highlight": null,
-   "notes": "주최자 공지(blog.naver.com/djsiseol/224512028816)와 마감·경품·대상을 대조했습니다. 방식: 설문 응모 페이지 네이버 폼.",
+   "notes": "주최자 공지(blog.naver.com/djsiseol/224512028816)와 마감·경품·대상을 대조했습니다. 집계 표기 마감 시각 23:30은(는) 공지에 없어 날짜로만 표시합니다. 방식: 설문 응모 페이지 네이버 폼.",
    "source": {
     "discovery": "딸깍",
     "label": "대전시설관리공단",
@@ -10267,18 +10289,32 @@
    "url": "https://form.naver.com/response/1zoq55zrvGV",
    "deadline": "2026-12-16T23:59:00+09:00",
    "deadlineLabel": "12.16(수)",
-   "announceLabel": "",
+   "announceLabel": "2026.12.21(월), 개별 알림, 구청 누리집 게시",
    "winners": 300,
    "minutes": null,
-   "login": true,
+   "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 네이버폼에서 관광 설문과 퀴즈 참여",
+   "notes": "주최자 공지와 마감·경품·대상을 대조했습니다(같은 행사·회차로 확인되어 한 건으로 묶음). 집계 표기 마감 시각 23:30은(는) 공지에 없어 날짜로만 표시합니다.",
    "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-4d2e4d56164b8933d0e6/"
+    "discovery": "딸깍",
+    "label": "인천광역시 계양구",
+    "ref": "https://blog.naver.com/gyeyang_gu/224502601834",
+    "checkedAt": "2026-12-14"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "aliases": [
+    "gyeyang-tour-survey-quiz-2612"
+   ],
+   "officialUrl": "https://blog.naver.com/gyeyang_gu/224502601834",
+   "formUrl": "https://form.naver.com/response/1zoq55zrvGV",
+   "deadlinePrecision": "date",
+   "firstSeenAt": "2026-12-11",
+   "eligibility": "누구나",
+   "joinTags": [
+    "설문",
+    "로그인 없이"
+   ],
+   "announceMethod": "2026.12.21(월), 개별 알림, 구청 누리집 게시"
   },
   {
    "id": "고려대학교병원-고려대학교병원-고려대학교병원-인스타그램-kumedicine-off",
@@ -10675,8 +10711,9 @@
    "deadline": "2026-12-16T23:59:00+09:00",
    "deadlinePrecision": "date",
    "deadlineLabel": "12.16(수)",
-   "announceLabel": "2026.12.17(목), 당첨자 개별 연락",
+   "announceLabel": "12.17(목)",
    "announceMethod": "2026.12.17(목), 당첨자 개별 연락",
+   "announceAt": "2026-12-17",
    "winners": 100,
    "minutes": null,
    "login": false,
@@ -11365,13 +11402,26 @@
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 7~12월 서대문마당 독서 경험에 따라 설문 응답 → 경품 수령 정보 및 동의 확인 → 네이버 폼 제출",
+   "notes": "주최자 공지와 마감·경품·대상을 대조했습니다(같은 행사·회차로 확인되어 한 건으로 묶음). 집계 표기 마감 시각 23:30은(는) 공지에 없어 날짜로만 표시합니다.",
    "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-6ae11ad07317ed25408c/"
+    "discovery": "딸깍",
+    "label": "서대문구",
+    "ref": "https://blog.naver.com/sdmstory/224501241527",
+    "checkedAt": "2026-12-14"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "aliases": [
+    "sdm-madang-survey-2612"
+   ],
+   "officialUrl": "https://blog.naver.com/sdmstory/224501241527",
+   "formUrl": "https://form.naver.com/response/6f6gFOGSHuS",
+   "deadlinePrecision": "date",
+   "firstSeenAt": "2026-12-11",
+   "eligibility": "서대문마당 구독자",
+   "joinTags": [
+    "설문",
+    "로그인 없이"
+   ]
   },
   {
    "id": "서대문구청-서대문마당-2026년-12월호-날마다-가로세로-퀴즈",
@@ -12095,6 +12145,7 @@
    "deadlineLabel": "12.16(수)",
    "announceLabel": "",
    "announceMethod": "",
+   "announceAt": "",
    "winners": 40,
    "minutes": null,
    "login": false,
@@ -12131,8 +12182,9 @@
    "deadline": "2026-12-16T23:59:00+09:00",
    "deadlinePrecision": "date",
    "deadlineLabel": "12.16(수)",
-   "announceLabel": "2026.12.17(목)",
+   "announceLabel": "12.17(목)",
    "announceMethod": "2026.12.17(목)",
+   "announceAt": "2026-12-17",
    "winners": 20,
    "minutes": null,
    "login": false,
@@ -13850,10 +13902,11 @@
    "formUrl": "https://form.naver.com/response/Gnh9pnSDruM",
    "officialUrl": "https://blog.naver.com/pro_nps/224512382019",
    "deadline": "2026-12-17T23:30:00+09:00",
-   "deadlinePrecision": "time",
+   "deadlinePrecision": "date",
    "deadlineLabel": "12.17(목)",
    "announceLabel": "경품 개별 발송",
    "announceMethod": "경품 개별 발송",
+   "announceAt": "",
    "winners": 60,
    "minutes": null,
    "login": false,
@@ -13863,7 +13916,7 @@
     "로그인 없이"
    ],
    "highlight": null,
-   "notes": "주최자 공지(blog.naver.com/pro_nps/224512382019)와 마감·경품·대상을 대조했습니다. 방식: 퀴즈 응모 페이지 네이버 폼.",
+   "notes": "주최자 공지(blog.naver.com/pro_nps/224512382019)와 마감·경품·대상을 대조했습니다. 집계 표기 마감 시각 23:30은(는) 공지에 없어 날짜로만 표시합니다. 방식: 퀴즈 응모 페이지 네이버 폼.",
    "source": {
     "discovery": "딸깍",
     "label": "국민연금공단",
@@ -14910,7 +14963,7 @@
     "네이버페이 1만원권"
    ],
    "prizeCategory": "상품권·포인트",
-   "joinType": "퀴즈·투표",
+   "joinType": "설문",
    "channel": "네이버 폼",
    "url": "https://form.naver.com/response/Ab8mFY6c0tH",
    "formUrl": "https://form.naver.com/response/Ab8mFY6c0tH",
@@ -14920,12 +14973,13 @@
    "deadlineLabel": "12.17(목)",
    "announceLabel": "",
    "announceMethod": "",
+   "announceAt": "",
    "winners": 1,
    "minutes": null,
    "login": false,
    "eligibility": "누구나",
    "joinTags": [
-    "퀴즈·투표",
+    "설문",
     "로그인 없이"
    ],
    "highlight": null,
@@ -16117,26 +16171,27 @@
     "모바일 편의점 상품권 1만원권"
    ],
    "prizeCategory": "상품권·포인트",
-   "joinType": "퀴즈·투표",
+   "joinType": "설문",
    "channel": "네이버 폼",
    "url": "https://form.naver.com/response/AXwqcHBrOdW",
    "formUrl": "https://form.naver.com/response/AXwqcHBrOdW",
    "officialUrl": "https://blog.naver.com/yangpyeong63/224508764846",
    "deadline": "2026-12-18T23:30:00+09:00",
-   "deadlinePrecision": "time",
+   "deadlinePrecision": "date",
    "deadlineLabel": "12.18(금)",
-   "announceLabel": "2026.12.23(수)",
+   "announceLabel": "12.23(수)",
    "announceMethod": "2026.12.23(수)",
+   "announceAt": "2026-12-23",
    "winners": 200,
    "minutes": null,
    "login": false,
-   "eligibility": "누구나",
+   "eligibility": "양평군 군정홍보 콘텐츠를 접해 본 사람",
    "joinTags": [
-    "퀴즈·투표",
+    "설문",
     "로그인 없이"
    ],
    "highlight": null,
-   "notes": "주최자 공지(blog.naver.com/yangpyeong63/224508764846)와 마감·경품·대상을 대조했습니다. 방식: 설문 응모 페이지 네이버 폼.",
+   "notes": "주최자 공지(blog.naver.com/yangpyeong63/224508764846)와 마감·경품·대상을 대조했습니다. 집계 표기 마감 시각 23:30은(는) 공지에 없어 날짜로만 표시합니다. 원문 조사대상은 '양평군 군정홍보 콘텐츠를 접해본 누구나'입니다. 방식:…",
    "source": {
     "discovery": "딸깍",
     "label": "양평군",
@@ -16624,13 +16679,26 @@
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 쌀먹냥은 응모 주소와 로그인 여부를 표기합니다.",
+   "notes": "주최자 공지와 마감·경품·대상을 대조했습니다(같은 행사·회차로 확인되어 한 건으로 묶음).",
    "source": {
-    "label": "집계: 쌀먹냥",
-    "checkedAt": "2026-12-12",
-    "ref": "https://ssalmeok.net/today/"
+    "discovery": "딸깍",
+    "label": "한국원자력통제기술원",
+    "ref": "https://blog.naver.com/atomsforpeace_kinac/224491673710",
+    "checkedAt": "2026-12-14"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "aliases": [
+    "kinac-newsletter-survey-2611"
+   ],
+   "officialUrl": "https://blog.naver.com/atomsforpeace_kinac/224491673710",
+   "formUrl": "https://form.naver.com/response/8K10AYdT4q",
+   "deadlinePrecision": "date",
+   "firstSeenAt": "2026-12-11",
+   "eligibility": "KINAC 뉴스레터 독자",
+   "joinTags": [
+    "설문",
+    "로그인 없이"
+   ]
   },
   {
    "id": "국회예산정책처-2026년-예산춘추-독자-퀴즈-및-만족도-조사",
@@ -16889,18 +16957,32 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
    "deadline": "2026-12-18T23:59:00+09:00",
    "deadlineLabel": "12.18(금)",
-   "announceLabel": "",
+   "announceLabel": "당첨자 개별 안내",
    "winners": 15,
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: KOFICE NOW 뉴스레터 구독 → 12월호 인터뷰를 읽고 퀴즈와 응모 정보 제출",
+   "notes": "주최자 공지와 마감·경품·대상을 대조했습니다(같은 행사·회차로 확인되어 한 건으로 묶음).",
    "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-6c3fbd3d7619e69966ba/"
+    "discovery": "딸깍",
+    "label": "한국국제문화교류진흥원",
+    "ref": "https://blog.naver.com/kofice/224503940929",
+    "checkedAt": "2026-12-14"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "aliases": [
+    "kofice-now-december-quiz-2612"
+   ],
+   "officialUrl": "https://blog.naver.com/kofice/224503940929",
+   "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
+   "deadlinePrecision": "date",
+   "firstSeenAt": "2026-12-11",
+   "eligibility": "누구나",
+   "joinTags": [
+    "퀴즈·투표",
+    "로그인 없이"
+   ],
+   "announceMethod": "당첨자 개별 안내"
   },
   {
    "id": "한국국제문화교류진흥원-kofice-홈페이지-이용자-만족도-조사",
@@ -17425,7 +17507,7 @@
     "이디야커피 쿠폰 5,000원"
    ],
    "prizeCategory": "외식·치킨",
-   "joinType": "퀴즈·투표",
+   "joinType": "설문",
    "channel": "구글 폼",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgnOHqcOT-veL-1B1tw6vb-XzkLnS4de4duoo5fQ_9BkwTuw/viewform",
    "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdgnOHqcOT-veL-1B1tw6vb-XzkLnS4de4duoo5fQ_9BkwTuw/viewform",
@@ -17435,12 +17517,13 @@
    "deadlineLabel": "12.18(금)",
    "announceLabel": "당첨자 개별 안내",
    "announceMethod": "당첨자 개별 안내",
+   "announceAt": "",
    "winners": 30,
    "minutes": null,
    "login": false,
    "eligibility": "누구나",
    "joinTags": [
-    "퀴즈·투표",
+    "설문",
     "로그인 없이"
    ],
    "highlight": null,
@@ -19570,10 +19653,11 @@
    "formUrl": "https://form.naver.com/response/5HP56RXqhUO",
    "officialUrl": "https://blog.naver.com/nmf_korea/224502703116",
    "deadline": "2026-12-20T23:30:00+09:00",
-   "deadlinePrecision": "time",
+   "deadlinePrecision": "date",
    "deadlineLabel": "12.20(일)",
    "announceLabel": "",
    "announceMethod": "",
+   "announceAt": "",
    "winners": null,
    "minutes": null,
    "login": false,
@@ -19583,7 +19667,7 @@
     "로그인 없이"
    ],
    "highlight": null,
-   "notes": "주최자 공지(blog.naver.com/nmf_korea/224502703116)와 마감·경품·대상을 대조했습니다. 방식: 설문 응모 페이지 네이버 폼.",
+   "notes": "주최자 공지(blog.naver.com/nmf_korea/224502703116)와 마감·경품·대상을 대조했습니다. 집계 표기 마감 시각 23:30은(는) 공지에 없어 날짜로만 표시합니다. 방식: 설문 응모 페이지 네이버 폼.",
    "source": {
     "discovery": "딸깍",
     "label": "국립박물관문화재단",
@@ -19608,10 +19692,11 @@
    "formUrl": "https://form.naver.com/response/6bPFs7yGQOI",
    "officialUrl": "https://blog.naver.com/daedeokgu/224494727086",
    "deadline": "2026-12-20T23:30:00+09:00",
-   "deadlinePrecision": "time",
+   "deadlinePrecision": "date",
    "deadlineLabel": "12.20(일)",
    "announceLabel": "개별 문자",
    "announceMethod": "개별 문자",
+   "announceAt": "",
    "winners": null,
    "minutes": null,
    "login": false,
@@ -19621,7 +19706,7 @@
     "로그인 없이"
    ],
    "highlight": null,
-   "notes": "주최자 공지(blog.naver.com/daedeokgu/224494727086)와 마감·경품·대상을 대조했습니다. 방식: 퀴즈 응모 페이지 네이버 폼.",
+   "notes": "주최자 공지(blog.naver.com/daedeokgu/224494727086)와 마감·경품·대상을 대조했습니다. 집계 표기 마감 시각 23:30은(는) 공지에 없어 날짜로만 표시합니다. 방식: 퀴즈 응모 페이지 네이버 폼.",
    "source": {
     "discovery": "딸깍",
     "label": "대덕구",
@@ -19646,10 +19731,11 @@
    "formUrl": "https://form.naver.com/response/LAkb7Ymy3v9",
    "officialUrl": "https://blog.naver.com/junggu4u/224500833118",
    "deadline": "2026-12-20T23:30:00+09:00",
-   "deadlinePrecision": "time",
+   "deadlinePrecision": "date",
    "deadlineLabel": "12.20(일)",
    "announceLabel": "2027년 1월호 모바일 중구광장 게시, 개별 안내",
    "announceMethod": "2027년 1월호 모바일 중구광장 게시, 개별 안내",
+   "announceAt": "",
    "winners": 100,
    "minutes": null,
    "login": false,
@@ -19659,7 +19745,7 @@
     "로그인 없이"
    ],
    "highlight": null,
-   "notes": "주최자 공지(blog.naver.com/junggu4u/224500833118)와 마감·경품·대상을 대조했습니다. 방식: 설문 응모 페이지 네이버 폼.",
+   "notes": "주최자 공지(blog.naver.com/junggu4u/224500833118)와 마감·경품·대상을 대조했습니다. 집계 표기 마감 시각 23:30은(는) 공지에 없어 날짜로만 표시합니다. 방식: 설문 응모 페이지 네이버 폼.",
    "source": {
     "discovery": "딸깍",
     "label": "서울 중구청",
@@ -19684,10 +19770,11 @@
    "formUrl": "https://form.naver.com/response/1LECB8YvJHR",
    "officialUrl": "https://blog.naver.com/junggu4u/224498423087",
    "deadline": "2026-12-20T23:30:00+09:00",
-   "deadlinePrecision": "time",
+   "deadlinePrecision": "date",
    "deadlineLabel": "12.20(일)",
    "announceLabel": "",
    "announceMethod": "",
+   "announceAt": "",
    "winners": 500,
    "minutes": null,
    "login": false,
@@ -19697,7 +19784,7 @@
     "로그인 없이"
    ],
    "highlight": null,
-   "notes": "주최자 공지(blog.naver.com/junggu4u/224498423087)와 마감·경품·대상을 대조했습니다. 방식: 댓글 응모 페이지 네이버 폼.",
+   "notes": "주최자 공지(blog.naver.com/junggu4u/224498423087)와 마감·경품·대상을 대조했습니다. 집계 표기 마감 시각 23:30은(는) 공지에 없어 날짜로만 표시합니다. 방식: 댓글 응모 페이지 네이버 폼.",
    "source": {
     "discovery": "딸깍",
     "label": "서울 중구청",
@@ -19778,8 +19865,9 @@
    "deadline": "2026-12-20T23:59:00+09:00",
    "deadlinePrecision": "date",
    "deadlineLabel": "12.20(일)",
-   "announceLabel": "2026.12.21(월), 개별 문자",
+   "announceLabel": "12.21(월)",
    "announceMethod": "2026.12.21(월), 개별 문자",
+   "announceAt": "2026-12-21",
    "winners": null,
    "minutes": null,
    "login": false,
@@ -20272,18 +20360,32 @@
    "url": "https://form.naver.com/response/ILvbAn4zlZu",
    "deadline": "2026-12-20T23:59:00+09:00",
    "deadlineLabel": "12.20(일)",
-   "announceLabel": "",
+   "announceLabel": "2026.12.30(수), 서울교통공사 누리집 공지사항 게시",
    "winners": 50,
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 온라인 설문 응답 → 마지막 문항에 휴대전화 번호 기재",
+   "notes": "주최자 공지와 마감·경품·대상을 대조했습니다(같은 행사·회차로 확인되어 한 건으로 묶음).",
    "source": {
-    "label": "집계: 이벤트 나라",
-    "checkedAt": "2026-12-11",
-    "ref": "https://eventnara.co.kr/events/evt-0ba9abc768d36fd4672d/"
+    "discovery": "딸깍",
+    "label": "서울교통공사",
+    "ref": "https://blog.naver.com/seoulmetro01/224492734804",
+    "checkedAt": "2026-12-14"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "aliases": [
+    "seoulmetro-priority-seat-survey-2612"
+   ],
+   "officialUrl": "https://blog.naver.com/seoulmetro01/224492734804",
+   "formUrl": "https://form.naver.com/response/ILvbAn4zlZu",
+   "deadlinePrecision": "date",
+   "firstSeenAt": "2026-12-11",
+   "eligibility": "서울 지하철 이용 고객",
+   "joinTags": [
+    "설문",
+    "로그인 없이"
+   ],
+   "announceMethod": "2026.12.30(수), 서울교통공사 누리집 공지사항 게시"
   },
   {
    "id": "멕시카나-2026년-멕시카나-어워드-이벤트",
@@ -21222,6 +21324,7 @@
    "deadlineLabel": "12.20(일)",
    "announceLabel": "",
    "announceMethod": "",
+   "announceAt": "",
    "winners": null,
    "minutes": null,
    "login": false,
@@ -21397,6 +21500,7 @@
    "deadlineLabel": "12.20(일)",
    "announceLabel": "경품 개별 발송",
    "announceMethod": "경품 개별 발송",
+   "announceAt": "",
    "winners": 22,
    "minutes": null,
    "login": false,
@@ -21784,8 +21888,9 @@
    "deadline": "2026-12-20T23:59:00+09:00",
    "deadlinePrecision": "date",
    "deadlineLabel": "12.20(일)",
-   "announceLabel": "2026.12.22(화), 김포문화재단 블로그 게시",
+   "announceLabel": "12.22(화)",
    "announceMethod": "2026.12.22(화), 김포문화재단 블로그 게시",
+   "announceAt": "2026-12-22",
    "winners": 10,
    "minutes": null,
    "login": false,
@@ -22850,6 +22955,7 @@
    "deadlineLabel": "12.20(일)",
    "announceLabel": "",
    "announceMethod": "",
+   "announceAt": "",
    "winners": 100,
    "minutes": null,
    "login": false,
@@ -30663,10 +30769,11 @@
    "formUrl": "https://form.naver.com/response/7cxngKkRZ1y",
    "officialUrl": "https://blog.naver.com/yeosu_city/224508742042",
    "deadline": "2026-12-31T23:30:00+09:00",
-   "deadlinePrecision": "time",
+   "deadlinePrecision": "date",
    "deadlineLabel": "12.31(목)",
-   "announceLabel": "2027.1.13(수), 여수시 생활문화센터 누리집 공고",
+   "announceLabel": "1.13(수)",
    "announceMethod": "2027.1.13(수), 여수시 생활문화센터 누리집 공고",
+   "announceAt": "2027-01-13",
    "winners": 66,
    "minutes": null,
    "login": false,
@@ -30676,7 +30783,7 @@
     "로그인 없이"
    ],
    "highlight": null,
-   "notes": "주최자 공지(blog.naver.com/yeosu_city/224508742042)와 마감·경품·대상을 대조했습니다. 방식: 설문 응모 페이지 네이버 폼.",
+   "notes": "주최자 공지(blog.naver.com/yeosu_city/224508742042)와 마감·경품·대상을 대조했습니다. 집계 표기 마감 시각 23:30은(는) 공지에 없어 날짜로만 표시합니다. 방식: 설문 응모 페이지 네이버 폼.",
    "source": {
     "discovery": "딸깍",
     "label": "여수시",
@@ -31623,8 +31730,9 @@
    "deadline": "2026-12-31T23:59:00+09:00",
    "deadlinePrecision": "date",
    "deadlineLabel": "12.31(목)",
-   "announceLabel": "2027.1.8(금), 당첨자 개별 안내",
+   "announceLabel": "1.8(금)",
    "announceMethod": "2027.1.8(금), 당첨자 개별 안내",
+   "announceAt": "2027-01-08",
    "winners": 5,
    "minutes": null,
    "login": false,
