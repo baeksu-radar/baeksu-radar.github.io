@@ -1707,7 +1707,7 @@
    "prizeCategory": "편의점·간식",
    "joinType": "응모·기타",
    "channel": "공식 페이지",
-   "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260689",
+   "url": "https://eventnara.co.kr/events/evt-361d071b9ff234380495/",
    "deadline": "2026-12-14T23:59:00+09:00",
    "deadlineLabel": "12.14(월)",
    "announceLabel": "",
@@ -1715,14 +1715,13 @@
    "minutes": null,
    "login": null,
    "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 티저 페이지에서 마케팅 수신 동의 → 사전알림 응모",
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 티저 페이지에서 마케팅 수신 동의 → 사전알림 응모",
    "source": {
-    "label": "하나투어",
-    "ref": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260689",
-    "checkedAt": "2026-12-14"
+    "label": "집계 사이트",
+    "checkedAt": "2026-12-11"
    },
-   "verification": "original",
-   "officialUrl": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260689"
+   "verification": "aggregator",
+   "sourceStatus": "hold"
   },
   {
    "id": "gs25-베리스윗gs25-기대평",
@@ -6313,7 +6312,7 @@
    "prizeCategory": "커피·음료",
    "joinType": "퀴즈·투표",
    "channel": "공식 페이지",
-   "url": "https://www.fnnews.com/news/202612011005055881",
+   "url": "https://eventnara.co.kr/events/evt-268b2fc20de769f3f1d0/",
    "deadline": "2026-12-15T23:59:00+09:00",
    "deadlineLabel": "12.15(화)",
    "announceLabel": "",
@@ -6321,14 +6320,13 @@
    "minutes": null,
    "login": null,
    "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 공식 홈페이지에서 7년 14만km 보증연장 서비스 관련 OX 퀴즈 참여",
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 공식 홈페이지에서 7년 14만km 보증연장 서비스 관련 OX 퀴즈 참여",
    "source": {
-    "label": "르노코리아",
-    "ref": "https://www.fnnews.com/news/202612011005055881",
-    "checkedAt": "2026-12-14"
+    "label": "집계 사이트",
+    "checkedAt": "2026-12-12"
    },
-   "verification": "original",
-   "officialUrl": "https://www.fnnews.com/news/202612011005055881"
+   "verification": "aggregator",
+   "sourceStatus": "hold"
   },
   {
    "id": "매일유업-매일두유-약속-댓글",
@@ -21423,7 +21421,7 @@
    "prizeCategory": "상품권·포인트",
    "joinType": "응모·기타",
    "channel": "공식 페이지",
-   "url": "https://www.fnnews.com/news/202612111411573665",
+   "url": "https://eventnara.co.kr/events/evt-a70f4e7b8cdf82d7708c/",
    "deadline": "2026-12-20T23:59:00+09:00",
    "deadlineLabel": "12.20(일)",
    "announceLabel": "",
@@ -21431,14 +21429,13 @@
    "minutes": null,
    "login": null,
    "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 웹진 이벤트 페이지에서 2026년 가장 고마운 사람에게 감사 메시지 작성",
+   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 웹진 이벤트 페이지에서 2026년 가장 고마운 사람에게 감사 메시지 작성",
    "source": {
-    "label": "반도건설",
-    "ref": "https://www.fnnews.com/news/202612111411573665",
-    "checkedAt": "2026-12-14"
+    "label": "집계 사이트",
+    "checkedAt": "2026-12-12"
    },
-   "verification": "original",
-   "officialUrl": "https://www.fnnews.com/news/202612111411573665"
+   "verification": "aggregator",
+   "sourceStatus": "hold"
   },
   {
    "id": "유니필드-골프-팔로우-이벤트",
