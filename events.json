@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-14T13:40:00+09:00",
+ "updatedAt": "2026-12-14T14:40:00+09:00",
  "referenceDate": "2026-12-14",
- "notice": "12월 14일 기준입니다. 주최 측 원문 페이지·공식 SNS를 직접 열어 확인한 이벤트(원문 확인 74건)와, 집계 사이트(프리티켓·이벤트 나라·쌀먹냥·딸깍) 목록에서 확인한 이벤트(집계 기준)를 카드에 구분해 표시합니다. 집계 기준 카드는 경품·마감이 집계 사이트 표기 그대로이니 응모 전 원문에서 다시 확인하세요.",
+ "notice": "12월 14일 기준입니다. 주최 측 원문 페이지·공식 SNS를 직접 열어 확인한 이벤트(원문 확인 618건)와, 집계 사이트(프리티켓·이벤트 나라·쌀먹냥·딸깍) 목록에서 확인한 이벤트(집계 기준)를 카드에 구분해 표시합니다. 집계 기준 카드는 경품·마감이 집계 사이트 표기 그대로이니 응모 전 원문에서 다시 확인하세요.",
  "events": [
   {
    "id": "뷰앤디-빵고미-댓글",
@@ -2041,17 +2041,20 @@
    "url": "https://naver.me/F93CBfZg",
    "deadline": "2026-12-14T23:59:00+09:00",
    "deadlineLabel": "12.14(월)",
-   "announceLabel": "",
+   "announceLabel": "12.18(금)",
    "winners": 100,
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 공식 식품이력 조회로 제시된 4개 이력번호 확인 → 체중조절용 조제식품에 해당하는 제품을 찾아 퀴즈 응답 → 네이버 폼 개인정보·동의 확인 후 제출",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 안내된 이력번호 중 체중조절용조제식품을 찾아 네이버폼(naver.me/F93CBfZg)으로 정답과 수령 정보 제출. 아이스 아메리카노 100명 추첨, 발표 12.18.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-11"
+    "label": "식품이력관리시스템",
+    "checkedAt": "2026-12-14",
+    "ref": "https://tfood.go.kr/tfweb/ncs/ncs104View.do?menuCd=0001&boardSeq=29966"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "officialUrl": "https://tfood.go.kr/tfweb/ncs/ncs104View.do?menuCd=0001&boardSeq=29966",
+   "announceAt": "2026-12-18"
   },
   {
    "id": "던던-동대문점-신규-입점-브랜드-퀴즈",
@@ -5304,21 +5307,23 @@
    "prizeCategory": "상품권·포인트",
    "joinType": "설문",
    "channel": "공식 페이지",
-   "url": "https://eventnara.co.kr/events/evt-1509c0285215acdb69f5/",
+   "url": "https://library.suncheon.go.kr/board/lib_board_note/boardView.do?menuCd=L011002&bdId=BD_00000000000013765",
    "deadline": "2026-12-15T23:59:00+09:00",
    "deadlineLabel": "12.15(화)",
    "announceLabel": "",
    "winners": 200,
-   "minutes": null,
+   "minutes": 5,
    "login": null,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 네이버폼 또는 QR코드로 온라인 설문 작성·제출",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 네이버폼 또는 도서관 데스크에서 만족도 설문 작성·제출(약 5분). 참여자 200명 추첨 다이소 모바일 상품권 5천원, 12월 중 개별 안내.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-11"
+    "label": "순천시립도서관",
+    "checkedAt": "2026-12-14",
+    "ref": "https://library.suncheon.go.kr/board/lib_board_note/boardView.do?menuCd=L011002&bdId=BD_00000000000013765"
    },
-   "verification": "aggregator",
-   "sourceStatus": "hold"
+   "verification": "original",
+   "officialUrl": "https://library.suncheon.go.kr/board/lib_board_note/boardView.do?menuCd=L011002&bdId=BD_00000000000013765",
+   "formUrl": "https://form.naver.com/response/AYO5MtpICMQ"
   },
   {
    "id": "군포시자원봉사센터-2026년-올해의-자원봉사-투표",
@@ -5366,12 +5371,14 @@
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 네이버 폼 설문 응답 및 제출",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 네이버폼(form.naver.com/response/KIM6tR0v4Fk)으로 설문 응답 후 원하는 디지털굿즈 사용. 문의 031-218-0420.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-11"
+    "label": "한아름도서관",
+    "checkedAt": "2026-12-14",
+    "ref": "https://www.suwonlib.go.kr/sycc/html/05_news/news01.asp?process_type=view&b_idx=-26823"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "officialUrl": "https://www.suwonlib.go.kr/sycc/html/05_news/news01.asp?process_type=view&b_idx=-26823"
   },
   {
    "id": "고려대학교-도서관-2026학년도-도서관-이용자-만족도-조사-실시",
@@ -6305,28 +6312,29 @@
    "id": "르노코리아-르노-안심가득-골든벨-ox-퀴즈",
    "title": "르노 안심가득 골든벨 OX 퀴즈",
    "host": "르노코리아",
-   "prizeTag": "커피 쿠폰 1,000명",
+   "prizeTag": "커피 쿠폰 선착순 1,000명",
    "prizes": [
-    "커피 쿠폰 1,000명"
+    "커피 쿠폰 선착순 1,000명"
    ],
    "prizeCategory": "커피·음료",
    "joinType": "퀴즈·투표",
    "channel": "공식 페이지",
-   "url": "https://eventnara.co.kr/events/evt-268b2fc20de769f3f1d0/",
+   "url": "https://kor.renault.co.kr/discover-renault/event.jsp?t_seq=9508",
    "deadline": "2026-12-15T23:59:00+09:00",
    "deadlineLabel": "12.15(화)",
    "announceLabel": "",
    "winners": 1000,
    "minutes": null,
    "login": null,
-   "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 공식 홈페이지에서 7년 14만km 보증연장 서비스 관련 OX 퀴즈 참여",
+   "highlight": "선착",
+   "notes": "주최 측 이벤트 페이지에서 원문을 확인했습니다. 참여: 공식 이벤트 페이지에서 OX 퀴즈 풀기. 커피 쿠폰 선착순 1,000명.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-12"
+    "label": "르노코리아",
+    "checkedAt": "2026-12-14",
+    "ref": "https://kor.renault.co.kr/discover-renault/event.jsp?t_seq=9508"
    },
-   "verification": "aggregator",
-   "sourceStatus": "hold"
+   "verification": "original",
+   "officialUrl": "https://kor.renault.co.kr/discover-renault/event.jsp?t_seq=9508"
   },
   {
    "id": "매일유업-매일두유-약속-댓글",
@@ -6627,7 +6635,7 @@
    "prizeCategory": "기타",
    "joinType": "응모·기타",
    "channel": "공식 페이지",
-   "url": "https://eventnara.co.kr/events/evt-2a62862e4b44e5700fa8/",
+   "url": "https://bravo.etoday.co.kr/view/atc_view/20540",
    "deadline": "2026-12-15T23:59:00+09:00",
    "deadlineLabel": "12.15(화)",
    "announceLabel": "",
@@ -6635,13 +6643,14 @@
    "minutes": null,
    "login": null,
    "highlight": "선착",
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 낱말퍼즐을 직접 풀고 선명한 사진을 JPG/JPEG/PNG로 준비 → 담당자 이메일로 퍼즐 사진과 성명·주소·우편번호·연락처 발송",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 낱말퍼즐을 풀고 사진(JPG/JPEG/PNG)을 성명·주소·우편번호·연락처와 함께 angela@etoday.co.kr로 발송. 매월 15일 마감, 정답 선착순 3명.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-11"
+    "label": "이투데이피엔씨 브라보 마이 라이프",
+    "checkedAt": "2026-12-14",
+    "ref": "https://bravo.etoday.co.kr/view/atc_view/20540"
    },
-   "verification": "aggregator",
-   "sourceStatus": "hold"
+   "verification": "original",
+   "officialUrl": "https://bravo.etoday.co.kr/view/atc_view/20540"
   },
   {
    "id": "한라대학교-학술정보원-도서관-비교과-프로그램-만족도조사-및-수요조사",
@@ -6654,7 +6663,7 @@
    "prizeCategory": "외식·치킨",
    "joinType": "설문",
    "channel": "공식 페이지",
-   "url": "https://eventnara.co.kr/events/evt-7302aa00d02cfbe06149/",
+   "url": "https://lib.halla.ac.kr/Cheetah/Board/View?LOC=HIOT&CATEGORYID=1&BOARDID=713",
    "deadline": "2026-12-15T23:59:00+09:00",
    "deadlineLabel": "12.15(화)",
    "announceLabel": "",
@@ -6662,13 +6671,15 @@
    "minutes": null,
    "login": null,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 온라인/모바일 설문조사 참여",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 공지의 포스터를 눌러 온라인(모바일) 설문 응답. 재학생 응답자 중 11명 추첨 배달의민족 모바일 상품권 1만원.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-12"
+    "label": "한라대학교 학술정보원(도서관)",
+    "checkedAt": "2026-12-14",
+    "ref": "https://lib.halla.ac.kr/Cheetah/Board/View?LOC=HIOT&CATEGORYID=1&BOARDID=713"
    },
-   "verification": "aggregator",
-   "sourceStatus": "hold"
+   "verification": "original",
+   "officialUrl": "https://lib.halla.ac.kr/Cheetah/Board/View?LOC=HIOT&CATEGORYID=1&BOARDID=713",
+   "eligibility": "한라대학교 재학생"
   },
   {
    "id": "헤겐코리아-뽀뽀컵-아기-도전-이야기-댓글-이벤트",
@@ -10792,22 +10803,23 @@
    "prizeCategory": "커피·음료",
    "joinType": "댓글·SNS",
    "channel": "인스타그램",
-   "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380749&nPage=1&vlist_no_npage=1",
+   "url": "https://www.instagram.com/p/DguZujphuG6/",
    "deadline": "2026-12-16T23:59:00+09:00",
    "deadlineLabel": "12.16(수)",
-   "announceLabel": "",
+   "announceLabel": "12.18(금)",
    "winners": 30,
    "minutes": null,
    "login": true,
    "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 좋아요·팔로우·뉴스레터 구독·지인 태그 댓글·네이버폼 제출",
+   "notes": "주최 측 공식 인스타그램(@khis_insta) 게시물에서 원문을 확인했습니다. 참여: 게시물 좋아요 → 공식 계정 팔로우 → 뉴스레터 구독 → 지인 태그 댓글 → 프로필 링크의 네이버폼 제출. 총 30명 투썸플레이스 케이크+아메리카노, 발표 12.18 개별 DM.",
    "source": {
-    "label": "한국보건의료정보원",
-    "ref": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380749&nPage=1&vlist_no_npage=1",
+    "label": "한국보건의료정보원(@khis_insta)",
+    "ref": "https://www.instagram.com/p/DguZujphuG6/",
     "checkedAt": "2026-12-14"
    },
    "verification": "original",
-   "officialUrl": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380749&nPage=1&vlist_no_npage=1"
+   "officialUrl": "https://www.instagram.com/p/DguZujphuG6/",
+   "announceAt": "2026-12-18"
   },
   {
    "id": "뉴케어-뉴케어-3관왕-축하",
@@ -14164,12 +14176,15 @@
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 온라인 설문 응답",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 공지의 설문 링크(naver.me/551FmNiR)나 포스터 QR로 온라인 설문 응답. 참여자 대상 다양한 경품.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-11"
+    "label": "부산광역시경찰청",
+    "checkedAt": "2026-12-14",
+    "ref": "https://www.bspolice.go.kr/view.do?no=104&view=view&idx=116229"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "officialUrl": "https://www.bspolice.go.kr/view.do?no=104&view=view&idx=116229",
+   "eligibility": "부산 시민"
   },
   {
    "id": "두호코퍼레이션-7-000-팔로워-감사-이벤트",
@@ -16669,12 +16684,15 @@
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 구글폼 링크 또는 QR로 설문 참여·제출",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 구글폼(forms.gle/BbFK6ZwcTU79otUN9) 또는 QR로 만족도 조사 응답. 재학생 50명 추첨 스타벅스 1만원 기프티콘.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-11"
+    "label": "한국공학대학교 정보처",
+    "checkedAt": "2026-12-14",
+    "ref": "https://tukorea.ac.kr/bbs/tukorea/376/155483/artclView.do"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "officialUrl": "https://tukorea.ac.kr/bbs/tukorea/376/155483/artclView.do",
+   "eligibility": "한국공학대학교 재학생"
   },
   {
    "id": "한국상하수도협회-2026-하반기-sns-만족도-조사",
@@ -17369,14 +17387,14 @@
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 설문조사 링크에서 만족도 설문 제출",
+   "notes": "주최 측 공지에서 원문을 확인했습니다(2026-12-09 등록, ~12.18). 참여: 공지의 설문 링크(naver.me/xNpwhC4H)로 온라인 설문 응답. 참여자 100명 추첨 커피 기프티콘.",
    "source": {
     "label": "경기도의회",
-    "ref": "https://blog.naver.com/gassembly/223904450024",
+    "ref": "https://www.ggc.go.kr/site/regional/communicate/view/19630",
     "checkedAt": "2026-12-14"
    },
    "verification": "original",
-   "officialUrl": "https://blog.naver.com/gassembly/223904450024"
+   "officialUrl": "https://www.ggc.go.kr/site/regional/communicate/view/19630"
   },
   {
    "id": "경기도일자리재단-경기도일자리모니터링시스템-만족도조사",
@@ -21421,7 +21439,7 @@
    "prizeCategory": "상품권·포인트",
    "joinType": "응모·기타",
    "channel": "공식 페이지",
-   "url": "https://eventnara.co.kr/events/evt-a70f4e7b8cdf82d7708c/",
+   "url": "https://archiveb.kr/%eb%b0%98%eb%8f%84%ea%b1%b4%ec%84%a4-%ec%9b%b9%ec%a7%84-%ec%97%b0%eb%a7%90-%ed%9a%8c%ec%8b%9d%eb%b9%84-%ec%a7%80%ec%9b%90-%ec%9d%b4%eb%b2%a4%ed%8a%b8/",
    "deadline": "2026-12-20T23:59:00+09:00",
    "deadlineLabel": "12.20(일)",
    "announceLabel": "",
@@ -21429,13 +21447,14 @@
    "minutes": null,
    "login": null,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 웹진 이벤트 페이지에서 2026년 가장 고마운 사람에게 감사 메시지 작성",
+   "notes": "주최 측 웹진 이벤트 페이지에서 원문을 확인했습니다(공식 제목 ARCHIVE B. \"올해도 고마웠어\" 연말 회식비 지원 이벤트). 참여: 뉴스레터 구독 후 고마운 동료(팀)에게 30자 내외 메시지 제출. 마감·경품 수량은 주최 페이지에 표기되지 않아 집계 표기를 따릅니다.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-12"
+    "label": "반도건설",
+    "checkedAt": "2026-12-14",
+    "ref": "https://archiveb.kr/%eb%b0%98%eb%8f%84%ea%b1%b4%ec%84%a4-%ec%9b%b9%ec%a7%84-%ec%97%b0%eb%a7%90-%ed%9a%8c%ec%8b%9d%eb%b9%84-%ec%a7%80%ec%9b%90-%ec%9d%b4%eb%b2%a4%ed%8a%b8/"
    },
-   "verification": "aggregator",
-   "sourceStatus": "hold"
+   "verification": "original",
+   "officialUrl": "https://archiveb.kr/%eb%b0%98%eb%8f%84%ea%b1%b4%ec%84%a4-%ec%9b%b9%ec%a7%84-%ec%97%b0%eb%a7%90-%ed%9a%8c%ec%8b%9d%eb%b9%84-%ec%a7%80%ec%9b%90-%ec%9d%b4%eb%b2%a4%ed%8a%b8/"
   },
   {
    "id": "유니필드-골프-팔로우-이벤트",
@@ -21644,29 +21663,30 @@
    "id": "환경재단-어린이환경센터-녹지-않는-산타마을",
    "title": "녹지 않는 산타마을",
    "host": "환경재단 어린이환경센터",
-   "prizeTag": "락토핏 선물세트 3명",
+   "prizeTag": "종근당건강 락토핏 코어 4입 선물세트(120포) 3명",
    "prizes": [
-    "락토핏 선물세트 3명"
+    "종근당건강 락토핏 코어 4입 선물세트(120포) 3명"
    ],
    "prizeCategory": "기타",
    "joinType": "댓글·SNS",
    "channel": "인스타그램",
-   "url": "https://wish.welfare.seoul.kr/swflmsfront/board/boardr.do?bmno=10017&opno=0&bno=111944",
+   "url": "https://www.instagram.com/p/DgrHP8XACoh/",
    "deadline": "2026-12-20T23:59:00+09:00",
    "deadlineLabel": "12.20(일)",
-   "announceLabel": "",
+   "announceLabel": "12.21(월)",
    "winners": 3,
    "minutes": null,
    "login": true,
    "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 팔로우·프로필 링크 외부 산타마을에서 소원 달기",
+   "notes": "주최 측 공식 인스타그램(@ecochildren_kgf) 게시물에서 원문을 확인했습니다. 참여: 팔로우 → 프로필 링크 \"녹지 않는 산타마을\" 접속 → 층을 골라 지구를 위한 소원 달기 → 친구 태그 댓글. 3명 선물, 발표 12.21 개별 DM.",
    "source": {
-    "label": "환경재단 어린이환경센터",
-    "ref": "https://wish.welfare.seoul.kr/swflmsfront/board/boardr.do?bmno=10017&opno=0&bno=111944",
+    "label": "환경재단 어린이환경센터(@ecochildren_kgf)",
+    "ref": "https://www.instagram.com/p/DgrHP8XACoh/",
     "checkedAt": "2026-12-14"
    },
    "verification": "original",
-   "officialUrl": "https://wish.welfare.seoul.kr/swflmsfront/board/boardr.do?bmno=10017&opno=0&bno=111944"
+   "officialUrl": "https://www.instagram.com/p/DgrHP8XACoh/",
+   "announceAt": "2026-12-21"
   },
   {
    "id": "행정안전부-다음과-행정안전부가-함께하는-쉽게-배우는-사회연대경제-공익캠페인",
@@ -24855,17 +24875,20 @@
    "url": "https://forms.gle/7E2p7QyroFnoGQvT9",
    "deadline": "2026-12-21T23:59:00+09:00",
    "deadlineLabel": "12.21(월)",
-   "announceLabel": "",
+   "announceLabel": "12.29(화)",
    "winners": 50,
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 설문 링크/QR 접속 → 만족도 조사 응답 → 경품 이벤트 참여 시 포털 ID·이름·이메일 입력",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 공지의 설문 링크(forms.gle/7E2p7QyroFnoGQvT9)로 응답(5~10분), 경품 희망 시 포털 ID·성명·이메일 기재. 50명 추첨 모바일 상품권 2만원, 발표 12.29.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-11"
+    "label": "재외교육기관포털(교육부)",
+    "checkedAt": "2026-12-14",
+    "ref": "https://okep.moe.go.kr/board/view.do?board_manager_seq=1&board_seq=41472&menu_seq=78"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "officialUrl": "https://okep.moe.go.kr/board/view.do?board_manager_seq=1&board_seq=41472&menu_seq=78",
+   "announceAt": "2026-12-29"
   },
   {
    "id": "한국체육산업개발-올림픽스포츠센터-2026년도-하반기-올림픽스포츠센터-홍보효과성-",
@@ -24904,7 +24927,7 @@
    "prizeCategory": "뷰티·패션",
    "joinType": "설문",
    "channel": "공식 페이지",
-   "url": "https://eventnara.co.kr/events/evt-83407b672a6a385d41a1/",
+   "url": "https://www.jnpolice.go.kr/index.jsp?pid=AP0302&mode=view&bbsBid=450696",
    "deadline": "2026-12-21T23:59:00+09:00",
    "deadlineLabel": "12.21(월)",
    "announceLabel": "",
@@ -24912,13 +24935,15 @@
    "minutes": null,
    "login": null,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 공식 홈페이지/포스터 QR을 통한 온라인 설문 응답",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 홈페이지·포스터 QR의 온라인 설문 응답. 참여자 100명 추첨 소정의 경품, 당첨자는 12월 중 개별 안내.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-12"
+    "label": "전남경찰청",
+    "checkedAt": "2026-12-14",
+    "ref": "https://www.jnpolice.go.kr/index.jsp?pid=AP0302&mode=view&bbsBid=450696"
    },
-   "verification": "aggregator",
-   "sourceStatus": "hold"
+   "verification": "original",
+   "officialUrl": "https://www.jnpolice.go.kr/index.jsp?pid=AP0302&mode=view&bbsBid=450696",
+   "eligibility": "전남 시민 누구나"
   },
   {
    "id": "대구광역시교육청-ai-평가-플랫폼-퀴즈",
@@ -26357,17 +26382,20 @@
    "url": "https://naver.me/GgUaxiw4",
    "deadline": "2026-12-22T23:59:00+09:00",
    "deadlineLabel": "12.22(화)",
-   "announceLabel": "",
+   "announceLabel": "12.23(수)",
    "winners": 100,
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 보훈자료를 읽고 네이버폼에 퀴즈 답을 작성하여 제출",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 12월 이달의 독립운동가·6·25전쟁영웅 자료를 읽고 네이버폼(naver.me/GgUaxiw4)에 퀴즈 답 제출. 정답자 중 100명 추첨 선물, 발표 12.23 공지사항 게시.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-11"
+    "label": "국가보훈부 보훈문화 종합포털",
+    "checkedAt": "2026-12-14",
+    "ref": "https://culture.mpva.go.kr/actv/cult/198"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "officialUrl": "https://culture.mpva.go.kr/actv/cult/198",
+   "announceAt": "2026-12-23"
   },
   {
    "id": "비플레인-1등을-찾습니다-황금-녹두-댓글-이벤트",
@@ -30546,15 +30574,18 @@
    "deadlineLabel": "12.28(월)",
    "announceLabel": "",
    "winners": 20,
-   "minutes": null,
+   "minutes": 2,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 정보화서비스 이용 만족도와 개선 의견 설문 → 경품 응모를 위한 개인정보 동의 및 연락처 기재",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 구글폼(forms.gle/4aBuVPTyKduvtNWL6) 설문 응답(약 2분). 재학생·교직원 중 20명 추첨 모바일 상품권 2만원.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-11"
+    "label": "한경국립대학교 정보전산원",
+    "checkedAt": "2026-12-14",
+    "ref": "https://www.hknu.ac.kr/bbs/kor/69/100457/artclView.do"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "officialUrl": "https://www.hknu.ac.kr/bbs/kor/69/100457/artclView.do",
+   "eligibility": "한경국립대학교 재학생·교직원"
   },
   {
    "id": "lull-magazine-건강한-습관",
@@ -31060,17 +31091,20 @@
    "url": "https://naver.me/FTdvVtk7",
    "deadline": "2026-12-31T13:00:00+09:00",
    "deadlineLabel": "12.31(목)",
-   "announceLabel": "",
+   "announceLabel": "1.4(월)",
    "winners": 10,
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 공식 힌트 기사에서 네 글자 금융 용어 확인 → 연결된 네이버폼에 정답과 실제 요구되는 응모정보 제출",
+   "notes": "주최 측 웹진 이벤트 페이지에서 원문을 확인했습니다. 참여: 12월호 칼럼 힌트로 금융 퀴즈 정답을 이벤트 참여 폼(naver.me/FTdvVtk7)에 제출. 12.31 오후 1시 마감, 정답자 10명 추첨 고체탈취제, 발표 2027.1.4.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-11"
+    "label": "미래에셋증권",
+    "checkedAt": "2026-12-14",
+    "ref": "https://webzine.miraeasset.com/webzine2612/vol2612_event.php"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "officialUrl": "https://webzine.miraeasset.com/webzine2612/vol2612_event.php",
+   "announceAt": "2027-01-04"
   },
   {
    "id": "yeosu-life-culture-center-survey-2612",
@@ -31539,12 +31573,15 @@
    "minutes": null,
    "login": false,
    "highlight": null,
-   "notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 대학 생활과 적응에 관한 온라인 설문 작성",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 구글폼(forms.gle/FCSdHRzUq7SMCFEGA) 설문 응답. 광운대 1학년 재학생 250명 추첨 커피 기프티콘.",
    "source": {
-    "label": "집계 사이트",
-    "checkedAt": "2026-12-11"
+    "label": "광운대학교 입학처·대학혁신사업단",
+    "checkedAt": "2026-12-14",
+    "ref": "https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53820"
    },
-   "verification": "aggregator"
+   "verification": "original",
+   "officialUrl": "https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53820",
+   "eligibility": "광운대학교 1학년 재학생"
   },
   {
    "id": "아주대학교-2026학년도-핵심역량-비교과프로그램-인식-및-요구조사",
@@ -31725,7 +31762,7 @@
    "prizeCategory": "기타",
    "joinType": "응모·기타",
    "channel": "공식 페이지",
-   "url": "https://kinokoz.com/%eb%a7%88%ec%9d%b4%eb%a6%ac%ec%96%bc%ed%8a%b8%eb%a6%bd-12%ec%9b%94-%ed%95%ad%ea%b3%b5%ea%b6%8c-%ed%95%a0%ec%9d%b8/",
+   "url": "https://www.myrealtrip.com/promotions/mygoldenticket_2026",
    "deadline": "2026-12-31T23:59:00+09:00",
    "deadlineLabel": "12.31(목)",
    "announceLabel": "",
@@ -31733,14 +31770,14 @@
    "minutes": null,
    "login": null,
    "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 연말 결산 세일 페이지에서 해당 주차 골든티켓 응모 버튼 클릭 (주차별 재응모)",
+   "notes": "주최 측 프로모션 페이지에서 원문을 확인했습니다. 참여: 주차별 \"골든 티켓 응모하기\" 버튼으로 응모(매주 새 티켓, 다음 주에 다시 응모). 매주 수요일 추첨해 1명에게 무료 왕복 항공권 2매, 2주차 추첨 12/16(수) 오후 5시.",
    "source": {
     "label": "마이리얼트립",
-    "ref": "https://kinokoz.com/%eb%a7%88%ec%9d%b4%eb%a6%ac%ec%96%bc%ed%8a%b8%eb%a6%bd-12%ec%9b%94-%ed%95%ad%ea%b3%b5%ea%b6%8c-%ed%95%a0%ec%9d%b8/",
+    "ref": "https://www.myrealtrip.com/promotions/mygoldenticket_2026",
     "checkedAt": "2026-12-14"
    },
    "verification": "original",
-   "officialUrl": "https://kinokoz.com/%eb%a7%88%ec%9d%b4%eb%a6%ac%ec%96%bc%ed%8a%b8%eb%a6%bd-12%ec%9b%94-%ed%95%ad%ea%b3%b5%ea%b6%8c-%ed%95%a0%ec%9d%b8/"
+   "officialUrl": "https://www.myrealtrip.com/promotions/mygoldenticket_2026"
   },
   {
    "id": "nh-amundi-blog-2026",
@@ -32559,22 +32596,23 @@
    "prizeCategory": "상품권·포인트",
    "joinType": "응모·기타",
    "channel": "공식 페이지",
-   "url": "https://osen.co.kr/article/G1112918888",
+   "url": "https://www.buickkorea.co.kr/campaign/2026-ElectraE7-raq.gm",
    "deadline": "2026-12-31T23:59:00+09:00",
    "deadlineLabel": "12.31(목)",
-   "announceLabel": "",
-   "winners": 252,
+   "announceLabel": "1.15(금)",
+   "winners": 126,
    "minutes": null,
    "login": null,
    "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 뷰익 공식 홈페이지에서 견적 상담 신청 완료",
+   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 뷰익 공식 홈페이지 이벤트 페이지에서 견적 상담 신청 완료(1인 1회). 총 126명 추첨(조선호텔 상품권 100만원 1명·일리 커피머신 5명·이솝 스킨케어 20명·폴바셋 1만원 100명), 발표 2027.1.15.",
    "source": {
     "label": "뷰익(Buick)",
-    "ref": "https://osen.co.kr/article/G1112918888",
+    "ref": "https://news.chevrolet.co.kr/ko/chevrolet/newsroom.detail.html/Pages/news/kr/ko/2026/dec/1204_Buick_ELECTRA-E7.html",
     "checkedAt": "2026-12-14"
    },
    "verification": "original",
-   "officialUrl": "https://osen.co.kr/article/G1112918888"
+   "officialUrl": "https://news.chevrolet.co.kr/ko/chevrolet/newsroom.detail.html/Pages/news/kr/ko/2026/dec/1204_Buick_ELECTRA-E7.html",
+   "announceAt": "2027-01-15"
   },
   {
    "id": "여수시-생활문화센터-여수시-생활문화센터-설문조사",
@@ -32899,14 +32937,13 @@
    "minutes": null,
    "login": null,
    "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 슬로건(20자 이내)+간단 설명+이름·연락처를 이메일([비공개 정보 제외])로 제출, 제목 [슬로건 공모] 이름",
+   "notes": "원문 미확인 · 집계 사이트(링커리어) 표기 기준. 참여: 슬로건(20자 이내)+간단 설명+이름·연락처를 이메일로 제출, 제목 [슬로건 공모] 이름. 주최 측 개별 공지·공식 SNS를 확인하지 못해 이동을 보류합니다.",
    "source": {
-    "label": "기프트하다",
-    "ref": "https://linkareer.com/activity/367609",
+    "label": "집계 사이트",
     "checkedAt": "2026-12-14"
    },
-   "verification": "original",
-   "officialUrl": "https://linkareer.com/activity/367609"
+   "verification": "aggregator",
+   "sourceStatus": "hold"
   },
   {
    "id": "좋은삼선병원-좋은삼선병원-홈페이지-온라인-집들이-가입축하-편지-공유",
