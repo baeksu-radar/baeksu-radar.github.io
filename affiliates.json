@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-11T04:35:00+09:00",
-  "referenceDate": "2026-12-11",
+  "updatedAt": "2026-12-14T10:25:00+09:00",
+  "referenceDate": "2026-12-14",
   "_howto": "이 파일만 고치면 화면이 바로 바뀝니다. invites[] 한 칸 = 카드 한 장 + 상세 화면 한 장. 대장님 초대 링크·코드가 생기면 url·code 에 넣고 placeholder 를 false 로 바꾸면 '[초대 링크 설정 전 — 예시]' 배지가 사라지고 CTA·복사·QR이 살아납니다. 금액은 amountLabel(사람이 읽는 금액)·amountSub(조건 붙은 설명)·amount(숫자, 정렬용)·unit(현금/포인트/리워드/코인)·condition(수령 조건)·checkedAt(확인일)·inviter(초대한 사람 몫)·note(주의 한 줄)로 나눠 적습니다. 화면용 큰 금액은 amountBig · amountBigNote 이고, amountLabel 의 뜻을 벗어나면 안 됩니다. spec{earnings,minutes,difficulty,platform} 은 condition(본인인증·계좌·거래)을 기준으로 정리한 참고값입니다. icon 은 gifti-site/icons/ 로컬 PNG(앱스토어 공식 아이콘), company 는 앱스토어 판매자명입니다. kind 는 세모앱테크 도식화 2페이지의 수익 유형: '1-A' 가입 즉시 / '1-B' 추가 미션. hidden: true 인 칸은 데이터에만 남기고 화면에는 그리지 않습니다(초대 링크·코드가 생기면 hidden 을 지우면 다시 보입니다).",
   "bonusMeta": {
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-14",
     "types": {
       "1-A": "가입 즉시",
       "1-B": "추가 미션"
@@ -33,12 +33,12 @@
       "tag": "숏폼",
       "kind": "1-B",
       "kindLabel": "추가 미션",
-      "amountLabel": "2만 5,000원 상당",
+      "amountLabel": "3만원 상당",
       "amountSub": "리워드 잔액으로 교환 · 현금 아님",
-      "amount": 25000,
+      "amount": 30000,
       "unit": "리워드",
       "condition": "본인인증 + 코드",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-14",
       "inviter": "금액 앱 안내 (미확인)",
       "note": "현금 아님 · 만 19세 이상",
       "priority": "상",
@@ -47,11 +47,11 @@
       "placeholder": false,
       "icon": "icons/tiktok.png",
       "company": "TIKTOK PTE. LTD.",
-      "amountBig": "₩25,000",
+      "amountBig": "₩30,000",
       "amountBigNote": "상당 · 리워드 잔액",
       "summary": "숏폼 보고 친구 초대하면 리워드 — 틱톡 본체도 앱테크",
       "spec": {
-        "earnings": "2만 5,000원 상당\n리워드 잔액",
+        "earnings": "3만원 상당\n리워드 잔액",
         "minutes": "10~20분",
         "difficulty": "쉬움",
         "platform": "iOS · Android"
