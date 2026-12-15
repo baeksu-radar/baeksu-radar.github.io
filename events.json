@@ -1,7 +1,7 @@
 {
 "updatedAt": "2026-12-15T13:40:00+09:00",
 "referenceDate": "2026-12-15",
-"notice": "12월 15일 기준입니다. 주최 측 원문 페이지·공식 SNS를 직접 열어 확인한 이벤트(원문 확인 834건)와, 집계 사이트(프리티켓·이벤트 나라·쌀먹냥·딸깍·썰박스) 목록에서 확인한 이벤트(집계 기준)를 카드에 구분해 표시합니다. 집계 기준 카드는 경품·마감이 집계 사이트 표기 그대로이니 응모 전 원문에서 다시 확인하세요.",
+"notice": "12월 15일 기준입니다. 주최 측 원문 페이지·공식 SNS를 직접 열어 확인한 이벤트(원문 확인 836건)와, 집계 사이트(프리티켓·이벤트 나라·쌀먹냥·딸깍·썰박스) 목록에서 확인한 이벤트(집계 기준)를 카드에 구분해 표시합니다. 집계 기준 카드는 경품·마감이 집계 사이트 표기 그대로이니 응모 전 원문에서 다시 확인하세요.",
 "events": [
 {
 "id": "헤이영-스타벅스-아이스-아메리카노-기프티콘",
@@ -18465,13 +18465,15 @@
 "minutes": null,
 "login": null,
 "highlight": null,
-"notes": "원문 미확인 · 집계 사이트 표기 기준. 쌀먹냥은 응모 주소와 로그인 여부를 표기합니다.",
+"notes": "주최 측 원문 페이지에서 확인. 쌀먹냥은 응모 주소와 로그인 여부를 표기합니다.",
 "source": {
-"label": "집계: 쌀먹냥",
-"checkedAt": "2026-12-15",
-"ref": "https://ssalmeok.net/today/"
+"label": "서울특별시 강남구(강남라이프)",
+"ref": "https://gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html",
+"checkedAt": "2026-12-15"
 },
-"verification": "aggregator",
+"verification": "original",
+"deadlinePrecision": "date",
+"officialUrl": "https://gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html",
 "aliases": [
 "서울특별시-강남구-강남라이프-12월호-vol-376-가로세로퀴즈"
 ]
@@ -32653,12 +32655,15 @@
 "minutes": null,
 "login": null,
 "highlight": null,
-"notes": "원문 미확인 · 집계 사이트 표기 기준. 참여: 캠페인 페이지에서 G20 인천 유치 응원 메시지 작성 후 서명 → 이름·연락처 입력하고 개인정보 동의 후 참여",
+"notes": "주최 측 원문 페이지에서 확인. 참여: 캠페인 페이지에서 G20 인천 유치 응원 메시지 작성 후 서명 → 이름·연락처 입력하고 개인정보 동의 후 참여",
 "source": {
-"label": "집계 사이트",
-"checkedAt": "2026-12-11"
+"label": "인천광역시 × Daum 공익캠페인",
+"ref": "https://campaign.daum-kg.net/2028g20incheon/index_new.html",
+"checkedAt": "2026-12-15"
 },
-"verification": "aggregator"
+"verification": "original",
+"deadlinePrecision": "date",
+"officialUrl": "https://campaign.daum-kg.net/2028g20incheon/index_new.html"
 },
 {
 "id": "ace-etf-정답-제출",
