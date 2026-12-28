@@ -1,1475 +1,8 @@
 {
- "updatedAt": "2026-12-28T08:19:11+09:00",
- "referenceDate": "2026-12-28",
- "notice": "12월 28일 기준입니다. 주최 측 원문 공지·공식 SNS를 직접 열어 마감·경품을 확인한 이벤트(원문 확인 235건)만 수록합니다. 카드의 '원문 보기'에서 마감·경품을 한 번 더 확인하고 응모하세요.",
+ "updatedAt": "2026-12-29T08:27:34+09:00",
+ "referenceDate": "2026-12-29",
+ "notice": "12월 29일 기준입니다. 주최 측 원문 공지·공식 SNS를 직접 열어 마감·경품을 확인한 이벤트(원문 확인 222건)만 수록합니다. 카드의 '원문 보기'에서 마감·경품을 한 번 더 확인하고 응모하세요.",
  "events": [
-  {
-   "id": "안동문화원-차전놀이-퀴즈-도전-이벤트",
-   "title": "차전놀이 퀴즈 도전 이벤트",
-   "host": "안동문화원",
-   "prizeTag": "맘스터치 싸이버거 세트 (15명)",
-   "prizes": [
-    "맘스터치 싸이버거 세트"
-   ],
-   "prizeCategory": "외식·치킨",
-   "joinType": "퀴즈·투표",
-   "channel": "인스타그램 + 네이버 폼",
-   "url": "https://www.instagram.com/p/DhMjcbxEcUl/",
-   "officialUrl": "https://www.instagram.com/p/DhMjcbxEcUl/",
-   "deadline": "2026-12-28T17:00:00+09:00",
-   "deadlinePrecision": "time",
-   "deadlineLabel": "12.28(월) 17:00",
-   "announceLabel": "",
-   "announceAt": "",
-   "winners": 15,
-   "minutes": 3,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "instagram",
-    "팔로우",
-    "좋아요",
-    "댓글",
-    "퀴즈",
-    "네이버 폼"
-   ],
-   "notes": "안동문화원(@adcc_or_kr)·차전놀이보존회 공식 인스타그램 게시물에서 기간(2026.12.21~12.28 17:00)·경품(맘스터치 싸이버거 세트, 15명)·참여 방법을 확인했습니다. 참여: 안동문화원 계정 팔로우 → 게시물 좋아요 → 슬라이드 퀴즈 5문제 점수를 댓글로 → 프로필 링크 네이버 폼에 팔로우 캡처·인스타 아이디 제출. 정답 개수와 관계없이 참여 조건 충족자 중 추첨합니다.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "안동문화원",
-    "ref": "https://ssalmeok.net/e/20261228-bcf50773bc/",
-    "checkedAt": "2026-12-28"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-28"
-  },
-  {
-   "id": "국토안전관리원-소규모-취약시설-중-안전점검이-필요한-시설-유형-조사",
-   "title": "소규모 취약시설 중 안전점검이 필요한 시설 유형 조사",
-   "host": "국토안전관리원",
-   "prizeTag": "5,000원 상당 편의점 모바일 상품권 (40명)",
-   "prizes": [
-    "5,000원 상당 편의점 모바일 상품권"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "설문",
-   "channel": "모두의 광장",
-   "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=b5444310a2684ac4a881de2f480d07d6",
-   "officialUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=b5444310a2684ac4a881de2f480d07d6",
-   "deadline": "2026-12-28T18:00:00+09:00",
-   "deadlinePrecision": "time",
-   "deadlineLabel": "12.28(월) 18:00",
-   "announceLabel": "",
-   "announceAt": "",
-   "winners": 40,
-   "minutes": 5,
-   "login": true,
-   "eligibility": "대한민국 국민 누구나",
-   "joinTags": [
-    "설문",
-    "모두의 광장"
-   ],
-   "highlight": null,
-   "notes": "국토안전관리원이 모두의 광장에 직접 게시한 설문에서 설문기간(2026.12.23 16:00~12.28 18:00)·대상(대한민국 국민 누구나)·혜택(5,000원 상당 편의점 모바일 상품권 40명 추첨)을 확인했습니다. 참여: 안전점검이 우선 필요한 시설 유형 5가지 선택.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "국토안전관리원",
-    "ref": "https://ddalkak.work/events/kalis-small-facility-inspection-survey-2612",
-    "checkedAt": "2026-12-25"
-   },
-   "firstSeenAt": "2026-12-25",
-   "verification": "original"
-  },
-  {
-   "id": "ebs-csat-survey-2026",
-   "title": "2026 EBS 고객만족도 설문조사",
-   "host": "EBS",
-   "prizeTag": "네이버페이 5천원 400명",
-   "prizes": [
-    "네이버페이 포인트 쿠폰 5,000원 400명"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "설문",
-   "channel": "EBS 홈페이지 이벤트",
-   "url": "https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "2027.1.13~19 배송지 입력",
-   "winners": 400,
-   "minutes": null,
-   "login": null,
-   "highlight": "400명·한 달간",
-   "notes": "EBS 고객만족도 설문을 끝까지 완료하고 개인정보 활용에 동의해야 응모된다. 이벤트 기간 2026.11.26~12.28, 네이버페이 포인트 쿠폰 5,000원 400명. 당첨자는 2027.1.13~19 배송지를 입력해야 하고 경품은 1.22부터 발송.",
-   "source": {
-    "label": "기관 이벤트 페이지",
-    "checkedAt": "2026-12-11",
-    "ref": "ebs.co.kr 진행중 이벤트 (기간 2026.11.26~12.28, '네이버페이 포인트 쿠폰 5,000원 400명' 확인)"
-   },
-   "verification": "original"
-  },
-  {
-   "id": "kt-온마루-기대되는-콘텐츠-댓글이벤트",
-   "title": "KT 온마루 기대되는 콘텐츠 댓글이벤트",
-   "host": "KT",
-   "prizeTag": "올리브영 모바일상품권 5만 원 (5명) · CGV 기프트카드 1만 원 (30명)",
-   "prizes": [
-    "올리브영 모바일상품권 5만 원",
-    "CGV 기프트카드 1만 원"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/Dg7DNJBk_YB/",
-   "officialUrl": "https://www.instagram.com/p/Dg7DNJBk_YB/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.30(수) 댓글·DM",
-   "announceAt": "2026-12-30",
-   "winners": 35,
-   "minutes": 2,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "댓글",
-    "인스타그램 팔로우"
-   ],
-   "highlight": null,
-   "notes": "KT 공식 인스타그램(@kt.corp) 게시물에서 응모 기간(2026.12.14~12.28)·경품(올리브영 모바일상품권 5만 원 5명, CGV 기프트카드 1만 원 30명)·당첨자 발표(12.30)를 확인했습니다. 참여: KT 인스타그램 팔로우·게시글 좋아요 → 전시에서 가장 기대되는 콘텐츠 댓글.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "KT",
-    "ref": "https://ssalmeok.net/today/",
-    "checkedAt": "2026-12-24"
-   },
-   "firstSeenAt": "2026-12-24",
-   "verification": "original"
-  },
-  {
-   "id": "lull-magazine-건강한-습관",
-   "title": "건강한 습관",
-   "host": "lull magazine",
-   "prizeTag": "올리브영 2만원 5명",
-   "prizes": [
-    "올리브영 2만원 5명"
-   ],
-   "prizeCategory": "뷰티·패션",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DgrmMkQlDiD/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "",
-   "winners": 5,
-   "minutes": null,
-   "login": true,
-   "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 팔로우·건강한 습관 댓글",
-   "source": {
-    "label": "lull magazine",
-    "ref": "https://www.instagram.com/p/DgrmMkQlDiD/",
-    "checkedAt": "2026-12-14"
-   },
-   "verification": "original",
-   "officialUrl": "https://www.instagram.com/p/DgrmMkQlDiD/"
-  },
-  {
-   "id": "ok저축은행-익맨-새해맞이-굿즈-댓글-이벤트",
-   "title": "읏맨의 새해맞이 굿즈 댓글 이벤트",
-   "host": "OK저축은행",
-   "prizeTag": "최다 득표 읏맨 굿즈, 메가커피 아메리카노 모바일쿠폰 (20명)",
-   "prizes": [
-    "읏맨 굿즈",
-    "메가커피 아메리카노 모바일쿠폰"
-   ],
-   "prizeCategory": "굿즈·문화",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DhUMi2Zor0P/",
-   "officialUrl": "https://www.instagram.com/p/DhUMi2Zor0P/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "1.5(화)",
-   "announceAt": "2027-01-05",
-   "winners": 20,
-   "minutes": 2,
-   "login": true,
-   "eligibility": "누구나 (비공개 계정은 제외)",
-   "joinTags": [
-    "instagram",
-    "팔로우",
-    "댓글"
-   ],
-   "notes": "OK저축은행 읏맨(@hero_okman) 공식 인스타그램 게시물에서 기간(12.24~12.28)·경품(최다 득표 굿즈, 메가커피 아메리카노 모바일쿠폰 20명)·당첨자 발표(1.5)를 확인했습니다. 참여: 팔로우 → 다음에 가지고 싶은 읏맨 굿즈를 댓글로 작성.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "OK저축은행",
-    "ref": "https://ssalmeok.net/e/20261228-8d6973f4b6/",
-    "checkedAt": "2026-12-26"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-26"
-  },
-  {
-   "id": "겨울공주-군밤축제-조직위원회-제10회-겨울공주-군밤축제-날짜-맞추고-선물-받아가자",
-   "title": "제10회 겨울공주 군밤축제 날짜 맞추고 선물 받아가자!",
-   "host": "겨울공주 군밤축제 조직위원회",
-   "prizeTag": "배달의민족 1만원권 (30명)",
-   "prizes": [
-    "배달의민족 1만원권"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "퀴즈·투표",
-   "channel": "인스타그램 + 네이버 폼",
-   "url": "https://www.instagram.com/p/DgwbqAKxU02/",
-   "officialUrl": "https://www.instagram.com/p/DgwbqAKxU02/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.30(수)",
-   "announceAt": "2026-12-30",
-   "winners": 30,
-   "minutes": 3,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "instagram",
-    "팔로우",
-    "댓글",
-    "퀴즈",
-    "캡처"
-   ],
-   "notes": "겨울공주 군밤축제 공식 인스타그램(@gongju_gunbam_festival) 게시물에서 기간(12.10~12.28)·경품(배달의민족 1만원권, 30명)·발표(12.30)를 확인했습니다. 참여: 팔로우 캡처 + 축제 응원 댓글 캡처 + 축제 날짜 퀴즈 정답을 네이버폼에 제출.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "겨울공주 군밤축제 조직위원회",
-    "ref": "https://ssalmeok.net/e/20261228-d17b599a77/",
-    "checkedAt": "2026-12-27"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-27"
-  },
-  {
-   "id": "경기도-경기도청원-퀴즈-이벤트",
-   "title": "경기도청원 퀴즈 이벤트",
-   "host": "경기도",
-   "prizeTag": "메가MGC커피 더블 아이스 아메리카노 세트 (250명)",
-   "prizes": [
-    "메가MGC커피 더블 아이스 아메리카노 세트"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "퀴즈·투표",
-   "channel": "공식 페이지",
-   "url": "https://smore.im/form/qQkq85ygJU",
-   "formUrl": "https://smore.im/form/qQkq85ygJU",
-   "officialUrl": "https://pf.kakao.com/_xeQiQI/posts",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.29(화) 17시 경기도청 누리집 이벤트 소식란",
-   "announceAt": "2026-12-29",
-   "winners": 250,
-   "minutes": 2,
-   "login": null,
-   "eligibility": "누구나",
-   "joinTags": [
-    "퀴즈",
-    "스모어 폼"
-   ],
-   "highlight": null,
-   "notes": "경기도 공식 카카오톡 채널·공식 스레드 게시물에서 기간(2026.12.23~12.28)·경품(메가MGC커피 더블 아이스 아메리카노 세트, 250명 매체 통합 추첨)·발표(12.29 17시 경기도청 누리집 이벤트 소식란)를 확인했습니다. 참여: 이벤트 참여 폼(smore.im) 접속 → 제5차 국가철도망 구축계획안에 반영된 경기남부광역철도가 몇 호 청원인지 선택 제출.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "경기도",
-    "ref": "https://ssalmeok.net/e/20261228-889ca23fa9/",
-    "checkedAt": "2026-12-25"
-   },
-   "firstSeenAt": "2026-12-25",
-   "verification": "original"
-  },
-  {
-   "id": "경기문화재단-sns-만족도-조사-이벤트",
-   "title": "SNS 만족도 조사 이벤트",
-   "host": "경기문화재단",
-   "prizeTag": "GS25 모바일 상품권 2,000원권 (300명)",
-   "prizes": [
-    "GS25 모바일 상품권 2,000원권"
-   ],
-   "prizeCategory": "편의점·간식",
-   "joinType": "설문",
-   "channel": "블로그 + 구글 폼",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZEkNvsSC-AUp7UPAo_0B0KoZo0xmlur5A40WGzwvPJ0XlSg/viewform",
-   "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeZEkNvsSC-AUp7UPAo_0B0KoZo0xmlur5A40WGzwvPJ0XlSg/viewform",
-   "officialUrl": "https://blog.naver.com/ggcf-kr/224526420544",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.31(목)",
-   "announceAt": "2026-12-31",
-   "winners": 300,
-   "minutes": 3,
-   "login": false,
-   "eligibility": "누구나",
-   "joinTags": [
-    "설문",
-    "구글 폼"
-   ],
-   "highlight": null,
-   "notes": "경기문화재단 공식 블로그에서 참여 기간(2026.12.22~12.28)·경품(GS25 모바일 상품권 2천 원권, 300명)·당첨자 발표(12.31)·경품 발송(2027.1.4)을 확인했습니다. 참여: 구글 폼 링크 또는 QR코드로 접속해 설문 응답.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "경기문화재단",
-    "ref": "https://ddalkak.work/events/ggcf-sns-survey-2612",
-    "checkedAt": "2026-12-24"
-   },
-   "firstSeenAt": "2026-12-24",
-   "verification": "original"
-  },
-  {
-   "id": "경상남도-12월-연말-감사-소통-이벤트",
-   "title": "12월 연말 감사 소통 이벤트",
-   "host": "경상남도",
-   "prizeTag": "도미노피자 필라델피아 치즈스테이크 M+콜라 1명; 메가커피…",
-   "prizes": [
-    "도미노피자 필라델피아 치즈스테이크 M+콜라 1명; 메가커피 고구마라떼 10명"
-   ],
-   "prizeCategory": "외식·치킨",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DgZg5DAkrpZ/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "",
-   "winners": 11,
-   "minutes": null,
-   "login": true,
-   "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 공식 계정 팔로우 → 자동 DM·이벤트 게시물을 제외한 12월 게시물 좋아요 → 해당 일반 게시물에 댓글과 친구 언급",
-   "source": {
-    "label": "경상남도",
-    "ref": "https://www.instagram.com/p/DgZg5DAkrpZ/",
-    "checkedAt": "2026-12-14"
-   },
-   "verification": "original",
-   "officialUrl": "https://www.instagram.com/p/DgZg5DAkrpZ/"
-  },
-  {
-   "id": "경상일보-미리-메리-크리스마스-팔로우-이벤트",
-   "title": "미리 메리 크리스마스 팔로우 이벤트",
-   "host": "경상일보",
-   "prizeTag": "컴포즈커피 · 투썸플레이스 스초생 · 올리브영 모바일 상품권 1만원권 · 굽네치킨 기프티콘 · 농협 상품권 3만원권 · 삼성 무빙스타일 M5 (인원 미표기)",
-   "prizes": [
-    "컴포즈커피",
-    "투썸플레이스 스초생",
-    "올리브영 모바일 상품권 1만원권",
-    "굽네치킨 기프티콘",
-    "농협 상품권 3만원권",
-    "삼성 무빙스타일 M5"
-   ],
-   "prizeCategory": "기타",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/Df9DyRwktBY/",
-   "officialUrl": "https://www.instagram.com/p/Df9DyRwktBY/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.31(목) 게시물 및 개별 DM",
-   "announceAt": "2026-12-31",
-   "winners": null,
-   "minutes": 2,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "instagram",
-    "팔로우",
-    "댓글"
-   ],
-   "highlight": null,
-   "notes": "경상일보 공식 인스타그램 게시물에서 기간(2026.11.20~12.28)·경품(컴포즈커피, 투썸플레이스 스초생, 올리브영 모바일 상품권 1만원권, 굽네치킨 기프티콘, 농협 상품권 3만원권, 삼성 무빙스타일 M5, 인원 미표기)·당첨 발표(12.31)를 확인했습니다. 참여: 경상일보 인스타그램 팔로우 + '참여완료!'와 한마디 댓글(친구 태그 시 확률 UP).",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "경상일보",
-    "ref": "https://ssalmeok.net/e/20261228-542cd667dc/",
-    "checkedAt": "2026-12-25"
-   },
-   "firstSeenAt": "2026-12-25",
-   "verification": "original"
-  },
-  {
-   "id": "고흥군-연말결산-올해의-고흥-콘텐츠-투표",
-   "title": "연말결산 올해의 고흥 콘텐츠 투표",
-   "host": "고흥군",
-   "prizeTag": "정답상 투썸플레이스 스초생(R) (5명) · 참여상 올리브영 모바일상품권 5,000원 (50명)",
-   "prizes": [
-    "투썸플레이스 스초생(R)",
-    "올리브영 모바일상품권 5,000원"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "퀴즈·투표",
-   "channel": "블로그 + 네이버 폼",
-   "url": "https://form.naver.com/response/Fyl3iqdkqQS",
-   "formUrl": "https://form.naver.com/response/Fyl3iqdkqQS",
-   "officialUrl": "https://blog.naver.com/goheung-gun/224526815595",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.30(수)",
-   "announceAt": "2026-12-30",
-   "winners": 55,
-   "minutes": 3,
-   "login": false,
-   "eligibility": "누구나",
-   "joinTags": [
-    "투표",
-    "SNS 팔로우",
-    "네이버 폼"
-   ],
-   "highlight": null,
-   "notes": "고흥군 공식 블로그에서 기간(12.22~12.28)·발표(12.30)·경품(정답상 투썸플레이스 스초생(R) 5명, 참여상 올리브영 모바일상품권 5천 원 50명)을 확인했습니다. 참여: 고흥군 공식 SNS 팔로우 → 네이버 폼에서 부문별 투표·연락처 입력. 1인 1회.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "고흥군",
-    "ref": "https://ddalkak.work/events/goheung-content-vote-2612",
-    "checkedAt": "2026-12-24"
-   },
-   "firstSeenAt": "2026-12-24",
-   "verification": "original"
-  },
-  {
-   "id": "국가미세먼지정보센터-sns-만족도조사-event",
-   "title": "SNS 만족도조사 EVENT",
-   "host": "국가미세먼지정보센터",
-   "prizeTag": "네이버페이 상품권 5,000원권 (20명)",
-   "prizes": [
-    "네이버페이 상품권 5,000원권"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "설문",
-   "channel": "인스타그램 + 구글 폼",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf3FUF7WR0UUWeepfCoIDmF2wmbgbF47qLIdJPwXXLnP3bQXQ/viewform",
-   "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf3FUF7WR0UUWeepfCoIDmF2wmbgbF47qLIdJPwXXLnP3bQXQ/viewform",
-   "officialUrl": "https://blog.naver.com/airgokr1219/224524903489",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.30(수)",
-   "announceAt": "2026-12-30",
-   "winners": 20,
-   "minutes": 3,
-   "login": false,
-   "eligibility": "누구나",
-   "joinTags": [
-    "설문",
-    "인스타그램 팔로우",
-    "댓글",
-    "구글 폼"
-   ],
-   "highlight": null,
-   "notes": "국가미세먼지정보센터 공식 블로그에서 이벤트 기간(2026.12.21~12.28)·경품(네이버페이 상품권 5,000원권, 20명)·당첨자 발표(12.30)를 확인했습니다. 참여: 인스타그램 팔로우 → 구글 폼 설문 참여 → 이벤트 게시물에 ‘참여완료’ 댓글.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "국가미세먼지정보센터",
-    "ref": "https://ddalkak.work/events/air-sns-survey-2612",
-    "checkedAt": "2026-12-24"
-   },
-   "firstSeenAt": "2026-12-24",
-   "verification": "original"
-  },
-  {
-   "id": "국가유산돌봄-블로그-연계-짝꿍-찾기-퀴즈-이벤트",
-   "title": "국가유산돌봄 블로그 연계 짝꿍 찾기 퀴즈 이벤트",
-   "host": "국가유산돌봄",
-   "prizeTag": "CU 모바일 상품권 5,000원권 (30명)",
-   "prizes": [
-    "CU 모바일 상품권 5,000원권"
-   ],
-   "prizeCategory": "편의점·간식",
-   "joinType": "퀴즈·투표",
-   "channel": "네이버 블로그",
-   "url": "https://blog.naver.com/khs_dolbom/224529009511",
-   "officialUrl": "https://blog.naver.com/khs_dolbom/224529009511",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.30(수)",
-   "announceAt": "2026-12-30",
-   "winners": 30,
-   "minutes": 3,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "블로그 이웃",
-    "좋아요",
-    "댓글",
-    "퀴즈"
-   ],
-   "notes": "국가유산돌봄 공식 블로그에서 기간(2026.12.24~12.28)·경품(CU 모바일 상품권 5,000원권, 30명)·당첨자 발표(12.30)를 확인했습니다. 참여: '국가유산돌봄' 네이버 블로그 이웃 추가 → 게시글 좋아요 → 댓글로 퀴즈 정답 작성.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "국가유산돌봄",
-    "ref": "https://ssalmeok.net/e/20261228-53611c5201/",
-    "checkedAt": "2026-12-26"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-26"
-  },
-  {
-   "id": "국립호남권생물자원관-sns-만족도조사",
-   "title": "국립호남권생물자원관 SNS 이용 만족도 조사",
-   "host": "국립호남권생물자원관",
-   "prizeTag": "메가커피 HOT 아메리카노 (50명)",
-   "prizes": [
-    "메가커피 HOT 아메리카노 50명"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "설문",
-   "channel": "네이버 폼",
-   "url": "https://form.naver.com/response/FfwrcEo28VW",
-   "formUrl": "https://form.naver.com/response/FfwrcEo28VW",
-   "officialUrl": "https://blog.naver.com/h_nibr/224518764988",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.30(수)",
-   "announceAt": "2026-12-30",
-   "winners": 50,
-   "minutes": 4,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "설문",
-    "SNS"
-   ],
-   "highlight": null,
-   "notes": "주최 측 공식 블로그 원문(blog.naver.com/h_nibr/224518764988)에서 기간(12.16~12.28)·경품·발표일을 대조했습니다. 참여: SNS 만족도 설문 응답 후 제출.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "국립호남권생물자원관",
-    "ref": "https://ddalkak.work/events/hnibr-sns-satisfaction-survey-2612",
-    "checkedAt": "2026-12-17"
-   },
-   "firstSeenAt": "2026-12-17",
-   "verification": "original"
-  },
-  {
-   "id": "국무조정실-미로-탈출-이벤트",
-   "title": "미로 탈출 이벤트",
-   "host": "국무조정실",
-   "prizeTag": "편의점상품권 1만 원 (20명)",
-   "prizes": [
-    "편의점상품권 1만 원"
-   ],
-   "prizeCategory": "편의점·간식",
-   "joinType": "퀴즈·투표",
-   "channel": "블로그 + 네이버 폼",
-   "url": "https://form.naver.com/response/GxYGLWFGzzs",
-   "formUrl": "https://form.naver.com/response/GxYGLWFGzzs",
-   "officialUrl": "https://blog.naver.com/koreareg/224526929829",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.29(화)",
-   "announceAt": "2026-12-29",
-   "winners": 20,
-   "minutes": 3,
-   "login": false,
-   "eligibility": "누구나",
-   "joinTags": [
-    "퀴즈",
-    "블로그 이웃",
-    "댓글",
-    "네이버 폼"
-   ],
-   "highlight": null,
-   "notes": "국무조정실 공식 블로그에서 이벤트 기간(2026.12.22~12.28)·경품(편의점상품권 1만 원, 20명)·당첨자 발표(12.29)를 확인했습니다. 참여: 블로그 이웃 추가 → 미로 속 숨은 단어를 댓글로 작성 → 네이버 폼 작성.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "국무조정실",
-    "ref": "https://ddalkak.work/events/koreareg-maze-quiz-2612",
-    "checkedAt": "2026-12-24"
-   },
-   "firstSeenAt": "2026-12-24",
-   "verification": "original"
-  },
-  {
-   "id": "금천문화재단-금천하모니축제-구민-의견조사",
-   "title": "금천하모니축제 구민 의견조사",
-   "host": "금천문화재단",
-   "prizeTag": "5천원 상당 커피쿠폰 (100명)",
-   "prizes": [
-    "5천원 상당 커피쿠폰"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "설문",
-   "channel": "구글 폼",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScABmVp1OgGAXmB6z6nAAXPAvdrS0aFzXOMGoo56AahMK91WA/viewform",
-   "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLScABmVp1OgGAXmB6z6nAAXPAvdrS0aFzXOMGoo56AahMK91WA/viewform",
-   "officialUrl": "https://blog.naver.com/culture_geumcheon/224520324608",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "공지에 없음",
-   "announceAt": "",
-   "winners": 100,
-   "minutes": 5,
-   "login": false,
-   "eligibility": "금천구에 거주하거나 금천구에 직장·사업장이 있는 분",
-   "joinTags": [
-    "설문",
-    "로그인 없이"
-   ],
-   "highlight": null,
-   "notes": "주최 측 공식 공지(https://blog.naver.com/culture_geumcheon/224520324608)에서 기간·경품·발표일을 직접 대조했습니다. 참여: 설문 응모(구글 폼). 공지 제목에 참여기간 12/18~12/28이 표기되어 있고 본문 조사기간(26.12.18~12.28)과 일치합니다.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "금천문화재단",
-    "ref": "https://ddalkak.work/events/geumcheon-harmony-festival-survey-2612",
-    "checkedAt": "2026-12-19"
-   },
-   "firstSeenAt": "2026-12-19",
-   "verification": "original"
-  },
-  {
-   "id": "기술보증기금-k-bigx-사전-오픈-기념-이벤트",
-   "title": "K-BIGx 사전 오픈 기념 이벤트",
-   "host": "기술보증기금",
-   "prizeTag": "커피 모바일 쿠폰 (500명)",
-   "prizes": [
-    "커피 모바일 쿠폰"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "설문",
-   "channel": "블로그 + 네이버 폼",
-   "url": "https://form.naver.com/response/Dn6IPwfNWB2",
-   "formUrl": "https://form.naver.com/response/Dn6IPwfNWB2",
-   "officialUrl": "https://blog.naver.com/techkibo/224529022252",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.28(월) 이후 개별 안내",
-   "announceAt": "2026-12-28",
-   "winners": 500,
-   "minutes": 10,
-   "login": true,
-   "eligibility": "사업자등록번호로 기업혁신성장 보고서를 조회한 기업",
-   "joinTags": [
-    "설문",
-    "네이버 폼",
-    "회원가입",
-    "사업자등록번호 조회"
-   ],
-   "notes": "기술보증기금 공식 블로그에서 이벤트 기간(2026.12.21~12.28)·경품(커피 모바일 쿠폰, 500명)·당첨자 발표(12.28 이후 개별 안내)를 확인했습니다. 참여: K-BIGx 접속 → 기술보증기금 원플랫폼 회원가입·로그인 → 사업자등록번호로 기업혁신성장 보고서 조회 → 네이버 폼 만족도 설문 제출. 보고서 조회와 설문을 모두 마친 기업만 추첨 대상이며 사업자등록번호 1개당 1회 응모.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "기술보증기금",
-    "ref": "https://ddalkak.work/events/kibo-kbigx-survey-2612",
-    "checkedAt": "2026-12-26"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-26"
-  },
-  {
-   "id": "대한체육회-no-sports-no-future-퀴즈",
-   "title": "No sports, No future 국민 참여 이벤트",
-   "host": "대한체육회",
-   "prizeTag": "커피+케이크 모바일 기프티콘 (200명)",
-   "prizes": [
-    "커피+케이크 모바일 기프티콘 200명"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "퀴즈·투표",
-   "channel": "네이버 블로그 + 네이버 폼",
-   "url": "https://form.naver.com/response/5n9s6BatnmC",
-   "formUrl": "https://form.naver.com/response/5n9s6BatnmC",
-   "officialUrl": "https://blog.naver.com/sports_7330/224516665850",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "공지에 없음",
-   "winners": 200,
-   "minutes": 4,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "퀴즈"
-   ],
-   "highlight": null,
-   "notes": "주최 측 공식 블로그 원문(blog.naver.com/sports_7330/224516665850)에서 기간(12.15~12.28)·경품·인원을 대조했습니다. 참여: 경영전략 확산 캠페인 퀴즈 응답 후 제출.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "대한체육회",
-    "ref": "https://ddalkak.work/events/sports-nosports-nofuture-quiz-2612",
-    "checkedAt": "2026-12-17"
-   },
-   "firstSeenAt": "2026-12-17",
-   "verification": "original"
-  },
-  {
-   "id": "레뷰-황금-클로버-개수-맞히기-이벤트",
-   "title": "황금 클로버 개수 맞히기 이벤트",
-   "host": "레뷰",
-   "prizeTag": "스타벅스 기프티콘 (10명)",
-   "prizes": [
-    "스타벅스 기프티콘"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "퀴즈·투표",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/Dgd_3bEkzB1/",
-   "officialUrl": "https://www.instagram.com/p/Dgd_3bEkzB1/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.30(수) DM",
-   "announceAt": "2026-12-30",
-   "winners": 10,
-   "minutes": 2,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "퀴즈",
-    "댓글",
-    "인스타그램 팔로우"
-   ],
-   "highlight": null,
-   "notes": "레뷰 공식 인스타그램(@revu__official) 게시물에서 응모기간(2026.12.3~12.28)·경품(스타벅스 기프티콘, 10명)·발표일(12.30, 개별 DM)을 확인했습니다. 참여: 계정 팔로우·게시물 좋아요 → 쿠키 속 황금 클로버 개수 댓글.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "레뷰",
-    "ref": "https://ssalmeok.net/today/",
-    "checkedAt": "2026-12-24"
-   },
-   "firstSeenAt": "2026-12-24",
-   "verification": "original"
-  },
-  {
-   "id": "본아페티-크리스마스-댓글-이벤트",
-   "title": "크리스마스 댓글 이벤트",
-   "host": "본아페티",
-   "prizeTag": "원하는 본아페티 제품 1개 (당첨 인원 미명시)",
-   "prizes": [
-    "원하는 본아페티 제품 1개 (당첨 인원 미명시)"
-   ],
-   "prizeCategory": "기타",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/reel/Dgv90u4gCDX/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "",
-   "winners": null,
-   "minutes": null,
-   "login": true,
-   "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 본아페티 인스타그램 팔로우 → 댓글로 올해 해낸 것 자랑하기",
-   "source": {
-    "label": "본아페티",
-    "ref": "https://www.instagram.com/reel/Dgv90u4gCDX/",
-    "checkedAt": "2026-12-14"
-   },
-   "verification": "original",
-   "officialUrl": "https://www.instagram.com/reel/Dgv90u4gCDX/"
-  },
-  {
-   "id": "부산테크노파크-beis-연구장비-찾기-댓글-이벤트",
-   "title": "BEIS 연구장비 찾기 댓글 이벤트",
-   "host": "부산테크노파크",
-   "prizeTag": "네이버페이 5천원권 (100명)",
-   "prizes": [
-    "네이버페이 5천원권"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/Dg87sLaD130/",
-   "officialUrl": "https://www.instagram.com/p/Dg87sLaD130/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.31(목)",
-   "announceAt": "2026-12-31",
-   "winners": 100,
-   "minutes": 3,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "instagram",
-    "댓글"
-   ],
-   "notes": "부산테크노파크 공식 인스타그램 게시물에서 기간(~2026.12.28 23:59)·경품(네이버페이 5천원권, 추첨 100명)·당첨 발표(12.31 스토리)를 확인했습니다. 참여: BEIS 홈페이지에서 연구장비 검색 → 게시물에 업무·찾은 장비명·보유기관 댓글 작성.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "부산테크노파크",
-    "ref": "https://ssalmeok.net/e/20261228-fc35a88280/",
-    "checkedAt": "2026-12-26"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-26"
-  },
-  {
-   "id": "사-한국수산회-네이버페이-포인트-쿠폰-1만-원권",
-   "title": "네이버페이 포인트 쿠폰 1만 원권",
-   "host": "(사)한국수산회",
-   "prizeTag": "네이버페이 포인트 쿠폰 1만 원권",
-   "prizes": [
-    "네이버페이 포인트 쿠폰 1만 원권"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DgzmfD9kq1d",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12월 30일 예정",
-   "winners": 30,
-   "minutes": 5,
-   "login": true,
-   "highlight": null,
-   "notes": "주최 측 인스타그램 원문에서 확인. 참여: 어식백세 블로그 이웃 추가 또는 SNS 팔로우 → 네이버 폼 접속 후 인증샷 업로드 → 폼에 개인정보 입력 · 대상: 채널별 중복 참여 가능, 당첨은 1인 1회(입력 전화번호 기준), 발표일까지 팔로우·이웃 유지 필요",
-   "source": {
-    "label": "(사)한국수산회",
-    "ref": "https://www.instagram.com/p/DgzmfD9kq1d/",
-    "checkedAt": "2026-12-15"
-   },
-   "verification": "original",
-   "deadlinePrecision": "date",
-   "announceAt": "2026-12-30",
-   "officialUrl": "https://www.instagram.com/p/DgzmfD9kq1d/"
-  },
-  {
-   "id": "삼천리-삼천리-together-2026년-12월호-댓글-퀴즈-설문-이벤트",
-   "title": "삼천리 Together 2026년 12월호 댓글·퀴즈·설문 이벤트",
-   "host": "삼천리",
-   "prizeTag": "메가MGC커피 기프티콘, 20명",
-   "prizes": [
-    "메가MGC커피 기프티콘, 20명"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "설문",
-   "channel": "외부 폼",
-   "url": "https://moaform.com/q/0X8bTc",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "",
-   "winners": 20,
-   "minutes": null,
-   "login": false,
-   "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 퀴즈와 사보 만족도 설문, 이메일·전화번호 및 개인정보 동의. 기사 댓글과 앱 다운로드 참여 시 당첨 확률 상향 안내; 각 행동의 필수 여부 및 폼 후속 단계는 추가 확인 필요.",
-   "source": {
-    "label": "삼천리",
-    "ref": "https://moaform.com/q/0X8bTc",
-    "checkedAt": "2026-12-14"
-   },
-   "verification": "original",
-   "officialUrl": "https://moaform.com/q/0X8bTc"
-  },
-  {
-   "id": "서울시자살예방센터-노년-자살예방-영상-퀴즈",
-   "title": "노년 자살예방 영상 「내 일상의 따뜻한 연결」 시청 및 퀴즈 참여",
-   "host": "서울시자살예방센터",
-   "prizeTag": "다이소 5,000원 기프티콘 (300명)",
-   "prizes": [
-    "다이소 5,000원 기프티콘 300명"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "유튜브·구독",
-   "channel": "유튜브 + 구글 폼",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform",
-   "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform",
-   "officialUrl": "https://blog.naver.com/smaum1080/224515201026",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.29(화) 개별 문자",
-   "announceAt": "2026-12-29",
-   "winners": 300,
-   "minutes": 5,
-   "login": true,
-   "eligibility": "서울시민 및 노년 유관기관 종사자",
-   "joinTags": [
-    "유튜브",
-    "구독",
-    "퀴즈"
-   ],
-   "highlight": null,
-   "notes": "주최 측 공식 블로그 원문(blog.naver.com/smaum1080/224515201026)에서 운영기간(12.14~12.28)·경품·발표일을 대조했습니다. 참여: 유튜브 채널 '생명사랑 마음이음TV' 구독 + 영상 시청·좋아요 → 구글 폼에서 영상 관련 퀴즈 응답. 참여자 중 300명 무작위 추첨.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "서울시자살예방센터",
-    "ref": "https://ddalkak.work/events/smaum-senior-video-quiz-2612",
-    "checkedAt": "2026-12-17"
-   },
-   "firstSeenAt": "2026-12-17",
-   "verification": "original"
-  },
-  {
-   "id": "서울특별시-서울시-생활체육포털-홈페이지-만족도조사",
-   "title": "2026 서울시 생활체육포털 홈페이지 만족도조사",
-   "host": "서울특별시",
-   "prizeTag": "커피 쿠폰 (50명)",
-   "prizes": [
-    "커피 쿠폰"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "설문",
-   "channel": "블로그 + 구글 폼",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfYkNrrDTJfk4k3NPvZwKqwoJXp8dGNM7oL4_r1IFeWKcbKDQ/viewform",
-   "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfYkNrrDTJfk4k3NPvZwKqwoJXp8dGNM7oL4_r1IFeWKcbKDQ/viewform",
-   "officialUrl": "https://blog.naver.com/hot2hot2seoul/224529396978",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "",
-   "announceAt": null,
-   "winners": 50,
-   "minutes": 7,
-   "login": false,
-   "eligibility": "서울시 생활체육포털 이용자",
-   "joinTags": [
-    "설문",
-    "구글 폼",
-    "의견 작성"
-   ],
-   "notes": "서울특별시 공식 블로그에서 설문 기간(2026.12.21~12.28)·경품(커피 쿠폰, 50명 추첨)을 확인했습니다. 참여: 생활체육포털 홈페이지 살펴보기 → 구글 폼 설문 응답(방문 빈도·만족도·개선 의견) → 성별·연령대·거주 지역과 이름·휴대전화번호·이메일 입력 후 제출.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "서울특별시",
-    "ref": "https://ddalkak.work/events/seoul-sports-portal-survey-2612",
-    "checkedAt": "2026-12-26"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-26"
-  },
-  {
-   "id": "서울특별시교육청-내-알고리즘에-서울교육-on-팔로우-이벤트",
-   "title": "내 알고리즘에 서울교육 ON 팔로우 이벤트",
-   "host": "서울특별시교육청",
-   "prizeTag": "카카오톡 기프트카드 5천원 100명",
-   "prizes": [
-    "카카오톡 기프트카드 5천원 100명"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/Dgod42PjWbi/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "",
-   "winners": 100,
-   "minutes": null,
-   "login": true,
-   "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: @now_seouledu 팔로우 → '서울교육ON' 댓글 작성 → DM으로 받은 폼 링크에 정보 입력",
-   "source": {
-    "label": "서울특별시교육청",
-    "ref": "https://www.instagram.com/p/Dgod42PjWbi/",
-    "checkedAt": "2026-12-14"
-   },
-   "verification": "original",
-   "officialUrl": "https://www.instagram.com/p/Dgod42PjWbi/"
-  },
-  {
-   "id": "서울퍼스트치과-서울퍼스트치과와-함께하는-새해-다짐-이벤트",
-   "title": "서울퍼스트치과와 함께하는 새해 다짐 이벤트",
-   "host": "서울퍼스트치과",
-   "prizeTag": "컴포즈커피 아메리카노 쿠폰 (20명)",
-   "prizes": [
-    "컴포즈커피 아메리카노 쿠폰"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DhO976Zt2Mr/",
-   "officialUrl": "https://www.instagram.com/p/DhO976Zt2Mr/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "1.5(화) 이후 개별 DM",
-   "announceAt": "2027-01-05",
-   "winners": 20,
-   "minutes": 2,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "instagram",
-    "팔로우",
-    "좋아요",
-    "댓글"
-   ],
-   "notes": "서울퍼스트치과(@seoulfirstdc) 공식 인스타그램 게시물에서 기간(12.22~12.28)·경품(컴포즈커피 아메리카노 쿠폰, 20명)·발표(1.5 이후 개별 DM)를 확인했습니다. 참여: 팔로우 → 좋아요 → 구강건강을 위한 새해 다짐 댓글.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "서울퍼스트치과",
-    "ref": "https://ssalmeok.net/e/20261228-c2ceeccab3/",
-    "checkedAt": "2026-12-27"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-27"
-  },
-  {
-   "id": "소방청-2026-정책-인식도-조사",
-   "title": "2026 소방청 정책 및 인식도 조사",
-   "host": "소방청",
-   "prizeTag": "배달의민족 5,000원 상품권 (200명)",
-   "prizes": [
-    "배달의민족 5,000원 상품권 200명"
-   ],
-   "prizeCategory": "외식·치킨",
-   "joinType": "설문",
-   "channel": "네이버 블로그 + 설문 링크",
-   "url": "https://vvd.bz/bAo2",
-   "officialUrl": "https://blog.naver.com/safeppy/224518915837",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.31(목)",
-   "announceAt": "2026-12-31",
-   "winners": 200,
-   "minutes": 5,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "설문"
-   ],
-   "highlight": null,
-   "notes": "주최 측 공식 블로그 원문(blog.naver.com/safeppy/224518915837)에서 조사기간(12.15~12.28)·경품·발표일을 대조했습니다. 참여: 카드뉴스 QR 또는 링크로 설문 응답. 경품은 당첨자에게 개별 안내.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "소방청",
-    "ref": "https://ddalkak.work/events/nfa-policy-awareness-survey-2612",
-    "checkedAt": "2026-12-17"
-   },
-   "firstSeenAt": "2026-12-17",
-   "verification": "original"
-  },
-  {
-   "id": "아웃백-점보-랍스테이크-토마호크-에디션-퀴즈-이벤트",
-   "title": "점보 랍스테이크 토마호크 에디션 퀴즈 이벤트",
-   "host": "아웃백 스테이크하우스",
-   "prizeTag": "아웃백 디지털 기프트카드 3만 원권 (3명)",
-   "prizes": [
-    "아웃백 디지털 기프트카드 3만 원권"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DhM_8VQwSNA/",
-   "officialUrl": "https://www.instagram.com/p/DhM_8VQwSNA/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "1.4(월) 개별 DM",
-   "announceAt": "2027-01-04",
-   "winners": 3,
-   "minutes": 2,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "instagram",
-    "댓글",
-    "퀴즈"
-   ],
-   "notes": "아웃백 스테이크하우스(@outbackkorea) 공식 인스타그램 게시물에서 기간(2026.12.21~12.28)·경품(아웃백 디지털 기프트카드 3만원권, 3명)·발표(2027.1.4 개별 DM)를 확인했습니다. 참여: 빈칸 퀴즈(다섯 글자, 게시물 이미지에 힌트) 정답을 댓글로. 비공개 계정은 당첨에서 제외될 수 있습니다.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "아웃백 스테이크하우스",
-    "ref": "https://ssalmeok.net/e/20261228-a668011e5c/",
-    "checkedAt": "2026-12-28"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-28"
-  },
-  {
-   "id": "우정사업본부-우식이에게-소원을-말해봐-크리스마스-이벤트",
-   "title": "우식이에게 소원을 말해봐! 크리스마스 이벤트",
-   "host": "우정사업본부",
-   "prizeTag": "투썸플레이스 카페라떼 R (20명)",
-   "prizes": [
-    "투썸플레이스 카페라떼 R"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DhO87K_yAQK/",
-   "officialUrl": "https://www.instagram.com/p/DhO87K_yAQK/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.30(수)",
-   "announceAt": "2026-12-30",
-   "winners": 20,
-   "minutes": 2,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "instagram",
-    "팔로우",
-    "좋아요",
-    "댓글"
-   ],
-   "notes": "우체국(우정사업본부) 공식 인스타그램 게시물에서 기간(2026.12.22~12.28)·경품(투썸플레이스 카페라떼 R, 20명)·당첨자 발표(12.30)를 확인했습니다. 참여: 팔로우·좋아요 → 댓글로 2027년 이루고 싶은 소원 작성.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "우정사업본부",
-    "ref": "https://ssalmeok.net/e/20261228-22f5787629/",
-    "checkedAt": "2026-12-26"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-26"
-  },
-  {
-   "id": "평택시-블로그-이웃추가-이벤트",
-   "title": "블로그 이웃추가 이벤트",
-   "host": "평택시",
-   "prizeTag": "아메리카노 기프티콘 (50명)",
-   "prizes": [
-    "아메리카노 기프티콘"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "가입·방문",
-   "channel": "블로그 + 네이버 폼",
-   "url": "https://form.naver.com/response/HvWIpozzOmx",
-   "formUrl": "https://form.naver.com/response/HvWIpozzOmx",
-   "officialUrl": "https://blog.naver.com/pt_story/224525116446",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "",
-   "announceAt": "",
-   "winners": 50,
-   "minutes": 2,
-   "login": false,
-   "eligibility": "누구나",
-   "joinTags": [
-    "블로그 이웃",
-    "인증샷 제출",
-    "네이버 폼"
-   ],
-   "highlight": null,
-   "notes": "평택시 공식 블로그에서 이벤트 기간(2026.12.21~12.28)·경품(아메리카노 기프티콘, 추첨 50명)을 확인했습니다. 참여: 평택시 블로그 이웃 추가(기존 이웃은 ‘이웃 중’ 화면 캡처) → 네이버 폼에 인증샷 제출.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "평택시",
-    "ref": "https://ddalkak.work/events/pyeongtaek-blog-neighbor-2612",
-    "checkedAt": "2026-12-24"
-   },
-   "firstSeenAt": "2026-12-24",
-   "verification": "original"
-  },
-  {
-   "id": "한경국립대학교-정보전산원-2026학년도-정보화서비스-만족도조사",
-   "title": "2026학년도 정보화서비스 만족도조사",
-   "host": "한경국립대학교 정보전산원",
-   "prizeTag": "2만원 상당 모바일 상품권 추첨 20명",
-   "prizes": [
-    "2만원 상당 모바일 상품권 추첨 20명"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "설문",
-   "channel": "구글 폼",
-   "url": "https://forms.gle/4aBuVPTyKduvtNWL6",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "",
-   "winners": 20,
-   "minutes": 2,
-   "login": false,
-   "highlight": null,
-   "notes": "주최 측 공지에서 원문을 확인했습니다. 참여: 구글폼(forms.gle/4aBuVPTyKduvtNWL6) 설문 응답(약 2분). 재학생·교직원 중 20명 추첨 모바일 상품권 2만원.",
-   "source": {
-    "label": "한경국립대학교 정보전산원",
-    "checkedAt": "2026-12-14",
-    "ref": "https://www.hknu.ac.kr/bbs/kor/69/100457/artclView.do"
-   },
-   "verification": "original",
-   "officialUrl": "https://www.hknu.ac.kr/bbs/kor/69/100457/artclView.do",
-   "eligibility": "한경국립대학교 재학생·교직원"
-  },
-  {
-   "id": "한국건설기술연구원-건설연에-바란다-새해-응원-댓글-이벤트",
-   "title": "건설연에 바란다 새해 응원 댓글 이벤트",
-   "host": "한국건설기술연구원",
-   "prizeTag": "네이버페이 포인트 3,000원권 (100명)",
-   "prizes": [
-    "네이버페이 포인트 3,000원권"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "댓글·SNS",
-   "channel": "블로그 + 구글 폼",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfH8SCTpb9aAidpt5CNtuefy9WCh73C-FouRYTg88PLNboYOQ/viewform",
-   "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfH8SCTpb9aAidpt5CNtuefy9WCh73C-FouRYTg88PLNboYOQ/viewform",
-   "officialUrl": "https://blog.naver.com/feel_kict/224525035470",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.30(수) 건설연 블로그",
-   "announceAt": "2026-12-30",
-   "winners": 100,
-   "minutes": 3,
-   "login": false,
-   "eligibility": "누구나",
-   "joinTags": [
-    "댓글",
-    "블로그 이웃",
-    "구글 폼"
-   ],
-   "highlight": null,
-   "notes": "한국건설기술연구원 공식 블로그에서 참여 기간(12/21~12/28)·경품(네이버페이 포인트 3,000원권, 총 100명)·당첨자 발표(12/30, 블로그 공지)를 확인했습니다. 참여: 블로그 이웃 추가 → 2027년 보고 싶은 콘텐츠 댓글 → 구글 폼 제출(모두 완료해야 응모).",
-   "source": {
-    "discovery": "딸깍",
-    "label": "한국건설기술연구원",
-    "ref": "https://ddalkak.work/events/kict-newyear-comment-2612",
-    "checkedAt": "2026-12-24"
-   },
-   "firstSeenAt": "2026-12-24",
-   "verification": "original"
-  },
-  {
-   "id": "한국농수산식품유통공사-at-홍보동영상-시청-이벤트",
-   "title": "홍보동영상 시청 이벤트",
-   "host": "한국농수산식품유통공사(aT)",
-   "prizeTag": "뚜레쥬르 모바일쿠폰 1만 원권 (200명)",
-   "prizes": [
-    "뚜레쥬르 모바일쿠폰 1만 원권"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "유튜브·구독",
-   "channel": "유튜브 + 구글 폼",
-   "url": "https://forms.gle/TPYXSkG5xMyVCcvr9",
-   "formUrl": "https://forms.gle/TPYXSkG5xMyVCcvr9",
-   "officialUrl": "https://www.youtube.com/watch?v=hHbvzJpoM2E",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.29(화)~12.31(목) 경품 발송",
-   "announceAt": "2026-12-29",
-   "winners": 200,
-   "minutes": 5,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "youtube",
-    "구독",
-    "퀴즈",
-    "구글 폼"
-   ],
-   "notes": "한국농수산식품유통공사(aT) 공식 유튜브 영상 설명란에서 기간(2026.12.14~12.28)·경품(뚜레쥬르 모바일쿠폰 1만원권, 200명 추첨)·경품 발송(12.29~12.31)을 확인했습니다. 참여: aT 공식 유튜브 구독 캡처 → 홍보영상 속 퀴즈 정답 확인 → 구글폼에 인증샷·정답·응모자 정보 제출(구글 로그인 필요).",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "한국농수산식품유통공사(aT)",
-    "ref": "https://ssalmeok.net/e/20261228-0670409e3e/",
-    "checkedAt": "2026-12-27"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-27"
-  },
-  {
-   "id": "한국수산회-sns-팔로우-이벤트",
-   "title": "SNS 팔로우 이벤트",
-   "host": "한국수산회",
-   "prizeTag": "네이버페이 포인트 쿠폰 1만원권 (30명)",
-   "prizes": [
-    "네이버페이 포인트 쿠폰 1만원권"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "댓글·SNS",
-   "channel": "네이버 폼",
-   "url": "https://form.naver.com/response/7PKc3JB2SGO",
-   "formUrl": "https://form.naver.com/response/7PKc3JB2SGO",
-   "officialUrl": "https://blog.naver.com/korfish01/224511168588",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.30(수)",
-   "announceAt": "2026-12-30",
-   "winners": 30,
-   "minutes": 3,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "댓글·SNS",
-    "SNS 계정"
-   ],
-   "highlight": null,
-   "notes": "주최 측 공식 블로그 원문(https://blog.naver.com/korfish01/224511168588)에서 기간·경품·발표일을 대조했습니다. 참여: 팔로우 응모(네이버 폼).",
-   "source": {
-    "discovery": "딸깍",
-    "label": "한국수산회",
-    "ref": "https://ddalkak.work/events/korfish-sns-follow-2612",
-    "checkedAt": "2026-12-18"
-   },
-   "firstSeenAt": "2026-12-18",
-   "verification": "original"
-  },
-  {
-   "id": "한국원자력환경공단-청정누리-겨울맞이-미리친구-카카오톡-채널-친구-추가-이벤트",
-   "title": "청정누리 겨울맞이 미리친구 카카오톡 채널 친구 추가 이벤트",
-   "host": "한국원자력환경공단",
-   "prizeTag": "투썸플레이스 아이스 아메리카노(R) 기프티콘 (40명)",
-   "prizes": [
-    "투썸플레이스 아이스 아메리카노(R) 기프티콘"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "가입·방문",
-   "channel": "블로그 + 카카오톡 채널 + 네이버 폼",
-   "url": "https://form.naver.com/response/8uGdlE0mv7l",
-   "formUrl": "https://form.naver.com/response/8uGdlE0mv7l",
-   "officialUrl": "https://blog.naver.com/yeskrmc/224526463204",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "",
-   "announceAt": "",
-   "winners": 40,
-   "minutes": 2,
-   "login": false,
-   "eligibility": "한국원자력환경공단 카카오톡 채널 신규 추가자",
-   "joinTags": [
-    "카카오톡 채널",
-    "인증샷 제출",
-    "네이버 폼"
-   ],
-   "highlight": null,
-   "notes": "한국원자력환경공단 공식 블로그에서 이벤트 기간(2026.12.22~12.28)·대상(카카오톡 채널 신규 추가자, 12월 중 신규 추가 내역 인정)·경품(투썸플레이스 아이스 아메리카노(R) 기프티콘, 총 40명)을 확인했습니다. 참여: 채널 추가 → 웰컴 메시지 캡처(추가 날짜 포함) → 네이버 폼 제출. 별도 발표 없이 개별 발송.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "한국원자력환경공단",
-    "ref": "https://ddalkak.work/events/korad-kakao-friend-2612",
-    "checkedAt": "2026-12-24"
-   },
-   "firstSeenAt": "2026-12-24",
-   "verification": "original"
-  },
-  {
-   "id": "한화자산운용-올해도-수고했어-파인아-댓글-이벤트",
-   "title": "올해도 수고했어, 파인아! 댓글 이벤트",
-   "host": "한화자산운용",
-   "prizeTag": "투썸플레이스 아메리카노 R (10명)",
-   "prizes": [
-    "투썸플레이스 아메리카노 R"
-   ],
-   "prizeCategory": "커피·음료",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램",
-   "url": "https://www.instagram.com/p/DhOt4fUjgdC/",
-   "officialUrl": "https://www.instagram.com/p/DhOt4fUjgdC/",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "1.4(월) 개별 안내",
-   "announceAt": "2027-01-04",
-   "winners": 10,
-   "minutes": 2,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "instagram",
-    "팔로우",
-    "좋아요",
-    "댓글"
-   ],
-   "notes": "한화자산운용 파인(@pine.fund) 공식 인스타그램 게시물에서 기간(~12.28)·경품(투썸플레이스 아메리카노 R, 10명 추첨)·발표(1.4 개별 안내)를 확인했습니다. 참여: 팔로우 → 좋아요 → 올해의 나에게 전하고 싶은 말 댓글.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "한화자산운용",
-    "ref": "https://ssalmeok.net/e/20261228-bc0f160d9a/",
-    "checkedAt": "2026-12-27"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-27"
-  },
-  {
-   "id": "해양수산부-연안상식-퀴즈-이벤트",
-   "title": "연안상식 퀴즈 이벤트",
-   "host": "해양수산부",
-   "prizeTag": "기프티콘 5,000원 상당 (100명)",
-   "prizes": [
-    "기프티콘 (5,000원 상당)"
-   ],
-   "prizeCategory": "기타",
-   "joinType": "퀴즈·투표",
-   "channel": "공식 페이지",
-   "url": "https://coast.mof.go.kr/coastScene/event/quiz.do",
-   "officialUrl": "https://coast.mof.go.kr/coastScene/event/quiz.do",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "",
-   "announceAt": "",
-   "winners": 100,
-   "minutes": 2,
-   "login": false,
-   "eligibility": "누구나",
-   "joinTags": [
-    "퀴즈",
-    "공식 홈페이지"
-   ],
-   "notes": "해양수산부 연안포털 퀴즈 이벤트 페이지에서 기간(2026.12.17~12.28)을, 같은 페이지 팝업 포스터에서 '정답을 맞추신 분들 중 추첨을 통해 100분께 기프티콘(5,000원 상당)'을 확인했습니다. 참여: 연안포털 해수욕장 안전·이용정보 관련 4지선다 정답과 이름·휴대폰 번호 입력, 개인정보 수집·이용 동의 후 등록.",
-   "source": {
-    "discovery": "쌀먹냥",
-    "label": "해양수산부",
-    "ref": "https://ssalmeok.net/e/20261228-2dfbce88fb/",
-    "checkedAt": "2026-12-28"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-28"
-  },
-  {
-   "id": "해양환경공단-보령-바다-입소문-내기-특별-이벤트",
-   "title": "보령 바다 입소문 내기 특별 이벤트",
-   "host": "해양환경공단",
-   "prizeTag": "온누리상품권 1만원권 (182명)",
-   "prizes": [
-    "온누리상품권 1만원권"
-   ],
-   "prizeCategory": "상품권·포인트",
-   "joinType": "댓글·SNS",
-   "channel": "인스타그램 + 네이버 폼",
-   "url": "https://form.naver.com/response/FHnDeexmv7X",
-   "formUrl": "https://form.naver.com/response/FHnDeexmv7X",
-   "officialUrl": "https://blog.naver.com/koempr/224529327142",
-   "deadline": "2026-12-28T23:59:00+09:00",
-   "deadlinePrecision": "date",
-   "deadlineLabel": "12.28(월)",
-   "announceLabel": "12.29(화)",
-   "announceAt": "2026-12-29",
-   "winners": 182,
-   "minutes": 5,
-   "login": true,
-   "eligibility": "누구나",
-   "joinTags": [
-    "댓글",
-    "SNS 팔로우",
-    "해시태그 댓글",
-    "네이버 폼"
-   ],
-   "notes": "해양환경공단 공식 블로그에서 이벤트 기간(2026.12.24~12.28)·경품(온누리상품권 1만 원권, 182명)·당첨자 발표(12.29 개별 안내)를 확인했습니다. 참여: 해양환경공단 SNS 팔로우·게시글 좋아요 → 보령 숨은 관광지 소개와 함께 가고 싶은 친구 태그 댓글(필수 해시태그 포함) → 네이버 폼 신청서 제출.",
-   "source": {
-    "discovery": "딸깍",
-    "label": "해양환경공단",
-    "ref": "https://ddalkak.work/events/koem-boryeong-sea-comment-2612",
-    "checkedAt": "2026-12-26"
-   },
-   "highlight": null,
-   "verification": "original",
-   "firstSeenAt": "2026-12-26"
-  },
   {
    "id": "경상북도교육청-sns-만족도-조사-이벤트",
    "title": "SNS 만족도 조사 이벤트",
@@ -1553,6 +86,45 @@
    },
    "firstSeenAt": "2026-12-24",
    "verification": "original"
+  },
+  {
+   "id": "lg유플러스-기업-블로그-초성-퀴즈-댓글-이벤트",
+   "title": "LG유플러스 기업 블로그 초성 퀴즈 댓글 이벤트",
+   "host": "LG유플러스",
+   "prizeTag": "올리브영 모바일 상품권 1만원 (10명)",
+   "prizes": [
+    "올리브영 모바일 상품권 1만원"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "퀴즈·투표",
+   "channel": "네이버 블로그",
+   "url": "https://blog.naver.com/lguplusbusiness/224526509324",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.29(화)",
+   "announceLabel": "1.5(화) 댓글 발표",
+   "announceAt": "2027-01-05",
+   "winners": 10,
+   "minutes": 3,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "블로그 이웃",
+    "좋아요",
+    "댓글",
+    "퀴즈"
+   ],
+   "notes": "LG Uplus Enterprise 공식 네이버 블로그 글에서 기간(2026.12.22~12.29)·경품(올리브영 모바일 상품권 1만원, 10명)·발표(원문 표기 2026.01.05(화) 댓글 발표)를 확인했습니다. 참여: 블로그 이웃 추가 → 게시글 공감 → 글 끝 초성 퀴즈 정답을 공개 댓글로. 발표일은 원문의 연도 표기를 오기로 보고 2027.1.5로 기록했습니다. 개인정보는 운영·제휴업체(온더플래닛)에 처리 위탁된다고 안내되어 있습니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "LG유플러스",
+    "ref": "https://ssalmeok.net/e/20261229-5a1128f3b9/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://blog.naver.com/lguplusbusiness/224526509324"
   },
   {
    "id": "건설근로자공제회-건설근로자공제회와-함께하는-겨울철-낱말-퀴즈-이벤트",
@@ -1808,6 +380,85 @@
    "firstSeenAt": "2026-12-26"
   },
   {
+   "id": "셀트리온-잊지-못할-크리스마스-사연-댓글-이벤트",
+   "title": "잊지 못할 크리스마스 사연 댓글 이벤트",
+   "host": "셀트리온",
+   "prizeTag": "투썸플레이스 5천원권 (20명)",
+   "prizes": [
+    "투썸플레이스 5천원권"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DhPeLMBx6Ma/",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.29(화)",
+   "announceLabel": "12.30(수) 스토리·개별 DM",
+   "announceAt": "2026-12-30",
+   "winners": 20,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "팔로우",
+    "좋아요",
+    "댓글"
+   ],
+   "notes": "셀트리온 공식 인스타그램(@celltrion_official) 게시물에서 기간(2026.12.22~12.29)·경품(투썸플레이스 5천원권, 20명)·발표(2026.12.30 스토리 및 개별 DM)를 확인했습니다. 참여: 계정 팔로우 → 게시물 좋아요 → 잊지 못할 크리스마스 사연을 댓글로. 기간 내 팔로우 취소·댓글 삭제 시 당첨 제외될 수 있습니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "셀트리온",
+    "ref": "https://ssalmeok.net/e/20261229-d402fff16b/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.instagram.com/p/DhPeLMBx6Ma/"
+  },
+  {
+   "id": "오피스디포-2026-연말-이벤트-올해-사무실에서-가장-잘-쓴-아이템",
+   "title": "2026 연말 이벤트 - 올해 사무실에서 가장 잘 쓴 아이템은?",
+   "host": "오피스디포",
+   "prizeTag": "네이버페이 1만원권 (10명)",
+   "prizes": [
+    "네이버페이 1만원권"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "네이버 블로그 + 네이버 폼",
+   "url": "https://form.naver.com/response/KEGIoPIwbgY",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.29(화)",
+   "announceLabel": "12.31(목) 블로그 공지",
+   "announceAt": "2026-12-31",
+   "winners": 10,
+   "minutes": 3,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "블로그 이웃",
+    "좋아요",
+    "댓글",
+    "네이버 폼"
+   ],
+   "notes": "오피스디포 공식 네이버 블로그 공지에서 기간(2026.12.23~12.29)·경품(네이버페이 1만원권, 추첨 10명)·발표(12.31 블로그 공지)를 확인했습니다. 참여: 블로그 이웃 추가 → 게시글 공감 → 댓글로 올해 사무실에서 가장 잘 쓴 아이템 남기기 → 네이버폼에 이름·연락처 입력(동의 포함). 네 가지를 모두 완료해야 응모됩니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "오피스디포",
+    "ref": "https://ssalmeok.net/e/20261229-8cf1245797/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "formUrl": "https://form.naver.com/response/KEGIoPIwbgY",
+   "officialUrl": "https://blog.naver.com/officedepot_blog/224527524393"
+  },
+  {
    "id": "인천광역시-미추홀구-새해-덕담-이벤트",
    "title": "미추홀구 새해 덕담 이벤트",
    "host": "인천광역시 미추홀구",
@@ -2004,6 +655,43 @@
    },
    "firstSeenAt": "2026-12-24",
    "verification": "original"
+  },
+  {
+   "id": "한국환경공단-2026년-에어코리아-고객만족도-조사",
+   "title": "2026년 에어코리아 고객만족도 조사",
+   "host": "한국환경공단",
+   "prizeTag": "GS25 모바일 상품권 5,000원 (200명)",
+   "prizes": [
+    "GS25 모바일 상품권 5,000원"
+   ],
+   "prizeCategory": "편의점·간식",
+   "joinType": "설문",
+   "channel": "공식 페이지",
+   "url": "https://www.airkorea.or.kr/web/eventPopup",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.29(화)",
+   "announceLabel": "",
+   "announceAt": "",
+   "winners": 200,
+   "minutes": 5,
+   "login": false,
+   "eligibility": "누구나",
+   "joinTags": [
+    "설문",
+    "공식 홈페이지"
+   ],
+   "notes": "에어코리아 공식 설문 페이지에서 설문기간(2026.12.23~12.29)·경품(참여자 중 200명 추첨, GS25 모바일 상품권 5,000원)을 확인했습니다. 참여: 에어코리아 누리집·앱·OpenAPI 이용 만족도 등 설문 응답 후 이름·휴대전화번호 입력. 개인정보 동의자만 경품 추첨 대상이며 중복 참여는 불가합니다. 발표일은 원문에 표기되어 있지 않습니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "한국환경공단",
+    "ref": "https://ssalmeok.net/e/20261229-330905caaf/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.airkorea.or.kr/web/eventPopup"
   },
   {
    "id": "화성시문화관광재단-초성퀴즈-코리요의-특별한-선물",
@@ -2229,6 +917,43 @@
    },
    "firstSeenAt": "2026-12-21",
    "verification": "original"
+  },
+  {
+   "id": "모두의-ai-칭찬왕-신청하기",
+   "title": "모두의 AI 칭찬왕 신청하기",
+   "host": "과학기술정보통신부·정보통신산업진흥원",
+   "prizeTag": "3만 원 상품권 (150명: SKT·카카오·KT 컨소시엄 각 50명)",
+   "prizes": [
+    "3만 원 상품권 (SKT·카카오·KT 컨소시엄 각 50건)"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "설문",
+   "channel": "공식 페이지",
+   "url": "https://ai4all.go.kr/page/press/experience/praise",
+   "deadline": "2026-12-30T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.30(수)",
+   "announceLabel": "",
+   "announceAt": "",
+   "winners": 150,
+   "minutes": 5,
+   "login": null,
+   "eligibility": "관심 있는 국민 누구나",
+   "joinTags": [
+    "설문",
+    "체험 후기"
+   ],
+   "notes": "모두의 AI 공식 누리집의 '모두의 AI 칭찬왕 신청하기' 페이지에서 기간(2026.12.15~12.30)·경품(SKT·카카오·KT 컨소시엄 각 50건 선정, 건당 3만 원 상품권)·대상(관심 있는 국민 누구나)을 확인했습니다. 참여: 모두의 AI 서비스(SKT A.ll·카카오 톡톡박사·KT 이음큐브) 중 하나를 써 보고 칭찬왕 신청 페이지의 네이버폼에 질문·답변·칭찬 사례 제출(서비스별 1건, 최대 3건). 발표일은 원문에 표기되어 있지 않습니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "과학기술정보통신부·정보통신산업진흥원",
+    "ref": "https://ssalmeok.net/e/20261230-cee89e468a/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://ai4all.go.kr/page/press/experience/praise"
   },
   {
    "id": "민주화운동기념관-sns-이용-및-만족도-조사-이벤트",
@@ -2484,6 +1209,45 @@
    "verification": "original"
   },
   {
+   "id": "정부24-개선-의견-이벤트-2026",
+   "title": "정부24 개선 의견 남기고 네이버페이 받아가세요!",
+   "host": "행정안전부 정부24",
+   "prizeTag": "네이버페이 1만원권 (400명)",
+   "prizes": [
+    "네이버페이 1만원권"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "설문",
+   "channel": "공식 페이지",
+   "url": "https://intraplus.gov.kr/mngpor/otsd/surveyMng/srvyUrl.do?param=6d454e1b8902a98ce3a262f056e443932682f8aef8e9b22071cfa111b3d3db38:6c60e1d6e425c35b8af67a9d8dbe4949:lHdVIpeyQ1mgAUY+ndvITspRZJaiHMplLsImCR3IfHAMOfs4LUqozbvhd/9CLPalD1WoqpjxokIDjcjli6WuNA==",
+   "deadline": "2026-12-30T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.30(수)",
+   "announceLabel": "2027년 1월 3주차 개별 안내",
+   "announceAt": "",
+   "winners": 400,
+   "minutes": 4,
+   "login": true,
+   "eligibility": "정부24 회원 누구나",
+   "joinTags": [
+    "설문",
+    "로그인",
+    "의견 작성"
+   ],
+   "notes": "정부24 공식 네이버 블로그 공지에서 기간(2026.12.11~12.30)·경품(네이버페이 상품권 1만원권, 400명 선정)·발표(2027년 1월 3주차 개별 안내 및 블로그)를 확인했습니다. 참여: 정부24 회원 로그인 후 공지의 이벤트 링크 접속 → 온동네돌봄·모바일신분증·AI국민비서 검색·정부24 서비스 중 의견 작성 → 개인정보 수집·이용 동의 후 제출. 구체적 이용 경험·개선 의견이 포함된 응모만 유효하며 1인 1회만 지급됩니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "행정안전부 정부24",
+    "ref": "https://ssalmeok.net/e/20261230-7d521cbed8/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "formUrl": "https://intraplus.gov.kr/mngpor/otsd/surveyMng/srvyUrl.do?param=6d454e1b8902a98ce3a262f056e443932682f8aef8e9b22071cfa111b3d3db38:6c60e1d6e425c35b8af67a9d8dbe4949:lHdVIpeyQ1mgAUY+ndvITspRZJaiHMplLsImCR3IfHAMOfs4LUqozbvhd/9CLPalD1WoqpjxokIDjcjli6WuNA==",
+   "officialUrl": "https://blog.naver.com/korea_gov/224511579543"
+  },
+  {
    "id": "즐거운건강-2027-건강결심-댓글-이벤트",
    "title": "2027 건강결심 댓글 이벤트",
    "host": "즐거운건강",
@@ -2620,6 +1384,46 @@
    "highlight": null,
    "verification": "original",
    "firstSeenAt": "2026-12-27"
+  },
+  {
+   "id": "하남시의회-연말-이벤트",
+   "title": "하남시의회 연말 이벤트",
+   "host": "하남시의회",
+   "prizeTag": "투썸 5,000원 상품권 (30명)",
+   "prizes": [
+    "투썸 5,000원 상품권"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램 + 네이버 폼",
+   "url": "https://www.instagram.com/p/DhWjC-_mS9H/",
+   "deadline": "2026-12-30T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.30(수)",
+   "announceLabel": "12.31(목)",
+   "announceAt": "2026-12-31",
+   "winners": 30,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "댓글",
+    "캡처",
+    "네이버 폼"
+   ],
+   "notes": "하남시의회 공식 인스타그램(@hncouncil) 게시물에서 기간(2026.12.25~12.30)·경품(투썸 5,000원 상품권, 30명 추첨)·발표(12.31)를 확인했습니다. 참여: 인스타그램 이벤트 게시물에 2027년 새해 결심 한마디 댓글 → 게시글과 댓글을 함께 캡처 → 이벤트용 네이버 폼에 업로드.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "하남시의회",
+    "ref": "https://ssalmeok.net/e/20261230-9ba983b54c/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "formUrl": "https://form.naver.com/response/RPuBxbG02S",
+   "officialUrl": "https://www.instagram.com/p/DhWjC-_mS9H/"
   },
   {
    "id": "한국보건의료연구원-neca-심청전-초성-퀴즈-이벤트",
@@ -2793,6 +1597,43 @@
    },
    "verification": "original",
    "officialUrl": "https://www.instagram.com/p/Dgg3fpxj_vA/"
+  },
+  {
+   "id": "광주백범기념관-2026년-12월-이달의-나라사랑-퀴즈",
+   "title": "2026년 12월 이달의 나라사랑 퀴즈",
+   "host": "광주백범기념관",
+   "prizeTag": "모바일 문화상품권 5,000원 (10명)",
+   "prizes": [
+    "모바일 문화상품권 5,000원"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "퀴즈·투표",
+   "channel": "공식 페이지",
+   "url": "https://gjkimkoo.or.kr/theme/actstyle/html/sub5/01.php",
+   "deadline": "2026-12-31T12:00:00+09:00",
+   "deadlinePrecision": "time",
+   "deadlineLabel": "12.31(목) 12:00",
+   "announceLabel": "12.31(목) 12:00 이후",
+   "announceAt": "2026-12-31",
+   "winners": 10,
+   "minutes": 3,
+   "login": false,
+   "eligibility": "전국 누구나",
+   "joinTags": [
+    "퀴즈",
+    "공식 홈페이지"
+   ],
+   "notes": "광주백범기념관 공지사항(2026-12-01 게시)에서 참여기간(2026.12.1~12.31 12:00)·당첨발표(12.31 12:00 이후, 10명 추첨)·상품(모바일 문화상품권 5,000원)을 확인했습니다. 참여: 기념관 홈페이지(PC·모바일) → 참여 → 이달의 나라사랑 퀴즈에서 정답 3개와 이름·연락처 입력 후 제출(로그인 불필요). 경품은 퀴즈 참여 시 기재한 번호로 발송됩니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "광주백범기념관",
+    "ref": "https://ssalmeok.net/e/20261231-c2e31ed48c/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://gjkimkoo.or.kr/bbs/board.php?bo_table=4sub1&wr_id=363"
   },
   {
    "id": "미래에셋증권-미래에셋증권-웹진-12월-금융-퀴즈",
@@ -3037,6 +1878,44 @@
    "officialUrl": "https://www.instagram.com/p/DgwsQLzGDIw/"
   },
   {
+   "id": "cu-튀김폭탄튀김우동-기대평-댓글-event",
+   "title": "튀김폭탄튀김우동 기대평 댓글 EVENT",
+   "host": "CU",
+   "prizeTag": "CU 모바일상품권 5천원권 (10명)",
+   "prizes": [
+    "CU 모바일상품권 5천원권"
+   ],
+   "prizeCategory": "편의점·간식",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DhU1O-LMRzF/",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "1.7(목) DM",
+   "announceAt": "2027-01-07",
+   "winners": 10,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "팔로우",
+    "댓글"
+   ],
+   "notes": "CU 공식 인스타그램(@cu_official) 게시물에서 기간(12/24~12/31)·경품(CU 모바일상품권 5천원권, 10명)·발표(1/7 DM 개별 발표)를 확인했습니다. 참여: CU 공식 인스타그램 팔로우 필수 → 튀김폭탄튀김우동 기대평을 댓글로.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "CU",
+    "ref": "https://ssalmeok.net/e/20261231-65cacdb459/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.instagram.com/p/DhU1O-LMRzF/"
+  },
+  {
    "id": "db손해보험-2026-연말-프로미-우체통-캠페인",
    "title": "2026 연말 프로미 우체통 캠페인",
    "host": "DB손해보험",
@@ -3136,6 +2015,45 @@
    },
    "firstSeenAt": "2026-12-14",
    "verification": "original"
+  },
+  {
+   "id": "g마켓-연말-필수-장보기템-댓글-이벤트",
+   "title": "연말 필수 장보기템 댓글 이벤트",
+   "host": "G마켓",
+   "prizeTag": "스마일머니 모바일 상품권 5천원권 (5명)",
+   "prizes": [
+    "스마일머니 모바일 상품권 5천원권"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DhS5nrlg6QD/",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "1.4(월) 개별 DM",
+   "announceAt": "2027-01-04",
+   "winners": 5,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "팔로우",
+    "좋아요",
+    "댓글"
+   ],
+   "notes": "G마켓 공식 인스타그램(@gmarket_official) 게시물에서 기간(12.24~12.31)·경품(스마일머니 모바일 상품권 5천원권, 5명)·발표(1.4 랜덤추첨·개별 DM)를 확인했습니다. 참여: G마켓 계정 팔로우 → 게시글 좋아요 + '연말 필수 장보기템'을 댓글로(공유·저장 시 당첨 기운 UP).",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "G마켓",
+    "ref": "https://ssalmeok.net/e/20261231-78a8bd8e50/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.instagram.com/p/DhS5nrlg6QD/"
   },
   {
    "id": "kcc건설-스위첸-2026-연말-결산-스위첸과-함께한-따뜻한-1년",
@@ -3466,6 +2384,44 @@
    },
    "verification": "original",
    "officialUrl": "https://www.instagram.com/gosom.official/p/Dgt9PabG6DI/"
+  },
+  {
+   "id": "고용노동부-고드래곤-연말-이벤트",
+   "title": "고드래곤 연말 이벤트",
+   "host": "고용노동부",
+   "prizeTag": "[메가MGC커피] 핫초코 (5명)",
+   "prizes": [
+    "메가MGC커피 핫초코"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DhUybLCp9HA/",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "1.6(수) 개별 DM",
+   "announceAt": "2027-01-06",
+   "winners": 5,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "팔로우",
+    "댓글"
+   ],
+   "notes": "고용노동부 공식 인스타그램(@moel.tomorrow) 게시물에서 기간(~12/31)·경품([메가MGC커피] 핫초코, 5명)·발표(1/6 개별 DM)를 확인했습니다. 참여: 고용노동부 인스타그램 팔로우 필수 → 올해 가장 기억에 남은 고용노동 정책명과 그 이유를 댓글로.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "고용노동부",
+    "ref": "https://ssalmeok.net/e/20261231-41e186d4d2/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.instagram.com/p/DhUybLCp9HA/"
   },
   {
    "id": "광명시-공공자전거-광명이-이용실태-및-시민-만족도-조사",
@@ -5136,6 +4092,47 @@
    ]
   },
   {
+   "id": "서울한방진흥센터-2026년-연말-구독자-이벤트",
+   "title": "서울한방진흥센터 2026년 연말 구독자 이벤트",
+   "host": "서울한방진흥센터",
+   "prizeTag": "모바일 상품권 3만원 10명·2만원 20명·5천원 50명 (총 80명)",
+   "prizes": [
+    "모바일 상품권 3만원권",
+    "모바일 상품권 2만원권",
+    "모바일 상품권 5천원권"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "유튜브·구독",
+   "channel": "유튜브 + 구글 폼",
+   "url": "https://www.youtube.com/watch?v=J8RJ-EaI_BY",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "1.7(목)",
+   "announceAt": "2027-01-07",
+   "winners": 80,
+   "minutes": 4,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "유튜브 구독",
+    "유튜브 댓글",
+    "구글 폼"
+   ],
+   "notes": "서울한방진흥센터 공식 유튜브 영상 설명란에서 기간(2026.12.24~12.31)·경품(모바일 상품권 총 80명: 3만원권 10명·2만원권 20명·5천원권 50명)·발표(2027.01.07)를 확인했습니다. 참여: 유튜브 채널 구독 → 이 영상에 가장 추천하고 싶은 영상과 이유를 댓글로 → 영상 설명란 링크의 참여 신청서(구글 폼) 제출(신청서 미제출 시 당첨 제외, 1인 1회). 상품권은 신청서에 적은 휴대폰 번호로 발송됩니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "서울한방진흥센터",
+    "ref": "https://ssalmeok.net/e/20261231-c269affbe3/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdB1zDAPzZZD7Tl4kDoWFmFkI21x0dhWIDjyQrO5s6pdB_12w/viewform",
+   "officialUrl": "https://www.youtube.com/watch?v=J8RJ-EaI_BY"
+  },
+  {
    "id": "서천군-관광-눈-속에-숨은-캐릭터-퀴즈",
    "title": "눈 속에 숨은 캐릭터 퀴즈",
    "host": "서천군 관광",
@@ -5548,6 +4545,43 @@
    "officialUrl": "https://www.instagram.com/p/DgycfiSgOt4/"
   },
   {
+   "id": "올리브영-새해-복-미리-받아가세요-행운카드-댓글-event",
+   "title": "새해 복 미리 받아가세요 행운카드 댓글 EVENT",
+   "host": "올리브영",
+   "prizeTag": "올리브영 기프트카드 1만원권 (10명)",
+   "prizes": [
+    "올리브영 기프트카드 1만원권"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DhfIXLlDpUf/",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "1.12(화)",
+   "announceAt": "2027-01-12",
+   "winners": 10,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "댓글"
+   ],
+   "notes": "올리브영 공식 인스타그램(@oliveyoung_official) 게시물에서 기간(12/28~12/31)·경품(올리브영 기프트카드 1만원권, 10명)·발표(1/12)를 확인했습니다. 참여: 게시물 영상에서 행운카드를 뽑고 나온 카드 문구를 댓글로 남기기. 게시물 캡션에는 팔로우·좋아요 조건이 명시되어 있지 않습니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "올리브영",
+    "ref": "https://ssalmeok.net/e/20261231-0ae3b3bfd3/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.instagram.com/p/DhfIXLlDpUf/"
+  },
+  {
    "id": "웅진씽크빅-스마트all-럭키드로우-이벤트-100-당첨",
    "title": "스마트ALL 럭키드로우 이벤트 (100% 당첨)",
    "host": "웅진씽크빅",
@@ -5633,6 +4667,82 @@
    },
    "verification": "original",
    "officialUrl": "https://www.instagram.com/wannab.homecare/p/Dgr9mQutTLm/"
+  },
+  {
+   "id": "유보라tv-2027-부동산-전망-영상-구독-이벤트",
+   "title": "2027 부동산 전망 영상 구독 이벤트",
+   "host": "유보라TV",
+   "prizeTag": "스타벅스 아이스 아메리카노 Tall 사이즈 기프티콘 (10명)",
+   "prizes": [
+    "스타벅스 아이스 아메리카노 Tall 사이즈 기프티콘"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "유튜브·구독",
+   "channel": "유튜브",
+   "url": "https://www.youtube.com/watch?v=xvkGzazHki8",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "1.4(월) 답글 안내",
+   "announceAt": "2027-01-04",
+   "winners": 10,
+   "minutes": 3,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "유튜브 구독",
+    "좋아요",
+    "유튜브 댓글"
+   ],
+   "notes": "유보라TV 공식 유튜브(@UBORATV) 영상 설명란에서 기간(2026.12.21~12.31)·경품(스타벅스 아이스 아메리카노 Tall 사이즈 기프티콘, 10명)·발표(원문 표기 2026.1.4(월), 당첨자 답글 안내)를 확인했습니다. 참여: 유보라TV 채널 구독 → 영상에 좋아요 → 영상 시청 후 감상평 댓글. 발표일은 원문의 연도 표기를 오기로 보고 2027.1.4로 기록했습니다(2027.1.4는 월요일).",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "유보라TV",
+    "ref": "https://ssalmeok.net/e/20261231-b4cd98184f/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.youtube.com/watch?v=xvkGzazHki8"
+  },
+  {
+   "id": "이사부크루즈-연말-팔로우-event",
+   "title": "이사부크루즈 연말 팔로우 EVENT",
+   "host": "이사부크루즈",
+   "prizeTag": "올리브영 모바일 금액권 5,000원 (30명)",
+   "prizes": [
+    "올리브영 모바일 금액권 5,000원"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/reel/DhRUSucg16h/",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "",
+   "announceAt": "",
+   "winners": 30,
+   "minutes": 1,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "팔로우",
+    "댓글"
+   ],
+   "notes": "이사부크루즈 공식 인스타그램(@risabucruise.official) 릴스에서 참여 기간(2026.12.23~12.31)·경품(올리브영 모바일 금액권 5,000원, 30명)·참여 방법을 확인했습니다. 참여: @risabucruise.official 팔로우 → 게시물에 '참여완료' 댓글. 당첨자 발표 시점까지 팔로우를 유지해야 합니다. 발표일은 원문에 표기되어 있지 않습니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "이사부크루즈",
+    "ref": "https://ssalmeok.net/e/20261231-f44df2dc0e/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.instagram.com/reel/DhRUSucg16h/"
   },
   {
    "id": "인천광역시-daum-공익캠페인-인천광역시-daum-공익캠페인-캠페인-페이지에서-",
@@ -5848,6 +4958,46 @@
    "firstSeenAt": "2026-12-27"
   },
   {
+   "id": "지커-에이치모빌리티-zeekr-navigation-인스타그램-팔로우-이벤트",
+   "title": "Zeekr Navigation 인스타그램 팔로우 이벤트",
+   "host": "지커 에이치모빌리티",
+   "prizeTag": "스타벅스 기프트 카드 1만원 (20명)",
+   "prizes": [
+    "스타벅스 기프트 카드 1만원"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DhO3pZSg3Lh/",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "1월 둘째 주 (개별 DM)",
+   "announceAt": "",
+   "winners": 20,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "팔로우",
+    "좋아요",
+    "댓글",
+    "태그"
+   ],
+   "notes": "지커 에이치모빌리티 공식 인스타그램(@zeekr_kr_hmobility) 게시물에서 기간(12/22~12/31)·경품(스타벅스 기프트 카드 1만원, 20명)·발표(1월 둘째 주 예정, 개별 DM)를 확인했습니다. 참여: 팔로우 → 게시물 좋아요 → 지커 내비게이션에 설정하고 싶은 목적지 댓글(친구 태그 시 확률 UP). 팔로우 취소 시 당첨이 취소됩니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "지커 에이치모빌리티",
+    "ref": "https://ssalmeok.net/e/20261231-9a2d312b9b/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.instagram.com/p/DhO3pZSg3Lh/"
+  },
+  {
    "id": "진천군-goodbye-2026-연말-이벤트",
    "title": "GOODBYE 2026 연말 이벤트",
    "host": "진천군",
@@ -5875,6 +5025,49 @@
    "verification": "original",
    "officialUrl": "https://blog.naver.com/jincheongun/224509580482",
    "announceAt": "2027-01-05"
+  },
+  {
+   "id": "카드고릴라-새해-소원-남기면-금-1돈의-행운이",
+   "title": "새해 소원 남기면 금 1돈의 행운이?!",
+   "host": "카드고릴라",
+   "prizeTag": "클로버 골드바 1돈 1명·삼성 기프트카드 10만 원권 3명·CJ 기프트카드 3만 원권 5명·고스티 카드커버 20명·CU 모바일상품권 5천 원권 50명 (79명)",
+   "prizes": [
+    "클로버 골드바 1돈",
+    "삼성 기프트카드 10만 원권",
+    "CJ 기프트카드 3만 원권",
+    "고스티 프리미엄 카드커버",
+    "CU 모바일상품권 5천 원권"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg9qD2Wn931/",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "1.15(금) 개별 DM",
+   "announceAt": "2027-01-15",
+   "winners": 79,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "팔로우",
+    "댓글",
+    "태그"
+   ],
+   "notes": "카드고릴라 공식 인스타그램(@cardgorilla_official) 게시물(브라우저 읽기 전용으로 확인)에서 기간(2026.12.15~12.31)·경품 5종(총 79명)·발표(2027.01.15 개별 DM)를 확인했습니다. 참여: @cardgorilla_official 팔로우 필수 → 2027년 나에게 찾아왔으면 하는 행운(소원)을 댓글로; 사람 태그·게시물 공유 시 당첨 확률 UP. 5만 원을 초과하는 경품의 제세공과금(경품가액의 22%)은 당첨자 본인 부담이며, 발표일 기준 7일 이내 DM 회신이 없으면 당첨이 취소됩니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "카드고릴라",
+    "ref": "https://ssalmeok.net/e/20261231-54d9b61944/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.instagram.com/p/Dg9qD2Wn931/"
   },
   {
    "id": "카카오맵-초정밀-지하철-버스-sns-인증-이벤트",
@@ -6045,6 +5238,44 @@
    "verification": "original",
    "deadlinePrecision": "date",
    "officialUrl": "https://www.instagram.com/p/Dgt_FQcH_NP/"
+  },
+  {
+   "id": "통일플러스센터-홈페이지-2026년도-만족도-설문조사",
+   "title": "통일플러스센터 홈페이지 2026년도 만족도 설문조사",
+   "host": "통일부 통일플러스센터",
+   "prizeTag": "스타벅스 아메리카노(Tall) 모바일 상품권 (50명)",
+   "prizes": [
+    "스타벅스 아메리카노(Tall) 모바일 상품권"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "설문",
+   "channel": "공식 페이지 + 네이버 폼",
+   "url": "https://form.naver.com/response/59eD6Nhi0bG",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "1.4(월) 홈페이지 공지",
+   "announceAt": "2027-01-04",
+   "winners": 50,
+   "minutes": 3,
+   "login": null,
+   "eligibility": "통일플러스센터 홈페이지 방문자",
+   "joinTags": [
+    "설문",
+    "네이버 폼"
+   ],
+   "notes": "통일플러스센터 공식 누리집 공지사항(2026-12-23 게시)에서 참여기간(2026.12.23~12.31)·경품(스타벅스 아메리카노(Tall) 모바일 상품권 1매, 50명)·발표(2027.01.04, 홈페이지 공지사항)를 확인했습니다. 참여: 공지의 링크(naver.me/FRoJwSZS → form.naver.com/response/59eD6Nhi0bG)로 만족도 조사 응답.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "통일부 통일플러스센터",
+    "ref": "https://ssalmeok.net/e/20261231-983901017d/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "formUrl": "https://form.naver.com/response/59eD6Nhi0bG",
+   "officialUrl": "https://unipluscenter.go.kr/web/main/bbs/commu_notice/2238"
   },
   {
    "id": "파파존스-파파존스-12월-연말-운세-댓글",
@@ -6274,6 +5505,48 @@
    "officialUrl": "https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html"
   },
   {
+   "id": "한국도자재단-토야의-2027년-새해-소원별-모으기-event",
+   "title": "토야의 2027년 새해 소원별 모으기 EVENT",
+   "host": "한국도자재단",
+   "prizeTag": "메가커피 달콤 한잔 세트 모바일 상품권 (48명)",
+   "prizes": [
+    "메가커피 달콤 한잔 세트 모바일 상품권"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램 + 네이버 폼",
+   "url": "https://www.instagram.com/p/DheKjP3wFIU/",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "1.8(금)",
+   "announceAt": "2027-01-08",
+   "winners": 48,
+   "minutes": 3,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "팔로우",
+    "좋아요",
+    "댓글",
+    "캡처",
+    "네이버 폼"
+   ],
+   "notes": "한국도자재단 공식 인스타그램(@ceramic_kocef) 게시물에서 기간(2026.12.28~12.31)·경품(메가커피 달콤 한잔 세트 모바일 상품권, 48명)·발표(2027.1.8)를 확인했습니다. 참여: 한국도자재단 SNS 팔로우 및 게시글 좋아요 → 2027년 이루고 싶은 소원·목표 댓글 → 댓글 캡처 후 프로필 링크의 응모폼(naver.me/xONT1oOM) 작성.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "한국도자재단",
+    "ref": "https://ssalmeok.net/e/20261231-bf8a719e03/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "formUrl": "https://form.naver.com/response/GULBhOtN3ay",
+   "officialUrl": "https://www.instagram.com/p/DheKjP3wFIU/"
+  },
+  {
    "id": "한국여성정책연구원-성인지통계-2026년-12월-성인지통계-퀴즈이벤트",
    "title": "2026년 12월 성인지통계 퀴즈이벤트",
    "host": "한국여성정책연구원 성인지통계",
@@ -6414,6 +5687,44 @@
    "verification": "original"
   },
   {
+   "id": "한국콘텐츠진흥원-글로벌-게임산업-트렌드-vol-79-만족도-조사",
+   "title": "글로벌 게임산업 트렌드 Vol.79 만족도 조사",
+   "host": "한국콘텐츠진흥원",
+   "prizeTag": "배달의민족 2만원권 20명 · KOCCA LED 키캡 키링 10명 (30명)",
+   "prizes": [
+    "배달의민족 2만원권",
+    "KOCCA LED 키캡 키링"
+   ],
+   "prizeCategory": "상품권·포인트",
+   "joinType": "설문",
+   "channel": "공식 페이지",
+   "url": "https://kocca.kr/global/2026_9+10/survey.html",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "",
+   "announceAt": "",
+   "winners": 30,
+   "minutes": 5,
+   "login": false,
+   "eligibility": "누구나",
+   "joinTags": [
+    "설문",
+    "공식 홈페이지"
+   ],
+   "notes": "한국콘텐츠진흥원 공식 설문 페이지에서 경품 응모 기간(2026.11.2~12.31)·경품(배달의민족 2만원권 20명 추첨, KOCCA LED 키캡 키링 10명 추첨)을 확인했습니다. 참여: 「글로벌 게임산업 트렌드」 Vol.79를 읽고 만족도·관심도 문항 답하기 → 경품 응모 동의 후 휴대전화번호 입력·제출(동의하지 않아도 설문은 제출되며 추첨에서 제외). 1인 1회 응모 가능, 키캡 키링 당첨자에게는 배송지 입력 링크를 문자로 발송합니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "한국콘텐츠진흥원",
+    "ref": "https://ssalmeok.net/e/20261231-e7512768a2/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://kocca.kr/global/2026_9+10/survey.html"
+  },
+  {
    "id": "한국해외인프라도시개발지원공사-해인이에게-한마디-이벤트",
    "title": "해인이에게 한마디 이벤트",
    "host": "한국해외인프라도시개발지원공사",
@@ -6491,6 +5802,43 @@
    },
    "firstSeenAt": "2026-12-24",
    "verification": "original"
+  },
+  {
+   "id": "현대리바트-크리스마스-디저트-댓글-event",
+   "title": "크리스마스 디저트 댓글 EVENT",
+   "host": "현대리바트",
+   "prizeTag": "투썸플레이스 스초생 홀케이크 (10명)",
+   "prizes": [
+    "투썸플레이스 스초생 홀케이크"
+   ],
+   "prizeCategory": "기타",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DhT_8R4CJPZ/",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "12.31(목)",
+   "announceLabel": "1.5(화)",
+   "announceAt": "2027-01-05",
+   "winners": 10,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "댓글"
+   ],
+   "notes": "현대리바트 공식 인스타그램(@hyundailivart_official) 게시물에서 기간(2026.12.24~12.31)·경품(투썸플레이스 스초생 홀케이크, 10명)·발표(2027.1.5)를 확인했습니다. 참여: 찐빵 산타와 포켓몬빵 트리 케이크 중 이번 크리스마스에 만들어 보고 싶은 디저트를 댓글로.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "현대리바트",
+    "ref": "https://ssalmeok.net/e/20261231-4f61e0b400/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.instagram.com/p/DhT_8R4CJPZ/"
   },
   {
    "id": "현대자동차그룹-기아-쏘렌토-하이브리드-연말-드라이브-코스-댓글-이벤트",
@@ -6756,6 +6104,83 @@
    "verification": "original"
   },
   {
+   "id": "s-b-해산물-파스타-꿀조합-댓글-event",
+   "title": "해산물 파스타 꿀조합 댓글 EVENT",
+   "host": "S&B(에스앤비식품)",
+   "prizeTag": "컴포즈커피 기프티콘 (27명)",
+   "prizes": [
+    "컴포즈커피 기프티콘"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DhAH9AFR8om/",
+   "deadline": "2027-01-03T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "1.3(일)",
+   "announceLabel": "1.8(금) 개별 DM",
+   "announceAt": "2027-01-08",
+   "winners": 27,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "팔로우",
+    "좋아요",
+    "댓글"
+   ],
+   "notes": "S&B 공식 인스타그램(@sbfoods_kr) 게시물에서 기간(2026.12.16~2027.1.3)·경품(컴포즈커피 기프티콘, 27명)·발표(2027.1.8 개별 DM)를 확인했습니다. 참여: S&B 공식 계정 팔로우 & 게시물 좋아요 → A(오카즈라유파)·B(생와사비파) 조합 선택 후 이유를 댓글로.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "S&B(에스앤비식품)",
+    "ref": "https://ssalmeok.net/e/20270103-c4a61c2cb0/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.instagram.com/p/DhAH9AFR8om/"
+  },
+  {
+   "id": "글라스락-2027-하지-않을-다짐-댓글-이벤트",
+   "title": "2027 하지 않을 다짐 댓글 이벤트",
+   "host": "글라스락",
+   "prizeTag": "글라스락 퓨어 릴렉스그린 8조 세트 5명 · 뱀부 타올 4개 10명",
+   "prizes": [
+    "글라스락 퓨어 릴렉스그린 8조 세트",
+    "글라스락 뱀부 타올 4개"
+   ],
+   "prizeCategory": "식품·생활",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DheWK0lgZZC/",
+   "deadline": "2027-01-03T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "1.3(일)",
+   "announceLabel": "1.6(수) 개별 DM",
+   "announceAt": "2027-01-06",
+   "winners": 15,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "댓글"
+   ],
+   "notes": "글라스락 공식 인스타그램(@glasslockkr) 게시물에서 기간(~1/3)·경품(글라스락 퓨어 릴렉스그린 8조 세트 5인, 뱀부 타올 4개 10인)·발표(1/6 개별 DM)를 확인했습니다. 참여: 2027년에 하지 않기로 다짐한 것을 댓글로.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "글라스락",
+    "ref": "https://ssalmeok.net/e/20270103-7ee73f3192/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.instagram.com/p/DheWK0lgZZC/"
+  },
+  {
    "id": "라움클린-라움클린-연말맞이-giveaway",
    "title": "라움클린 연말맞이 GIVEAWAY",
    "host": "라움클린",
@@ -6782,6 +6207,42 @@
    },
    "verification": "original",
    "officialUrl": "https://www.instagram.com/p/DgeHyp0SrPH/"
+  },
+  {
+   "id": "입문학-x-풀무원-4화-음식-조합-댓글-이벤트",
+   "title": "〈입문학〉 X 풀무원 4화 음식 조합 댓글 이벤트",
+   "host": "풀무원",
+   "prizeTag": "커피 기프티콘 (베스트 댓글 20명)",
+   "prizes": [
+    "커피 기프티콘"
+   ],
+   "prizeCategory": "커피·음료",
+   "joinType": "유튜브·구독",
+   "channel": "유튜브",
+   "url": "https://www.youtube.com/watch?v=BUPGqtvlkn0",
+   "deadline": "2027-01-03T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "1.3(일)",
+   "announceLabel": "1.6(수) 고정댓글·답글",
+   "announceAt": "2027-01-06",
+   "winners": 20,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "유튜브 댓글"
+   ],
+   "notes": "사피엔스 스튜디오 공식 유튜브 채널의 〈알수록 맛있는 입문학〉 4화(풀무원 협찬) 영상 설명란에서 기간(12.25~1.3)·경품(베스트 댓글 20명에게 커피 기프티콘)·당첨 안내(1.6 고정댓글 발표 및 당첨 댓글 개별 답글)를 확인했습니다. 참여: 음식 두 가지와 가장 맛있게 먹는 팁 한 줄을 댓글로.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "풀무원",
+    "ref": "https://ssalmeok.net/e/20270103-6db135c313/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.youtube.com/watch?v=BUPGqtvlkn0"
   },
   {
    "id": "한국공항공사-김해공항-취항지-quiz-이벤트",
@@ -7003,6 +6464,44 @@
    },
    "verification": "original",
    "officialUrl": "https://www.instagram.com/visitbusan.kr/p/DgbRVgEn6Tc/"
+  },
+  {
+   "id": "cu-2027년-맛있게-복-챙기자-댓글-event",
+   "title": "2027년, CU와 맛있게 복 챙기자! 댓글 EVENT",
+   "host": "CU",
+   "prizeTag": "CU 모바일상품권 5천원권 (10명)",
+   "prizes": [
+    "CU 모바일상품권 5천원권"
+   ],
+   "prizeCategory": "편의점·간식",
+   "joinType": "댓글·SNS",
+   "channel": "인스타그램",
+   "url": "https://www.instagram.com/p/DhfIcHEhjO0/",
+   "deadline": "2027-01-04T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "1.4(월)",
+   "announceLabel": "1.11(월) DM",
+   "announceAt": "2027-01-11",
+   "winners": 10,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "instagram",
+    "팔로우",
+    "댓글"
+   ],
+   "notes": "CU 공식 인스타그램(@cu_official) 게시물에서 기간(12/28~1/4)·경품(CU 모바일상품권 5천원권, 10명)·발표(1/11 DM 개별 발표)를 확인했습니다. 참여: CU 공식 인스타그램 팔로우 필수 → 2027년 가장 먼저 맛있게 복 충전해보고 싶은 신상품을 댓글로. 원문에 이 이벤트는 2건의 게시물에서 동시에 진행된다고 적혀 있습니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "CU",
+    "ref": "https://ssalmeok.net/e/20270104-7e75be4242/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.instagram.com/p/DhfIcHEhjO0/"
   },
   {
    "id": "교육부-중앙취업지원센터-이벤트-job-올해의-나에게-주는-상-event",
@@ -7727,6 +7226,42 @@
    "verification": "original"
   },
   {
+   "id": "교보문고-2026-올해의-소설-시-댓글-이벤트",
+   "title": "2026 올해의 소설&시 댓글 이벤트",
+   "host": "교보문고",
+   "prizeTag": "솔테라이브러리 퍼퓸 핸드크림 50mL (50명)",
+   "prizes": [
+    "솔테라이브러리 퍼퓸 핸드크림 50mL"
+   ],
+   "prizeCategory": "뷰티·패션",
+   "joinType": "유튜브·구독",
+   "channel": "유튜브",
+   "url": "https://www.youtube.com/watch?v=ir0T9IpP2bw",
+   "deadline": "2027-01-10T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "1.10(일)",
+   "announceLabel": "1.12",
+   "announceAt": "2027-01-12",
+   "winners": 50,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "유튜브 댓글"
+   ],
+   "notes": "교보문고 공식 유튜브(@kbooknews) 영상 설명란에서 기간(~2027.01.10)·경품(솔테라이브러리 퍼퓸 핸드크림 50mL, 50명)·발표(원문 표기 27.01.12(수))를 확인했습니다. 참여: 영상 시청 후 감상 소감을 댓글로. 구독 정보를 '공개'로 설정하면 당첨 확률이 높아진다고 안내되어 있습니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "교보문고",
+    "ref": "https://ssalmeok.net/e/20270110-b29080dce7/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.youtube.com/watch?v=ir0T9IpP2bw"
+  },
+  {
    "id": "은행나무-블라인드북-어울리는-독서템-선물-꾸러미",
    "title": "블라인드북 어울리는 독서템 선물 꾸러미",
    "host": "은행나무",
@@ -7858,6 +7393,42 @@
    },
    "firstSeenAt": "2026-12-24",
    "verification": "original"
+  },
+  {
+   "id": "미지의세계-miji-솔페리노-파리-향수-시청자-댓글-이벤트",
+   "title": "솔페리노 파리 향수 시청자 댓글 이벤트",
+   "host": "미지의세계 MIJI",
+   "prizeTag": "솔페리노 파리 2ml 향수 (20명)",
+   "prizes": [
+    "솔페리노 파리 2ml 향수"
+   ],
+   "prizeCategory": "뷰티·패션",
+   "joinType": "유튜브·구독",
+   "channel": "유튜브",
+   "url": "https://www.youtube.com/watch?v=uTCLf71HTGI",
+   "deadline": "2027-01-17T23:59:00+09:00",
+   "deadlinePrecision": "date",
+   "deadlineLabel": "1.17(일)",
+   "announceLabel": "1.20(수) 고정 댓글",
+   "announceAt": "2027-01-20",
+   "winners": 20,
+   "minutes": 2,
+   "login": true,
+   "eligibility": "누구나",
+   "joinTags": [
+    "유튜브 댓글"
+   ],
+   "notes": "미지의세계 MIJI 공식 유튜브(@ourmiji) 영상 설명란에서 기간(~1/17)·경품(2ml 향수, 20명)·발표(1/20 본 영상 고정 댓글 공지)를 확인했습니다. 참여: 영상에서 소개한 향수 중 가장 기대되는 향과 그 이유를 댓글로. 1인 1회만 인정됩니다.",
+   "source": {
+    "discovery": "쌀먹냥",
+    "label": "미지의세계 MIJI",
+    "ref": "https://ssalmeok.net/e/20270117-9290317627/",
+    "checkedAt": "2026-12-29"
+   },
+   "highlight": null,
+   "verification": "original",
+   "firstSeenAt": "2026-12-29",
+   "officialUrl": "https://www.youtube.com/watch?v=uTCLf71HTGI"
   },
   {
    "id": "손하윤-샤넬-루쥬-코코-밤-등-경품",
